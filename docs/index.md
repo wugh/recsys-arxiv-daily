@@ -2,13 +2,29 @@
 layout: default
 ---
 
-## Updated on 2026.12.16
+## Updated on 2026.12.17
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Recsys
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search**|Vishalaksh Aggarwal (apple.com) et.al.|[2612.26242](http://arxiv.org/abs/2612.26242)|null|
+|**2026-12-16**|**RecFormer: Unified Feature Interaction and Sequence Modeling from Co-Scaling to Industrial Serving**|Tingyu Jiang (tencent.com) et.al.|[2612.26106](http://arxiv.org/abs/2612.26106)|null|
+|**2026-12-16**|**One Gate, Two Channels: Separating Prefix Support from Word Rewards in Acoustic Hotword Filtering**|Yuanzhong Zheng et.al.|[2612.26099](http://arxiv.org/abs/2612.26099)|null|
+|**2026-12-16**|**Better Selection, Worse Recognition? Joint Relative and Absolute Supervision for N-Best ASR Distillation**|Yuanzhong Zheng et.al.|[2612.26096](http://arxiv.org/abs/2612.26096)|null|
+|**2026-12-16**|**LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation**|Ruichao Mao (antgroup.com) et.al.|[2612.26010](http://arxiv.org/abs/2612.26010)|null|
+|**2026-12-16**|**The Resource That Is Not on the List: Human Attention in an Operating System Layer for Agentic AI**|Taewan Goo et.al.|[2612.26007](http://arxiv.org/abs/2612.26007)|null|
+|**2026-12-16**|**FourSight: Foreseeing and Fixing the Four Sources of Lost Success in Imitation Policies**|Yuefeng Shi (mails.tsinghua.edu.cn) et.al.|[2612.25992](http://arxiv.org/abs/2612.25992)|null|
+|**2026-12-16**|**SeamPrune: One Visual-Token Pruner for Any Driving VLA**|Jiayan Deng et.al.|[2612.25979](http://arxiv.org/abs/2612.25979)|**[link](https://yanyeoo.github.io/)**|
+|**2026-12-16**|**LLM-Agent Workflow for Automated Code-Compliant Preliminary Excavation Support Design with Cost-Effective Optimization**|Wen-Bo Chen (polyu.edu.hk) et.al.|[2612.25975](http://arxiv.org/abs/2612.25975)|null|
+|**2026-12-16**|**Cost-aware selection of large language models: when can a calibration winner be trusted?**|Joe Mansour (cdu.edu.au) et.al.|[2612.25933](http://arxiv.org/abs/2612.25933)|null|
+|**2026-12-16**|**What Is in a Likelihood? Format, Confidence and Knowledge in Models of Human Behaviour**|Yuqi Wu (fudan.edu.cn) et.al.|[2612.25787](http://arxiv.org/abs/2612.25787)|null|
+|**2026-12-16**|**Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos**|Feng Jiang (126.com) et.al.|[2612.25745](http://arxiv.org/abs/2612.25745)|**[link](https://fffstrong.github.io/Web-VLA/)**|
+|**2026-12-16**|**What does it cost an AI reviewer to find a bug?**|Tuhin Kanti Sharma (salesforce.com) et.al.|[2612.25690](http://arxiv.org/abs/2612.25690)|**[link](https://github.com/tuhinkanti/papers/tree/main/cost-of-a-bug)**|
+|**2026-12-16**|**My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory**|Ali Rahbar (usejar.ai) et.al.|[2612.25673](http://arxiv.org/abs/2612.25673)|**[link](https://github.com/jarkeeper/my-mom-is-not-your-mom)**|
+|**2026-12-15**|**CaVE: Comparable-Value Mixture-of-Experts for Ranking Heterogeneous Conversions**|Keerthi Gopalakrishnan (gmail.com) et.al.|[2612.25649](http://arxiv.org/abs/2612.25649)|null|
+|**2026-12-15**|**Generative Contextual Ranking: Request-Level Global Optimization of Recommendation Slates**|Lawrence Liu (meta.com) et.al.|[2612.25623](http://arxiv.org/abs/2612.25623)|null|
 |**2026-12-15**|**PokeBot: Physics-Ready Digital Twins from a Phone and a Poke**|Yuze Cai et.al.|[2612.25144](http://arxiv.org/abs/2612.25144)|**[link](https://poke-it-bot.github.io/)**|
 |**2026-12-15**|**CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context**|Xuan Zhong Feng (kau.edu.sa) et.al.|[2612.25099](http://arxiv.org/abs/2612.25099)|null|
 |**2026-12-15**|**From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics**|Max Rizzuto (babl.ai) et.al.|[2612.25066](http://arxiv.org/abs/2612.25066)|null|
@@ -5081,6 +5097,11 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation**|Ruichao Mao (antgroup.com) et.al.|[2612.26010](http://arxiv.org/abs/2612.26010)|null|
+|**2026-12-16**|**SeamPrune: One Visual-Token Pruner for Any Driving VLA**|Jiayan Deng et.al.|[2612.25979](http://arxiv.org/abs/2612.25979)|**[link](https://yanyeoo.github.io/)**|
+|**2026-12-16**|**LLM-Agent Workflow for Automated Code-Compliant Preliminary Excavation Support Design with Cost-Effective Optimization**|Wen-Bo Chen (polyu.edu.hk) et.al.|[2612.25975](http://arxiv.org/abs/2612.25975)|null|
+|**2026-12-16**|**Cost-aware selection of large language models: when can a calibration winner be trusted?**|Joe Mansour (cdu.edu.au) et.al.|[2612.25933](http://arxiv.org/abs/2612.25933)|null|
+|**2026-12-16**|**What Is in a Likelihood? Format, Confidence and Knowledge in Models of Human Behaviour**|Yuqi Wu (fudan.edu.cn) et.al.|[2612.25787](http://arxiv.org/abs/2612.25787)|null|
 |**2026-12-15**|**CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context**|Xuan Zhong Feng (kau.edu.sa) et.al.|[2612.25099](http://arxiv.org/abs/2612.25099)|null|
 |**2026-12-15**|**From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics**|Max Rizzuto (babl.ai) et.al.|[2612.25066](http://arxiv.org/abs/2612.25066)|null|
 |**2026-12-15**|**A Framework for Skill Gap Detection and Training Recommendation Using Large Language Models and Reasoning**|Cedric Pruski (list.lu) et.al.|[2612.24647](http://arxiv.org/abs/2612.24647)|null|
@@ -7648,6 +7669,22 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies**|Maximilian Leutschafft et.al.|[2612.26367](http://arxiv.org/abs/2612.26367)|**[link](https://maxileutschafft.github.io/WatchYourStep/)**|
+|**2026-12-16**|**Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression**|Jiří Kubalík (cvut.cz) et.al.|[2612.26359](http://arxiv.org/abs/2612.26359)|null|
+|**2026-12-16**|**Factor Reuse Leaks: Recovering TEE-Shielded Models from Obfuscated Weights**|Hao Yang (sqz.ac.cn) et.al.|[2612.26319](http://arxiv.org/abs/2612.26319)|null|
+|**2026-12-16**|**Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data**|Luis Sobrecueva Menendez (sobrecueva.com) et.al.|[2612.26234](http://arxiv.org/abs/2612.26234)|**[link](https://github.com/lusob/wsp-automl)**|
+|**2026-12-16**|**Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity**|Zhi Zheng (u.nus.edu) et.al.|[2612.26220](http://arxiv.org/abs/2612.26220)|null|
+|**2026-12-16**|**Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents**|Yang Gao et.al.|[2612.26127](http://arxiv.org/abs/2612.26127)|null|
+|**2026-12-16**|**EvoDP: Capacity- and Prefix-Aware Decode Rank Scheduling for Disaggregated LLM Serving**|Zuxi Chen (gmail.com) et.al.|[2612.26085](http://arxiv.org/abs/2612.26085)|null|
+|**2026-12-16**|**Does a Language Model Say "I Don't Know" Because It Lacks the Fact, or Because the Entity Is Obscure?**|Sheryl Mehta (gmail.com) et.al.|[2612.26014](http://arxiv.org/abs/2612.26014)|null|
+|**2026-12-16**|**ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems**|Ranjun Peng (student.must.edu.mo) et.al.|[2612.26013](http://arxiv.org/abs/2612.26013)|null|
+|**2026-12-16**|**Tensor Restriction and Next-Token Response in Power Law Graph Attention**|Burc Gokden (fromtheskyresearchlabs.com) et.al.|[2612.25854](http://arxiv.org/abs/2612.25854)|**[link](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry)**|
+|**2026-12-16**|**Prune to Fuse: Multi-sensor Fusion as a Token Pruning Problem for Vision-Language Models**|Haitian Zhang (e.ntu.edu.sg) et.al.|[2612.25768](http://arxiv.org/abs/2612.25768)|**[link](https://empactlab.github.io/P2F/)**|
+|**2026-12-16**|**DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design**|Litao Liu (rutgers.edu) et.al.|[2612.25718](http://arxiv.org/abs/2612.25718)|**[link](https://ru-arcl.github.io/DesignAgent/)**|
+|**2026-12-15**|**BaLeQA: A Benchmark for Bangla Legal Question Answering**|Shuchismita Anwar (gmail.com) et.al.|[2612.25477](http://arxiv.org/abs/2612.25477)|null|
+|**2026-12-15**|**ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security**|Nathan Libman et.al.|[2612.25451](http://arxiv.org/abs/2612.25451)|**[link](https://github.com/plus-tau/ATTRACK)**|
+|**2026-12-15**|**When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding**|David Miguel Gray (memphis.edu) et.al.|[2612.25450](http://arxiv.org/abs/2612.25450)|null|
+|**2026-12-15**|**Exploring Hardware Support for Ternary LLMs in CPUs**|David Aledo (unican.es) et.al.|[2612.25365](http://arxiv.org/abs/2612.25365)|null|
 |**2026-12-15**|**Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry**|Haochen Luo Qi Liu (outlook.com) et.al.|[2612.25128](http://arxiv.org/abs/2612.25128)|**[link](https://github.com/Haochen-Luo/pitch-rope)**|
 |**2026-12-15**|**Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models**|Anastasiia Barkina et.al.|[2612.25092](http://arxiv.org/abs/2612.25092)|null|
 |**2026-12-15**|**From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics**|Max Rizzuto (babl.ai) et.al.|[2612.25066](http://arxiv.org/abs/2612.25066)|null|
