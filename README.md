@@ -1,4 +1,4 @@
-## Updated on 2026.12.20
+## Updated on 2026.12.21
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -14,6 +14,16 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**Is It the Brain or the Scanner? Virtual Rescanning Audits AI-Based Autism Diagnosis Across Hospitals**|Parham Shafie (cna.nl.ca) et.al.|[2612.29984](http://arxiv.org/abs/2612.29984)|**[link](https://github.com/parhamshafie/riemannian-virtual-rescanning)**|
+|**2026-12-18**|**Which Answers does Option Rotation fix? Reference-dependent Gains after Medical VLM Fine-tuning**|Wang Jingxin (gmail.com) et.al.|[2612.29955](http://arxiv.org/abs/2612.29955)|null|
+|**2026-12-18**|**A Cold-Start, Regime-Aware Workflow for Time-Series Decomposition**|Rajiv Sambasivan et.al.|[2612.29912](http://arxiv.org/abs/2612.29912)|null|
+|**2026-12-18**|**Say What You Want, Skip What You Don't: Steering Generative Recommenders via Decoupled Reading and Descendant Look-Ahead**|Kairan Zhang (my.cityu.edu.hk) et.al.|[2612.29876](http://arxiv.org/abs/2612.29876)|null|
+|**2026-12-18**|**An Efficient Fairness Analysis and Optimization-Aware Heat Stress Risk Forecasting System Using RSDML and EST-SATRON**|Riddhi Tikoo (gmail.com) et.al.|[2612.29857](http://arxiv.org/abs/2612.29857)|null|
+|**2026-12-17**|**JEPath: a world model for first-person navigation**|Lounes Meddahi (isir.upmc.fr) et.al.|[2612.29746](http://arxiv.org/abs/2612.29746)|**[link](https://github.com/LounesMD/JEPath)**|
+|**2026-12-17**|**Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval**|Wenhan Gao (meta.com) et.al.|[2612.29693](http://arxiv.org/abs/2612.29693)|null|
+|**2026-12-17**|**Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood**|Longwei Cong (dipf.de) et.al.|[2612.29610](http://arxiv.org/abs/2612.29610)|null|
+|**2026-12-17**|**Internalizing Dense Recommendation Knowledge for Generative Recommendation via Progressive Transfer**|Yuxi Huang (gmail.com) et.al.|[2612.29601](http://arxiv.org/abs/2612.29601)|**[link](https://github.com/yxhuang-Jade/DEGET)**|
+|**2026-12-17**|**Hyper-Dynamic Robot Manipulation**|Zhenyang Feng et.al.|[2612.29536](http://arxiv.org/abs/2612.29536)|**[link](https://exodyn-robot.github.io/)**|
 |**2026-12-17**|**On Post-Hoc Dimensionality Reduction of Text Embeddings**|Konstantinos Kalyfommatos (uzh.ch) et.al.|[2612.29450](http://arxiv.org/abs/2612.29450)|null|
 |**2026-12-17**|**Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility**|Sebastian Benthall (nyu.edu) et.al.|[2612.29395](http://arxiv.org/abs/2612.29395)|null|
 |**2026-12-17**|**Benchmarking Embodied Fluid Intelligence**|Boyang Deng et.al.|[2612.29393](http://arxiv.org/abs/2612.29393)|**[link](https://apple-aiml-research.github.io/ml-flint/)**|
@@ -76,7 +86,7 @@
 |**2026-12-16**|**What does it cost an AI reviewer to find a bug?**|Tuhin Kanti Sharma (salesforce.com) et.al.|[2612.25690](http://arxiv.org/abs/2612.25690)|**[link](https://github.com/tuhinkanti/papers/tree/main/cost-of-a-bug)**|
 |**2026-12-16**|**My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory**|Ali Rahbar (usejar.ai) et.al.|[2612.25673](http://arxiv.org/abs/2612.25673)|**[link](https://github.com/jarkeeper/my-mom-is-not-your-mom)**|
 |**2026-12-15**|**CaVE: Comparable-Value Mixture-of-Experts for Ranking Heterogeneous Conversions**|Keerthi Gopalakrishnan (gmail.com) et.al.|[2612.25649](http://arxiv.org/abs/2612.25649)|null|
-|**2026-12-15**|**Generative Contextual Ranking: Request-Level Global Optimization of Recommendation Slates**|Lawrence Liu (meta.com) et.al.|[2612.25623](http://arxiv.org/abs/2612.25623)|null|
+|**2026-12-17**|**Generative Contextual Ranking: Request-Level Global Optimization of Recommendation Slates**|Lawrence Liu (meta.com) et.al.|[2612.25623](http://arxiv.org/abs/2612.25623)|null|
 |**2026-12-15**|**PokeBot: Physics-Ready Digital Twins from a Phone and a Poke**|Yuze Cai et.al.|[2612.25144](http://arxiv.org/abs/2612.25144)|**[link](https://poke-it-bot.github.io/)**|
 |**2026-12-15**|**CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context**|Xuan Zhong Feng (kau.edu.sa) et.al.|[2612.25099](http://arxiv.org/abs/2612.25099)|null|
 |**2026-12-15**|**From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics**|Max Rizzuto (babl.ai) et.al.|[2612.25066](http://arxiv.org/abs/2612.25066)|null|
@@ -5146,12 +5156,14 @@
 |**2018-01-23**|**Offline A/B testing for Recommender Systems**|Alexandre Gilotte (criteo.com) et.al.|[1801.07030](http://arxiv.org/abs/1801.07030)|null|
 |**2016-04-04**|**Building an Internet Radio System with Interdisciplinary factored system for automatic content recommendation**|Krzysztof Wołk et.al.|[1604.00233](http://arxiv.org/abs/1604.00233)|null|
 
-<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 ## Recsys LLM
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-17**|**Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval**|Wenhan Gao (meta.com) et.al.|[2612.29693](http://arxiv.org/abs/2612.29693)|null|
+|**2026-12-17**|**Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood**|Longwei Cong (dipf.de) et.al.|[2612.29610](http://arxiv.org/abs/2612.29610)|null|
 |**2026-12-17**|**Distribution-Based Synthetic Responses Support Psychometric Item Pretesting**|Joe Watson (fys.uio.no) et.al.|[2612.29211](http://arxiv.org/abs/2612.29211)|null|
 |**2026-12-17**|**From Relevance to Utility: Yuanbao Search for LLM Agents**|Yu Lu (foxmail.com) et.al.|[2612.29115](http://arxiv.org/abs/2612.29115)|null|
 |**2026-12-17**|**Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing**|Mackenzie Jorgensen (northumbria.ac.uk) et.al.|[2612.29100](http://arxiv.org/abs/2612.29100)|null|
@@ -7742,12 +7754,22 @@
 |**2025-01-22**|**Recommender Systems in the Era of Large Language Models (LLMs)**|Zihuai Zhao (gmail.com) et.al.|[2307.02046](http://arxiv.org/abs/2307.02046)|null|
 |**2023-07-11**|**GenRec: Large Language Model for Generative Recommendation**|Jianchao Ji (rutgers.edu) et.al.|[2307.00457](http://arxiv.org/abs/2307.00457)|null|
 
-<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 ## LLM
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**AuthDiff: Measuring and Constraining Authorization Drift in LLM Agents**|Zhiyuan Li et.al.|[2612.29904](http://arxiv.org/abs/2612.29904)|null|
+|**2026-12-18**|**Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes**|Chaoyi Huang et.al.|[2612.29884](http://arxiv.org/abs/2612.29884)|**[link](https://github.com/ChaoyiHuang/sandswap)**|
+|**2026-12-18**|**No Expert Left Behind: Calibrating MoE Quantization from the Router Itself**|Houji Wen (houmo.ai) et.al.|[2612.29854](http://arxiv.org/abs/2612.29854)|null|
+|**2026-12-18**|**Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate**|Hong Cuong Nguyen (gmail.com) et.al.|[2612.29853](http://arxiv.org/abs/2612.29853)|null|
+|**2026-12-18**|**Contrastive Robustness for Genome Language Models**|Cheng-You Ho et.al.|[2612.29828](http://arxiv.org/abs/2612.29828)|null|
+|**2026-12-18**|**Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice**|Nithilan Karthik (managent.tech) et.al.|[2612.29821](http://arxiv.org/abs/2612.29821)|null|
+|**2026-12-18**|**DuoGate: Action and Context Control for Reliable Language Agents**|Han Guo et.al.|[2612.29806](http://arxiv.org/abs/2612.29806)|null|
+|**2026-12-17**|**Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets**|T. J. Barton et.al.|[2612.29781](http://arxiv.org/abs/2612.29781)|**[link](https://github.com/ProjectDXAI/math)**|
+|**2026-12-17**|**LLMs Judge You Harshly When You Speak Figuratively**|Saptarshi Ghosh (mail.uc.edu) et.al.|[2612.29571](http://arxiv.org/abs/2612.29571)|**[link](https://github.com/cincynlp/figurative_framing)**|
+|**2026-12-16**|**Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning**|Mingyu Jin et.al.|[2612.29452](http://arxiv.org/abs/2612.29452)|**[link](https://github.com/MingyuJ666/InterpReasoning)**|
 |**2026-12-17**|**EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration**|Fanzhe Yan et.al.|[2612.29397](http://arxiv.org/abs/2612.29397)|null|
 |**2026-12-17**|**Training Thermodynamic Language Models for Code by Semantic Mutational Learning**|Sai T. Reddy (ethz.ch) et.al.|[2612.29391](http://arxiv.org/abs/2612.29391)|**[link](https://github.com/Reddy-BIIE-ETHZ/codeTLM)**|
 |**2026-12-17**|**Self-Induced Livelock in LLM Agent Harnesses**|Xin Xu (cmu.edu) et.al.|[2612.29384](http://arxiv.org/abs/2612.29384)|null|
@@ -15994,7 +16016,7 @@
 |**2024-02-14**|**Sentinels of the Stream: Unleashing Large Language Models for Dynamic Packet Classification in Software Defined Networks -- Position Paper**|Shariq Murtuza (jiit.ac.in) et.al.|[2402.07950](http://arxiv.org/abs/2402.07950)|null|
 |**2024-01-09**|**Evaluating Large Language Models on the GMAT: Implications for the Future of Business Education**|Vahid Ashrafimoghari (stevens.edu) et.al.|[2401.02985](http://arxiv.org/abs/2401.02985)|null|
 
-<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
