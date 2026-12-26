@@ -2,13 +2,19 @@
 layout: default
 ---
 
-## Updated on 2026.12.25
+## Updated on 2026.12.26
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Recsys
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss**|Mehmet Iscan (yildiz.edu.tr) et.al.|[2612.41406](http://arxiv.org/abs/2612.41406)|null|
+|**2026-12-24**|**DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support**|Tyler Morris (utk.edu) et.al.|[2612.41344](http://arxiv.org/abs/2612.41344)|null|
+|**2026-12-24**|**MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions**|Kefei Yan (gatech.edu) et.al.|[2612.41301](http://arxiv.org/abs/2612.41301)|null|
+|**2026-12-24**|**Safely Optimal: Pure Exploration in Bandits with Unknown Linear Constraints**|Udvas Das et.al.|[2612.41198](http://arxiv.org/abs/2612.41198)|null|
+|**2026-12-24**|**Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation**|Fengshi Zhang et.al.|[2612.41137](http://arxiv.org/abs/2612.41137)|null|
+|**2026-12-24**|**SARAF: Review-guided Sequence Augmentation with Reasoning and AI Feedback**|Zixuan Li (comp.nus.edu.sg) et.al.|[2612.40880](http://arxiv.org/abs/2612.40880)|null|
 |**2026-12-24**|**PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence**|Meh Jabeen (qzuie.edu.cn) et.al.|[2612.40773](http://arxiv.org/abs/2612.40773)|null|
 |**2026-12-24**|**A Tropical Linear Approximation Framework and the Tropical Inversion Problem**|Ioannis Kordonis (central.ntua.gr) et.al.|[2612.40768](http://arxiv.org/abs/2612.40768)|null|
 |**2026-12-24**|**Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents**|Chethana Prasad Kabgere (iiitb.ac.in) et.al.|[2612.40764](http://arxiv.org/abs/2612.40764)|null|
@@ -5277,6 +5283,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss**|Mehmet Iscan (yildiz.edu.tr) et.al.|[2612.41406](http://arxiv.org/abs/2612.41406)|null|
+|**2026-12-24**|**DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support**|Tyler Morris (utk.edu) et.al.|[2612.41344](http://arxiv.org/abs/2612.41344)|null|
+|**2026-12-24**|**SARAF: Review-guided Sequence Augmentation with Reasoning and AI Feedback**|Zixuan Li (comp.nus.edu.sg) et.al.|[2612.40880](http://arxiv.org/abs/2612.40880)|null|
 |**2026-12-24**|**Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth**|Li Shi (darknavy.com) et.al.|[2612.40648](http://arxiv.org/abs/2612.40648)|null|
 |**2026-12-24**|**Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory**|Haotian Chen et.al.|[2612.40465](http://arxiv.org/abs/2612.40465)|null|
 |**2026-12-24**|**Mining Community Profiles in LLM-Contaminated Social Data**|Dong Duc Anh Nguyen (griffithuni.edu.au) et.al.|[2612.40361](http://arxiv.org/abs/2612.40361)|null|
@@ -5290,7 +5299,7 @@ layout: default
 |**2026-12-23**|**Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition**|Yuezhang Peng et.al.|[2612.38649](http://arxiv.org/abs/2612.38649)|**[link](https://github.com/QwenAudio/FunResearch/tree/main/Search-ASR)**|
 |**2026-12-23**|**AfriNameBench: Evaluating Cultural Understanding and Fairness of Large Language Models on African Personal Names**|Blessing Ngozi Uzor et.al.|[2612.38467](http://arxiv.org/abs/2612.38467)|null|
 |**2026-12-23**|**IndicDetX: A Suite of Detection Benchmarks for Indian-Language Text Pipelines**|Sudalai Rajkumar (cobuildx.ai) et.al.|[2612.38423](http://arxiv.org/abs/2612.38423)|null|
-|**2026-12-23**|**Exploiting Long-Horizon Temporal Redundancy in Video Streams to Build Compact Visual Memory for Intelligent Assistants**|Tianhua Xia (nyu.edu) et.al.|[2612.38416](http://arxiv.org/abs/2612.38416)|null|
+|**2026-12-24**|**Exploiting Long-Horizon Temporal Redundancy in Video Streams to Build Compact Visual Memory for Intelligent Assistants**|Tianhua Xia (nyu.edu) et.al.|[2612.38416](http://arxiv.org/abs/2612.38416)|null|
 |**2026-12-22**|**Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production**|Ahmed Elmokashfi (amazon.com) et.al.|[2612.38007](http://arxiv.org/abs/2612.38007)|null|
 |**2026-12-22**|**Decision Assistants**|Shashwat Goel et.al.|[2612.37771](http://arxiv.org/abs/2612.37771)|null|
 |**2026-12-22**|**Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions**|Mona Schirmer et.al.|[2612.37726](http://arxiv.org/abs/2612.37726)|**[link](https://iclr-blogposts.github.io/2027/blog/ai-influence-on-iclr-submissions/)**|
@@ -7948,6 +7957,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**RSIBench: Can AI Agents Improve Their Own Harnesses?**|Yuxuan Zhang et.al.|[2612.41450](http://arxiv.org/abs/2612.41450)|null|
+|**2026-12-24**|**RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents**|Zhexuan Xu (mails.tsinghua.edu.cn) et.al.|[2612.41437](http://arxiv.org/abs/2612.41437)|**[link](https://rua-r1.github.io)**|
+|**2026-12-24**|**At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases**|Mika Littor et.al.|[2612.41423](http://arxiv.org/abs/2612.41423)|null|
+|**2026-12-24**|**RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents**|Yingxin Li (kling.ai) et.al.|[2612.41368](http://arxiv.org/abs/2612.41368)|null|
+|**2026-12-24**|**DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization**|Zhexuan Gu (polyu.edu.hk) et.al.|[2612.41241](http://arxiv.org/abs/2612.41241)|null|
+|**2026-12-24**|**Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites**|Jie Ying (pjlab.org.cn) et.al.|[2612.41229](http://arxiv.org/abs/2612.41229)|null|
+|**2026-12-24**|**Exploring Argumentative Knowledge in LLMs through Large-Scale Materialization**|Martin Diller (hs-merseburg.de) et.al.|[2612.41160](http://arxiv.org/abs/2612.41160)|null|
+|**2026-12-24**|**Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making**|Haobo Fu (tencent.com) et.al.|[2612.41022](http://arxiv.org/abs/2612.41022)|**[link](https://tencent-aipd.github.io/llm2jev-sdd)**|
+|**2026-12-24**|**CREMA: Stable RL in LLMs without importance ratios or router replay**|Laurence Aitchison (mistral.ai) et.al.|[2612.40955](http://arxiv.org/abs/2612.40955)|null|
+|**2026-12-24**|**How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents**|Masatoshi Hanai (ds.itc.u-tokyo.ac.jp) et.al.|[2612.40874](http://arxiv.org/abs/2612.40874)|null|
 |**2026-12-22**|**PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation**|Zheng Zhang et.al.|[2612.40781](http://arxiv.org/abs/2612.40781)|null|
 |**2026-12-24**|**TorchSpec: A Framework for Disaggregated Speculative Decode Training**|Yubo Wang et.al.|[2612.40677](http://arxiv.org/abs/2612.40677)|null|
 |**2026-12-24**|**Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth**|Li Shi (darknavy.com) et.al.|[2612.40648](http://arxiv.org/abs/2612.40648)|null|
@@ -7975,7 +7994,7 @@ layout: default
 |**2026-12-23**|**Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies**|Debangshu Banerjee (illinois.edu) et.al.|[2612.39241](http://arxiv.org/abs/2612.39241)|null|
 |**2026-12-23**|**BioBot: An AI-Powered, Retrieval-Augmented Question-Answering System for Evidence-Grounded Biomedical Learning**|Withanage Bhagya Madushani Perera (gmail.com) et.al.|[2612.39217](http://arxiv.org/abs/2612.39217)|null|
 |**2026-12-23**|**HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs**|Snehasis Mukhopadhyay (secureaifutureslab.com) et.al.|[2612.38990](http://arxiv.org/abs/2612.38990)|null|
-|**2026-12-23**|**The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses**|Alejandro Flores Sepúlveda (unibe.ch) et.al.|[2612.38860](http://arxiv.org/abs/2612.38860)|null|
+|**2026-12-24**|**The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses**|Alejandro Flores Sepúlveda (unibe.ch) et.al.|[2612.38860](http://arxiv.org/abs/2612.38860)|null|
 |**2026-12-23**|**SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution**|Ting Liu (symboliclight.com) et.al.|[2612.38845](http://arxiv.org/abs/2612.38845)|null|
 |**2026-12-23**|**OpenProblemBench: Counterexample Benchmarking LLMs on Constructing Refutations for Frontier Mathematical Conjectures**|Tianning Xiao (ustc.edu.cn) et.al.|[2612.38824](http://arxiv.org/abs/2612.38824)|null|
 |**2026-12-23**|**LatentRisk-JA: A Psychiatrist-Reviewed Japanese Benchmark for Evaluating LLM Response Safety under Culturally Latent Mental Health Risk**|Hiroki Arashi (naramed-u.ac.jp) et.al.|[2612.38683](http://arxiv.org/abs/2612.38683)|**[link](https://github.com/1984akg/LatentRisk-JA)**|
