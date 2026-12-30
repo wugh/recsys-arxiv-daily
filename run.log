@@ -1,484 +1,3 @@
-[12/13/2026 10:05:58 INFO] Time = 2026-12-08 title = What Do Extra LLM Calls Buy? A Break-Even Analysis of Voting, Discussion, and Cascades in Financial Numerical QA author = Haoxuan Zhu (cueb.edu.cn) repo_url = None primary = cs.CL
-[12/13/2026 10:05:58 INFO] Time = 2026-12-09 title = OpticsLab: Can LLM Agents Run Laboratory Experiments? author = Hongjin Qian (gmail.com) repo_url = https://github.com/qhjqhj00/OpticsLab primary = cs.AI
-[12/13/2026 10:05:58 INFO] Final Query: (cat:cs.IR) AND (ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model") AND (abs:"chatgpt" OR abs:"openai" OR abs:"gpt" OR abs:"claude" OR abs:"gemini" OR abs:"llama" OR abs:"mistral" OR abs:"deepseek" OR abs:"moonshot" OR abs:"kimi" OR abs:"internlm" OR abs:"qwen" OR abs:"baichuan" OR abs:"glm" OR abs:"pangu" OR abs:"minimax" OR abs:"minimaxgpt" OR abs:"doubao" OR abs:"bytedance" OR abs:"google" OR abs:"apple" OR abs:"deepmind")
-[12/13/2026 10:05:58 INFO] [LLM] Searching category = cs.IR, per_category_quota = 30
-[12/13/2026 10:05:58 INFO] Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=%28cat%3Acs.IR%29+AND+%28ti%3A%22large+language+model%22+OR+abs%3A%22large+language+model%22+OR+ti%3ALLM+OR+abs%3ALLM+OR+ti%3A%22language+model%22+OR+abs%3A%22language+model%22%29+AND+%28abs%3A%22chatgpt%22+OR+abs%3A%22openai%22+OR+abs%3A%22gpt%22+OR+abs%3A%22claude%22+OR+abs%3A%22gemini%22+OR+abs%3A%22llama%22+OR+abs%3A%22mistral%22+OR+abs%3A%22deepseek%22+OR+abs%3A%22moonshot%22+OR+abs%3A%22kimi%22+OR+abs%3A%22internlm%22+OR+abs%3A%22qwen%22+OR+abs%3A%22baichuan%22+OR+abs%3A%22glm%22+OR+abs%3A%22pangu%22+OR+abs%3A%22minimax%22+OR+abs%3A%22minimaxgpt%22+OR+abs%3A%22doubao%22+OR+abs%3A%22bytedance%22+OR+abs%3A%22google%22+OR+abs%3A%22apple%22+OR+abs%3A%22deepmind%22%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
-[12/13/2026 10:05:59 INFO] Got first page: 100 of 945 total results
-[12/13/2026 10:05:59 INFO] [LLM] dedup skip: paper_key = 2612.14537 (already seen, current category = cs.IR)
-[12/13/2026 10:05:59 INFO] [LLM] dedup skip: paper_key = 2612.14246 (already seen, current category = cs.IR)
-[12/13/2026 10:05:59 INFO] [LLM] dedup skip: paper_key = 2612.14018 (already seen, current category = cs.IR)
-[12/13/2026 10:05:59 INFO] Time = 2026-12-08 title = Biolab at TREC 2026 RAG Track: Evidence Preparation and Generator Choice After Retrieval author = Yun Wang (fri.uni-lj.si) repo_url = https://github.com/fulaibaowang/trec-rag primary = cs.IR
-[12/13/2026 10:06:00 INFO] Time = 2026-12-07 title = Discourse Boundaries Shape Context Retrieval in Language Models author = Matthew DosSantos DiSorbo (microsoft.com) repo_url = None primary = cs.CL
-[12/13/2026 10:06:01 INFO] Time = 2026-12-07 title = Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL author = Arjun Rao (sap.com) repo_url = None primary = cs.IR
-[12/13/2026 10:06:01 INFO] Time = 2026-12-07 title = Is There a "17" for Brands? Category-Specific Brand Associations in Real Consumer AI Prompts author = Benjamin Tannenbaum repo_url = None primary = cs.IR
-[12/13/2026 10:06:01 INFO] Time = 2026-12-06 title = WikiSetRisk: Bounded Graph-Conditioned Evidence-Set Retrieval for LLM-Compiled Wikis author = Xingyu Chen (ruc.edu.cn) repo_url = None primary = cs.IR
-[12/13/2026 10:06:01 INFO] Time = 2026-12-06 title = EduRAG: A Retrieval-Augmented Chatbot for Open Educational Resource Discovery author = Tayyab Ali repo_url = None primary = cs.IR
-[12/13/2026 10:06:01 INFO] Time = 2026-12-05 title = Search, Sources and Facts: What Drives an LLM's Car-Brand Recommendations in Poland and Estonia author = Dmitrij Żatuchin (rankfor.ai) repo_url = None primary = cs.IR
-[12/13/2026 10:06:02 INFO] Time = 2026-12-03 title = Diversity Is Measured, Not Assumed: Generating Memory Evaluations from Real Order Histories author = Mario Michael Krell (doordash.com) repo_url = None primary = cs.LG
-[12/13/2026 10:06:02 INFO] Time = 2026-12-02 title = Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning author = Fuyuan Zhang (163.com) repo_url = None primary = cs.CL
-[12/13/2026 10:06:02 INFO] Time = 2026-12-02 title = An Approach to the External Auditing of Query Fan-Out: Derived Queries, Sources, and Observability in Web-Search-Enabled LLM APIs author = Kizzy Terra (pgdinamica.com) repo_url = None primary = cs.IR
-[12/13/2026 10:06:03 INFO] Time = 2026-12-02 title = Hypergraph Reasoning and Clustering-based Aspect Enhancement for Explainable Recommendation author = Quang-Huy Nguyen (vnu.edu.vn) repo_url = https://github.com/L2R-UET/H-CLARE primary = cs.IR
-[12/13/2026 10:06:03 INFO] Time = 2026-12-01 title = AdLoop: An Agentic Feedback Loop for Domain-Specific LLMs Post-Training in Local-Life Service Advertising author = Long Zhang (kuaishou.com) repo_url = None primary = cs.IR
-[12/13/2026 10:06:04 INFO] Time = 2026-12-02 title = Benchmarking Small Language Models for Legal Retrieval-Augmented Generation: Structural Validity, Citation Compliance, and Inference Efficiency author = Bhavya Yajush Awasthi (gmail.com) repo_url = None primary = cs.AI
-[12/13/2026 10:06:04 INFO] Time = 2026-11-30 title = MExAS: Measuring Exhaustive Agentic Search author = Lyuxin David Zhang (engineering.upenn.edu) repo_url = None primary = cs.AI
-[12/13/2026 10:06:04 INFO] Time = 2026-12-01 title = Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation author = Jingyu Li (tju.edu.cn) repo_url = None primary = cs.IR
-[12/13/2026 10:06:04 INFO] Time = 2026-11-27 title = A Comparative Reproducibility Study of Jev and Leading Reranking Models author = Sajad Ebrahimi (utoronto.ca) repo_url = https://github.com/alirezamirrokni/JevRerank primary = cs.IR
-[12/13/2026 10:06:04 INFO] Time = 2026-11-24 title = Delegent: A Multi-Agent Harness That Reduces Cost without Sacrificing Performance author = Lingwei Gu repo_url = https://github.com/castorini/delegent primary = cs.AI
-[12/13/2026 10:06:05 INFO] Time = 2026-11-24 title = SOARS: System One Assisted Reranking for Agentic Search author = Amin Bigdeli (uwaterloo.ca) repo_url = None primary = cs.IR
-[12/13/2026 10:06:05 INFO] Time = 2026-11-24 title = Unjamming Deferrals: Supporting Students Through JAMN Bot, a Mobile RAG-Grounded Policy Assistant author = Mark Farinas (mymacewan.ca) repo_url = https://github.com/JAMNSoftware/jamn-rag-benchmark primary = cs.CL
-[12/13/2026 10:06:06 INFO] Time = 2026-12-10 title = CO-GRAFT: Attributing Reinforcement Learning Gains in Search Agents via Role-Level Policy Grafting author = Ramraj Chandradevan (gmail.com) repo_url = None primary = cs.IR
-[12/13/2026 10:06:06 INFO] Time = 2026-12-05 title = Training-Free Progressive LLM Quantization via Gaussian-Motivated Residual-Sign Refinement author = Anindya Roy Chowdhury (lanl.gov) repo_url = None primary = cs.AI
-[12/13/2026 10:06:06 INFO] Time = 2026-11-23 title = SHAKTI: Evidence-Grounded Conversational AI for Nutrition and Health author = Chaitanya Pallerla (uark.edu) repo_url = None primary = cs.CL
-[12/13/2026 10:06:07 INFO] Time = 2026-11-22 title = LLM-Based Assistant for Dog Care Guidance author = Abubakar Sadiq Shittu repo_url = None primary = cs.CL
-[12/13/2026 10:06:07 INFO] Time = 2026-11-19 title = AutoRAGBench: A Benchmark for LLM Agents Automating RAG System Development author = Hang Zhang (mails.tsinghua.edu.cn) repo_url = None primary = cs.CL
-[12/13/2026 10:06:07 INFO] Time = 2026-11-18 title = LSP-RAG: Latent Scoring Perspectives for Knowledge Graph Retrieval-Augmented Generation author = Haochen Liu (virginia.edu) repo_url = None primary = cs.IR
-[12/13/2026 10:06:07 INFO] Time = 2026-11-18 title = FinVeriQA: Financial Research Agents for Question Answering: Routing, Retrieval, MCP Tool Use, and Provenance-Aware Evidence Verification author = Meenakshi Rajpurohit repo_url = https://github.com/SJSU-CMPE259/AI-Stock-Research-and-Earnings-Assistant primary = cs.CL
-[12/13/2026 10:06:08 INFO] Time = 2026-11-18 title = Can Programs Replace LLM Judges? Executable Program Judges for Scalable and Efficient Relevance Labeling author = Eugene Agichtein (emory.edu) repo_url = None primary = cs.IR
-[12/13/2026 10:06:08 INFO] Final Query: (cat:cs.LG) AND (ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model") AND (abs:"chatgpt" OR abs:"openai" OR abs:"gpt" OR abs:"claude" OR abs:"gemini" OR abs:"llama" OR abs:"mistral" OR abs:"deepseek" OR abs:"moonshot" OR abs:"kimi" OR abs:"internlm" OR abs:"qwen" OR abs:"baichuan" OR abs:"glm" OR abs:"pangu" OR abs:"minimax" OR abs:"minimaxgpt" OR abs:"doubao" OR abs:"bytedance" OR abs:"google" OR abs:"apple" OR abs:"deepmind")
-[12/13/2026 10:06:08 INFO] [LLM] Searching category = cs.LG, per_category_quota = 30
-[12/13/2026 10:06:08 INFO] Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=%28cat%3Acs.LG%29+AND+%28ti%3A%22large+language+model%22+OR+abs%3A%22large+language+model%22+OR+ti%3ALLM+OR+abs%3ALLM+OR+ti%3A%22language+model%22+OR+abs%3A%22language+model%22%29+AND+%28abs%3A%22chatgpt%22+OR+abs%3A%22openai%22+OR+abs%3A%22gpt%22+OR+abs%3A%22claude%22+OR+abs%3A%22gemini%22+OR+abs%3A%22llama%22+OR+abs%3A%22mistral%22+OR+abs%3A%22deepseek%22+OR+abs%3A%22moonshot%22+OR+abs%3A%22kimi%22+OR+abs%3A%22internlm%22+OR+abs%3A%22qwen%22+OR+abs%3A%22baichuan%22+OR+abs%3A%22glm%22+OR+abs%3A%22pangu%22+OR+abs%3A%22minimax%22+OR+abs%3A%22minimaxgpt%22+OR+abs%3A%22doubao%22+OR+abs%3A%22bytedance%22+OR+abs%3A%22google%22+OR+abs%3A%22apple%22+OR+abs%3A%22deepmind%22%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
-[12/13/2026 10:06:08 INFO] Got first page: 100 of 7334 total results
-[12/13/2026 10:06:08 INFO] Time = 2026-12-10 title = From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking author = Cristian Gutierrez-Gomez (bsc.es) repo_url = None primary = cs.AR
-[12/13/2026 10:06:08 INFO] [LLM] dedup skip: paper_key = 2612.17171 (already seen, current category = cs.LG)
-[12/13/2026 10:06:09 INFO] Time = 2026-12-10 title = Consensus-Gated Lateral Prompting for Mathematical Discovery author = Matteo Fischetti (unipd.it) repo_url = https://github.com/mfischetti-arch/cg-lateral primary = cs.AI
-[12/13/2026 10:06:09 INFO] Time = 2026-12-10 title = RSIGames-Play: A Receipt-Grounded Framework for Cross-Episode Game Learning, Execution Contracts, and Reproducibility Boundaries author = Lin Wang repo_url = https://github.com/Coolnextai/RSIGames-Play primary = cs.AI
-[12/13/2026 10:06:09 INFO] [LLM] dedup skip: paper_key = 2612.16953 (already seen, current category = cs.LG)
-[12/13/2026 10:06:09 INFO] Time = 2026-12-10 title = PhAIL: Real-Robot Policy Benchmarking from First Principles author = Sergey Arkhangelskiy (positronic.ro) repo_url = None primary = cs.RO
-[12/13/2026 10:06:09 INFO] Time = 2026-12-10 title = CreSTAL: An In Silico Reinforcement Learning Environment for Targeted Materials Editing author = Jordan Madison (gatech.edu) repo_url = None primary = cs.LG
-[12/13/2026 10:06:09 INFO] [LLM] dedup skip: paper_key = 2612.15818 (already seen, current category = cs.LG)
-[12/13/2026 10:06:10 INFO] Time = 2026-12-09 title = FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs author = Swastik Bhattacharya (utdallas.edu) repo_url = None primary = cs.LG
-[12/13/2026 10:06:10 INFO] Time = 2026-12-09 title = Activation Steering and the Dynamics of Language Model Sampling author = Magamed Taimeskhanov (uni-wuerzburg.de) repo_url = None primary = cs.LG
-[12/13/2026 10:06:11 INFO] Time = 2026-12-09 title = Separating Ambiguity from Ignorance: Explaining Data Influence by Uncertainty Reduction author = Johannes Gabriel Sindlinger repo_url = None primary = cs.LG
-[12/13/2026 10:06:11 INFO] Time = 2026-12-10 title = CoPE: Correcting Propagated and Coupled Compression Errors for Post-Training LLM Pruning author = Heming Lu (csu.edu.cn) repo_url = None primary = cs.LG
-[12/13/2026 10:06:11 INFO] [LLM] dedup skip: paper_key = 2612.14970 (already seen, current category = cs.LG)
-[12/13/2026 10:06:11 INFO] Time = 2026-12-09 title = From Diagnosis to Repair: An Empirical Study of Weight-Space Programming author = Fabian Schmeisser (dfki.de) repo_url = None primary = cs.LG
-[12/13/2026 10:06:11 INFO] [LLM] dedup skip: paper_key = 2612.14880 (already seen, current category = cs.LG)
-[12/13/2026 10:06:12 INFO] Time = 2026-12-09 title = Label-Free Consistency Correction for Weak-to-Strong Generalization author = Qi He (umd.edu) repo_url = None primary = cs.LG
-[12/13/2026 10:06:12 INFO] Time = 2026-12-09 title = Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild author = Hantao Lou repo_url = None primary = cs.LG
-[12/13/2026 10:06:12 INFO] Time = 2026-12-09 title = Average Forgetting Hides Individual Leaks: Risk-Sensitive Constrained Unlearning for Language Models author = Junyi Chi repo_url = None primary = cs.LG
-[12/13/2026 10:06:12 INFO] Time = 2026-12-09 title = Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks author = Khalid Shaikh (apple.com) repo_url = None primary = cs.LG
-[12/13/2026 10:06:12 INFO] Time = 2026-12-09 title = TESS: Template-Enhanced Speculative Sampling for High-Performance LLM Inference author = Yong Wu (cmbchina.com) repo_url = None primary = cs.LG
-[12/13/2026 10:06:12 INFO] [LLM] dedup skip: paper_key = 2612.14018 (already seen, current category = cs.LG)
-[12/13/2026 10:06:13 INFO] Time = 2026-12-08 title = BitExact LLM: Cross-Hardware Bit-Identical BF16 Inference with Cryptographic Execution Receipts author = Yu Mao repo_url = https://github.com/mynotwo/bitexact-llm primary = cs.LG
-[12/13/2026 10:06:13 INFO] [LLM] dedup skip: paper_key = 2612.13667 (already seen, current category = cs.LG)
-[12/13/2026 10:06:13 INFO] Time = 2026-12-08 title = Safe Deployment-Time Learning from Untrusted Users author = Derda Kaymak (uic.edu) repo_url = None primary = cs.LG
-[12/13/2026 10:06:13 INFO] Time = 2026-12-08 title = Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia-14M author = Yantian Shen repo_url = None primary = cs.CR
-[12/13/2026 10:06:14 INFO] Time = 2026-12-08 title = RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research author = Xinyu Ye repo_url = None primary = cs.AI
-[12/13/2026 10:06:15 INFO] Time = 2026-12-08 title = Adaptive SLM-Based Guardrails via Hybrid Loss LoRA Fine-tuning for Adversarial Robustness author = Tran Sinh Phuong Pham (u.nus.edu) repo_url = None primary = cs.AI
-[12/13/2026 10:06:15 INFO] Time = 2026-12-08 title = LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring author = Baicheng Chen (umd.edu) repo_url = None primary = cs.AI
-[12/13/2026 10:06:15 INFO] Time = 2026-12-08 title = Certunda: Certified Rounding for Bit-Identical LLM Inference Across Independent Implementations author = Yunqi Zhang (lemurianlabs.com) repo_url = None primary = cs.LG
-[12/13/2026 10:06:15 INFO] Time = 2026-12-08 title = Variance-Restored Associative Right-Whitening for Continual Low-Rank Adaptation of Large Language Models author = YongShun Wang (163.com) repo_url = https://github.com/legend91019/VR_WhitenLoRA primary = cs.LG
-[12/13/2026 10:06:15 INFO] Final Query: (cat:cs.AI) AND (ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model") AND (abs:"chatgpt" OR abs:"openai" OR abs:"gpt" OR abs:"claude" OR abs:"gemini" OR abs:"llama" OR abs:"mistral" OR abs:"deepseek" OR abs:"moonshot" OR abs:"kimi" OR abs:"internlm" OR abs:"qwen" OR abs:"baichuan" OR abs:"glm" OR abs:"pangu" OR abs:"minimax" OR abs:"minimaxgpt" OR abs:"doubao" OR abs:"bytedance" OR abs:"google" OR abs:"apple" OR abs:"deepmind")
-[12/13/2026 10:06:15 INFO] [LLM] Searching category = cs.AI, per_category_quota = 30
-[12/13/2026 10:06:15 INFO] Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%29+AND+%28ti%3A%22large+language+model%22+OR+abs%3A%22large+language+model%22+OR+ti%3ALLM+OR+abs%3ALLM+OR+ti%3A%22language+model%22+OR+abs%3A%22language+model%22%29+AND+%28abs%3A%22chatgpt%22+OR+abs%3A%22openai%22+OR+abs%3A%22gpt%22+OR+abs%3A%22claude%22+OR+abs%3A%22gemini%22+OR+abs%3A%22llama%22+OR+abs%3A%22mistral%22+OR+abs%3A%22deepseek%22+OR+abs%3A%22moonshot%22+OR+abs%3A%22kimi%22+OR+abs%3A%22internlm%22+OR+abs%3A%22qwen%22+OR+abs%3A%22baichuan%22+OR+abs%3A%22glm%22+OR+abs%3A%22pangu%22+OR+abs%3A%22minimax%22+OR+abs%3A%22minimaxgpt%22+OR+abs%3A%22doubao%22+OR+abs%3A%22bytedance%22+OR+abs%3A%22google%22+OR+abs%3A%22apple%22+OR+abs%3A%22deepmind%22%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
-[12/13/2026 10:06:16 INFO] Got first page: 100 of 13845 total results
-[12/13/2026 10:06:16 INFO] Time = 2026-12-10 title = Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents author = Akshat Pandey (research.iiit.ac.in) repo_url = None primary = cs.AI
-[12/13/2026 10:06:16 INFO] Time = 2026-12-10 title = Membrane Intelligence | Heart QC and DIWER: Architecture Level Hallucination Control Through Deterministic Governance, Evidence Reasoning, and Auditable Large Language Models author = Cristian Rodriguez Albagli repo_url = None primary = cs.AI
-[12/13/2026 10:06:16 INFO] [LLM] dedup skip: paper_key = 2612.17179 (already seen, current category = cs.AI)
-[12/13/2026 10:06:16 INFO] [LLM] dedup skip: paper_key = 2612.17171 (already seen, current category = cs.AI)
-[12/13/2026 10:06:16 INFO] [LLM] dedup skip: paper_key = 2612.17121 (already seen, current category = cs.AI)
-[12/13/2026 10:06:16 INFO] [LLM] dedup skip: paper_key = 2612.17067 (already seen, current category = cs.AI)
-[12/13/2026 10:06:16 INFO] [LLM] dedup skip: paper_key = 2612.17062 (already seen, current category = cs.AI)
-[12/13/2026 10:06:16 INFO] Time = 2026-12-10 title = Taxonomy-Augmented Synthetic Training Improves Dense Candidate-Job Retrieval: An ESCO Fine-Tuning Study with Multi-Judge LLM Evaluation author = Sai Yashwant (manpowergroup.com) repo_url = None primary = cs.AI
-[12/13/2026 10:06:16 INFO] [LLM] dedup skip: paper_key = 2612.17004 (already seen, current category = cs.AI)
-[12/13/2026 10:06:17 INFO] Time = 2026-12-10 title = OmniPathBench: A Comprehensive Benchmark for Pathology MLLMs Across Visual Modalities and Clinical Tasks author = Xinheng Lyu (nottingham.edu.cn) repo_url = None primary = cs.CV
-[12/13/2026 10:06:17 INFO] [LLM] dedup skip: paper_key = 2612.16953 (already seen, current category = cs.AI)
-[12/13/2026 10:06:17 INFO] [LLM] dedup skip: paper_key = 2612.16633 (already seen, current category = cs.AI)
-[12/13/2026 10:06:17 INFO] Time = 2026-12-10 title = Small Language Models for Verified OpenQASM State Preparation author = Juhani Merilehto (pm.me) repo_url = None primary = quant-ph
-[12/13/2026 10:06:18 INFO] Time = 2026-12-10 title = SAHM: Semantic Arabic Hybrid Model for Optimized Query Expansion author = Azza Allahim (ju.edu.sa) repo_url = None primary = cs.AI
-[12/13/2026 10:06:18 INFO] Time = 2026-12-10 title = Linguistic and Orientation Anchoring: Diagnosing VLM Failures in Fine-Grained Visual Matching author = Shuyue Feng (akg.t.u-tokyo.ac.jp) repo_url = None primary = cs.CV
-[12/13/2026 10:06:18 INFO] [LLM] dedup skip: paper_key = 2612.16239 (already seen, current category = cs.AI)
-[12/13/2026 10:06:18 INFO] [LLM] dedup skip: paper_key = 2612.16090 (already seen, current category = cs.AI)
-[12/13/2026 10:06:18 INFO] [LLM] dedup skip: paper_key = 2612.16035 (already seen, current category = cs.AI)
-[12/13/2026 10:06:19 INFO] Time = 2026-12-10 title = When Logits Lie: Attacking and Defending Federated LLM Distillation author = Sahar Ghoflsaz Ghinani (ucr.edu) repo_url = None primary = cs.CR
-[12/13/2026 10:06:19 INFO] Time = 2026-12-09 title = Can Weight-Space Programming Misalign LLMs? author = Gandharv Mahajan repo_url = None primary = cs.AI
-[12/13/2026 10:06:20 INFO] Time = 2026-12-09 title = VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation author = Saeid Rajabi (udel.edu) repo_url = None primary = cs.AI
-[12/13/2026 10:06:20 INFO] [LLM] dedup skip: paper_key = 2612.15725 (already seen, current category = cs.AI)
-[12/13/2026 10:06:20 INFO] Time = 2026-12-09 title = Coding Agents Can Hide and Restore Facts in Model Weights author = Avinash Goutham Aluguvelly (utexas.edu) repo_url = None primary = cs.AI
-[12/13/2026 10:06:20 INFO] Time = 2026-12-09 title = cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents author = Shiwali Mohan (polycog.ai) repo_url = None primary = cs.AI
-[12/13/2026 10:06:20 INFO] [LLM] dedup skip: paper_key = 2612.15379 (already seen, current category = cs.AI)
-[12/13/2026 10:06:21 INFO] Time = 2026-12-09 title = Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work author = Jiaji Deng repo_url = None primary = cs.RO
-[12/13/2026 10:06:21 INFO] Time = 2026-12-09 title = Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play author = Martin Bichler (tum.de) repo_url = None primary = cs.GT
-[12/13/2026 10:06:21 INFO] Time = 2026-12-09 title = Shared roots, national divides: Mapping the commercial data supply network for large language models author = Haolang Zhao (cam.ac.uk) repo_url = None primary = cs.AI
-[12/13/2026 10:06:21 INFO] [LLM] dedup skip: paper_key = 2612.15271 (already seen, current category = cs.AI)
-[12/13/2026 10:06:22 INFO] Time = 2026-12-09 title = Graph-Coupled Cyber-Operations Planning: A Colored Petri-Net Planner over a Property-Graph Operational Memory author = Kristina Bodeman (nps.edu) repo_url = None primary = cs.CR
-[12/13/2026 10:06:22 INFO] [LLM] total unique papers after dedup = 96
-[12/13/2026 10:06:22 INFO] GET daily papers end
-[12/13/2026 10:06:22 INFO] Update Readme finished
-[12/13/2026 10:06:22 INFO] Update GitPage finished
-[12/14/2026 10:52:57 INFO] config = {'base_url': 'https://arxiv.paperswithcode.com/api/v0/papers/', 'user_name': 'Vincentqyw', 'repo_name': 'cv-arxiv-daily', 'show_authors': True, 'show_links': True, 'show_badge': True, 'max_results': 10, 'publish_readme': True, 'publish_gitpage': True, 'publish_wechat': False, 'json_readme_path': './docs/cv-arxiv-daily.json', 'json_gitpage_path': './docs/cv-arxiv-daily-web.json', 'json_wechat_path': './docs/cv-arxiv-daily-wechat.json', 'md_readme_path': 'README.md', 'md_gitpage_path': './docs/index.md', 'md_wechat_path': './docs/wechat.md', 'logging_path': 'run.log', 'update_code_link_num': 200, 'keywords': {'Recsys': {'description': '推荐系统', 'categories': {'cs.IR': 20, 'cs.LG': 10, 'cs.CL': 10, 'cs.AI': 10}, 'query': '(\n  ti:"recommendation system" OR abs:"recommendation system"\n  OR ti:"recommender system" OR abs:"recommender system"\n  OR ti:"recommendation" OR abs:"recommendation"\n  OR ti:"recsys" OR abs:"recsys"\n  OR ti:"collaborative filtering" OR abs:"collaborative filtering"\n  OR ti:"matrix factorization" OR abs:"matrix factorization"\n  OR ti:"sequential recommendation" OR abs:"sequential recommendation"\n  OR ti:"session-based recommendation" OR abs:"session-based recommendation"\n  OR ti:"click-through rate" OR abs:"click-through rate"\n  OR ti:"CTR prediction" OR abs:"CTR prediction"\n  OR ti:"conversion rate prediction" OR abs:"conversion rate prediction"\n  OR ti:"CVR prediction" OR abs:"CVR prediction"\n  OR ti:"user engagement" OR abs:"user engagement"\n  OR ti:"engagement prediction" OR abs:"engagement prediction"\n  OR ti:"user behavior modeling" OR abs:"user behavior modeling"\n  OR ti:"user interest" OR abs:"user interest"\n  OR ti:"user modeling" OR abs:"user modeling"\n  OR ti:"personalization" OR abs:"personalization"\n  OR ti:"personalized ranking" OR abs:"personalized ranking"\n  OR ti:"learning to rank" OR abs:"learning to rank"\n  OR ti:"ranking model" OR abs:"ranking model"\n  OR ti:"retrieval and ranking" OR abs:"retrieval and ranking"\n  OR ti:"candidate generation" OR abs:"candidate generation"\n  OR ti:"feature interaction" OR abs:"feature interaction"\n  OR ti:"advertising system" OR abs:"advertising system"\n  OR ti:"computational advertising" OR abs:"computational advertising"\n  OR ti:"online advertising" OR abs:"online advertising"\n  OR abs:"advertising"\n  OR ti:"search engine" OR abs:"search engine"\n  OR ti:"sponsored search" OR abs:"sponsored search"\n  OR ti:"cold start" OR abs:"cold-start recommendation"\n)\n', 'max_results': 20, 'sort_by': 'submitted_date', 'sort_order': 'descending'}, 'Recsys LLM': {'description': '推荐系统&大模型', 'categories': {'cs.IR': 20, 'cs.LG': 10, 'cs.CL': 10, 'cs.AI': 10}, 'query': '(\n  ti:"recommendation system" OR abs:"recommendation system"\n  OR ti:"recommender system" OR abs:"recommender system"\n  OR ti:"recommendation" OR abs:"recommendation"\n  OR ti:"recsys" OR abs:"recsys"\n  OR ti:"collaborative filtering" OR abs:"collaborative filtering"\n  OR ti:"sequential recommendation" OR abs:"sequential recommendation"\n  OR ti:"click-through rate" OR abs:"click-through rate"\n  OR ti:"CTR prediction" OR abs:"CTR prediction"\n  OR ti:"user engagement" OR abs:"user engagement"\n  OR ti:"user behavior modeling" OR abs:"user behavior modeling"\n  OR ti:"personalization" OR abs:"personalization"\n  OR ti:"learning to rank" OR abs:"learning to rank"\n  OR ti:"advertising system" OR abs:"advertising system"\n  OR abs:"advertising"\n  OR ti:"search engine" OR abs:"search engine"\n) AND (ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model")\n', 'max_results': 20, 'sort_by': 'submitted_date', 'sort_order': 'descending'}, 'LLM': {'description': '大模型论文', 'categories': ['cs.CL', 'cs.IR', 'cs.LG', 'cs.AI'], 'query': '(ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model") AND (abs:"chatgpt" OR abs:"openai" OR abs:"gpt" OR abs:"claude" OR abs:"gemini" OR abs:"llama" OR abs:"mistral" OR abs:"deepseek" OR abs:"moonshot" OR abs:"kimi" OR abs:"internlm" OR abs:"qwen" OR abs:"baichuan" OR abs:"glm" OR abs:"pangu" OR abs:"minimax" OR abs:"minimaxgpt" OR abs:"doubao" OR abs:"bytedance" OR abs:"google" OR abs:"apple" OR abs:"deepmind")\n', 'max_results': 30, 'sort_by': 'submitted_date', 'sort_order': 'descending'}}}
-[12/14/2026 10:52:57 INFO] Update Paper Link = False
-[12/14/2026 10:52:57 INFO] GET daily papers begin
-[12/14/2026 10:52:57 INFO] Download Topic: Recsys
-[12/14/2026 10:52:57 INFO] Query: {'description': '推荐系统', 'categories': {'cs.IR': 20, 'cs.LG': 10, 'cs.CL': 10, 'cs.AI': 10}, 'query': '(\n  ti:"recommendation system" OR abs:"recommendation system"\n  OR ti:"recommender system" OR abs:"recommender system"\n  OR ti:"recommendation" OR abs:"recommendation"\n  OR ti:"recsys" OR abs:"recsys"\n  OR ti:"collaborative filtering" OR abs:"collaborative filtering"\n  OR ti:"matrix factorization" OR abs:"matrix factorization"\n  OR ti:"sequential recommendation" OR abs:"sequential recommendation"\n  OR ti:"session-based recommendation" OR abs:"session-based recommendation"\n  OR ti:"click-through rate" OR abs:"click-through rate"\n  OR ti:"CTR prediction" OR abs:"CTR prediction"\n  OR ti:"conversion rate prediction" OR abs:"conversion rate prediction"\n  OR ti:"CVR prediction" OR abs:"CVR prediction"\n  OR ti:"user engagement" OR abs:"user engagement"\n  OR ti:"engagement prediction" OR abs:"engagement prediction"\n  OR ti:"user behavior modeling" OR abs:"user behavior modeling"\n  OR ti:"user interest" OR abs:"user interest"\n  OR ti:"user modeling" OR abs:"user modeling"\n  OR ti:"personalization" OR abs:"personalization"\n  OR ti:"personalized ranking" OR abs:"personalized ranking"\n  OR ti:"learning to rank" OR abs:"learning to rank"\n  OR ti:"ranking model" OR abs:"ranking model"\n  OR ti:"retrieval and ranking" OR abs:"retrieval and ranking"\n  OR ti:"candidate generation" OR abs:"candidate generation"\n  OR ti:"feature interaction" OR abs:"feature interaction"\n  OR ti:"advertising system" OR abs:"advertising system"\n  OR ti:"computational advertising" OR abs:"computational advertising"\n  OR ti:"online advertising" OR abs:"online advertising"\n  OR abs:"advertising"\n  OR ti:"search engine" OR abs:"search engine"\n  OR ti:"sponsored search" OR abs:"sponsored search"\n  OR ti:"cold start" OR abs:"cold-start recommendation"\n)\n', 'max_results': 20, 'sort_by': 'submitted_date', 'sort_order': 'descending'}
-[12/14/2026 10:52:57 INFO] Final Query: (cat:cs.IR) AND (
-  ti:"recommendation system" OR abs:"recommendation system"
-  OR ti:"recommender system" OR abs:"recommender system"
-  OR ti:"recommendation" OR abs:"recommendation"
-  OR ti:"recsys" OR abs:"recsys"
-  OR ti:"collaborative filtering" OR abs:"collaborative filtering"
-  OR ti:"matrix factorization" OR abs:"matrix factorization"
-  OR ti:"sequential recommendation" OR abs:"sequential recommendation"
-  OR ti:"session-based recommendation" OR abs:"session-based recommendation"
-  OR ti:"click-through rate" OR abs:"click-through rate"
-  OR ti:"CTR prediction" OR abs:"CTR prediction"
-  OR ti:"conversion rate prediction" OR abs:"conversion rate prediction"
-  OR ti:"CVR prediction" OR abs:"CVR prediction"
-  OR ti:"user engagement" OR abs:"user engagement"
-  OR ti:"engagement prediction" OR abs:"engagement prediction"
-  OR ti:"user behavior modeling" OR abs:"user behavior modeling"
-  OR ti:"user interest" OR abs:"user interest"
-  OR ti:"user modeling" OR abs:"user modeling"
-  OR ti:"personalization" OR abs:"personalization"
-  OR ti:"personalized ranking" OR abs:"personalized ranking"
-  OR ti:"learning to rank" OR abs:"learning to rank"
-  OR ti:"ranking model" OR abs:"ranking model"
-  OR ti:"retrieval and ranking" OR abs:"retrieval and ranking"
-  OR ti:"candidate generation" OR abs:"candidate generation"
-  OR ti:"feature interaction" OR abs:"feature interaction"
-  OR ti:"advertising system" OR abs:"advertising system"
-  OR ti:"computational advertising" OR abs:"computational advertising"
-  OR ti:"online advertising" OR abs:"online advertising"
-  OR abs:"advertising"
-  OR ti:"search engine" OR abs:"search engine"
-  OR ti:"sponsored search" OR abs:"sponsored search"
-  OR ti:"cold start" OR abs:"cold-start recommendation"
-)
-[12/14/2026 10:52:57 INFO] [Recsys] Searching category = cs.IR, per_category_quota = 20
-[12/14/2026 10:52:57 INFO] Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=%28cat%3Acs.IR%29+AND+%28%0A++ti%3A%22recommendation+system%22+OR+abs%3A%22recommendation+system%22%0A++OR+ti%3A%22recommender+system%22+OR+abs%3A%22recommender+system%22%0A++OR+ti%3A%22recommendation%22+OR+abs%3A%22recommendation%22%0A++OR+ti%3A%22recsys%22+OR+abs%3A%22recsys%22%0A++OR+ti%3A%22collaborative+filtering%22+OR+abs%3A%22collaborative+filtering%22%0A++OR+ti%3A%22matrix+factorization%22+OR+abs%3A%22matrix+factorization%22%0A++OR+ti%3A%22sequential+recommendation%22+OR+abs%3A%22sequential+recommendation%22%0A++OR+ti%3A%22session-based+recommendation%22+OR+abs%3A%22session-based+recommendation%22%0A++OR+ti%3A%22click-through+rate%22+OR+abs%3A%22click-through+rate%22%0A++OR+ti%3A%22CTR+prediction%22+OR+abs%3A%22CTR+prediction%22%0A++OR+ti%3A%22conversion+rate+prediction%22+OR+abs%3A%22conversion+rate+prediction%22%0A++OR+ti%3A%22CVR+prediction%22+OR+abs%3A%22CVR+prediction%22%0A++OR+ti%3A%22user+engagement%22+OR+abs%3A%22user+engagement%22%0A++OR+ti%3A%22engagement+prediction%22+OR+abs%3A%22engagement+prediction%22%0A++OR+ti%3A%22user+behavior+modeling%22+OR+abs%3A%22user+behavior+modeling%22%0A++OR+ti%3A%22user+interest%22+OR+abs%3A%22user+interest%22%0A++OR+ti%3A%22user+modeling%22+OR+abs%3A%22user+modeling%22%0A++OR+ti%3A%22personalization%22+OR+abs%3A%22personalization%22%0A++OR+ti%3A%22personalized+ranking%22+OR+abs%3A%22personalized+ranking%22%0A++OR+ti%3A%22learning+to+rank%22+OR+abs%3A%22learning+to+rank%22%0A++OR+ti%3A%22ranking+model%22+OR+abs%3A%22ranking+model%22%0A++OR+ti%3A%22retrieval+and+ranking%22+OR+abs%3A%22retrieval+and+ranking%22%0A++OR+ti%3A%22candidate+generation%22+OR+abs%3A%22candidate+generation%22%0A++OR+ti%3A%22feature+interaction%22+OR+abs%3A%22feature+interaction%22%0A++OR+ti%3A%22advertising+system%22+OR+abs%3A%22advertising+system%22%0A++OR+ti%3A%22computational+advertising%22+OR+abs%3A%22computational+advertising%22%0A++OR+ti%3A%22online+advertising%22+OR+abs%3A%22online+advertising%22%0A++OR+abs%3A%22advertising%22%0A++OR+ti%3A%22search+engine%22+OR+abs%3A%22search+engine%22%0A++OR+ti%3A%22sponsored+search%22+OR+abs%3A%22sponsored+search%22%0A++OR+ti%3A%22cold+start%22+OR+abs%3A%22cold-start+recommendation%22%0A%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
-[12/14/2026 10:52:58 INFO] Got first page: 100 of 12800 total results
-[12/14/2026 10:52:58 INFO] Time = 2026-12-11 title = SnapIR: Capturing Web Search Over Time author = Jüri Keller repo_url = None primary = cs.IR
-[12/14/2026 10:52:58 INFO] Time = 2026-12-11 title = Temporal Dynamics of Topical Relevance author = Jüri Keller repo_url = None primary = cs.IR
-[12/14/2026 10:52:58 INFO] Time = 2026-12-10 title = Factorizing Sequences for Generative Recommendation author = Ahmad Bin Rabiah (ucsd.edu) repo_url = None primary = cs.IR
-[12/14/2026 10:52:58 INFO] Time = 2026-12-10 title = Can Coding Agents Build Search Engines? author = Jianlyu Chen (mail.ustc.edu.cn) repo_url = None primary = cs.IR
-[12/14/2026 10:52:59 INFO] Time = 2026-12-10 title = Beyond Asset Recurrence: Transition-Specific Evaluation for Signed Next-Basket Recommendation author = Ji-Yuan Lo (ntu.edu.tw) repo_url = None primary = cs.IR
-[12/14/2026 10:52:59 INFO] Time = 2026-12-10 title = Fill in the Blanks: Efficient Cloze-Based User Profiling for Personalized Recommendation author = Hongren Wang (e.ntu.edu.sg) repo_url = None primary = cs.IR
-[12/14/2026 10:52:59 INFO] Time = 2026-12-10 title = How to Train Your Recommender: Ensuring Long-term Fairness author = Tahsin Alamgir Kheya (deakin.edu.au) repo_url = None primary = cs.IR
-[12/14/2026 10:52:59 INFO] Time = 2026-12-09 title = RoLGaL: Robust Learning for CVR Prediction via Guardrail-Guided Labeling author = Xiaoli Gao (meta.com) repo_url = None primary = cs.LG
-[12/14/2026 10:52:59 INFO] Time = 2026-12-09 title = Learning-Free Attribute Hypergraphs for Relational Retrieval author = Tsuyoshi Yamashita (inl.ics.keio.ac.jp) repo_url = None primary = cs.IR
-[12/14/2026 10:52:59 INFO] Time = 2026-12-09 title = GRIPS: Evidence-grounded RAG for Sustainable Public Procurement author = Yingqiang Gao (uzh.ch) repo_url = None primary = cs.IR
-[12/14/2026 10:53:00 INFO] Time = 2026-12-09 title = Geometric Signatures of Compounding Error in Sequential Recommendation author = Pervez Shaik (gmail.com) repo_url = None primary = cs.IR
-[12/14/2026 10:53:00 INFO] Time = 2026-12-09 title = Auditing Title-Style Exposure Shifts in LLM Recommenders with Item Title Generation author = Jie Zhao (chd.edu.cn) repo_url = None primary = cs.IR
-[12/14/2026 10:53:00 INFO] Time = 2026-12-10 title = Objective vs. Subjective Content Understanding: Quantifying the Gap Between World Knowledge in Foundation Models And User Behavior For Short-Video Engagement Forecast author = Hao Yu (meta.com) repo_url = None primary = cs.IR
-[12/14/2026 10:53:00 INFO] Time = 2026-12-08 title = Evaluating Vector Search at Fixed Retrieval Quality: A Cross-Architecture CPU Benchmark of ANN Libraries author = Marko Sladojevic (uns.ac.rs) repo_url = https://github.com/mrsladoje/sweet-search primary = cs.IR
-[12/14/2026 10:53:00 INFO] Time = 2026-12-08 title = MaxSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels for ColBERT-Style Reranking author = Marko Sladojevic (uns.ac.rs) repo_url = https://github.com/mrsladoje/sweet-search primary = cs.IR
-[12/14/2026 10:53:01 INFO] Time = 2026-12-08 title = A Text-Attentive GCN for Scholarly Paper Recommendation on the AMiner Citation Network author = Naman Chawla (gmail.com) repo_url = None primary = cs.IR
-[12/14/2026 10:53:01 INFO] Time = 2026-12-08 title = Do Re-ranking Weights Selected on Interaction Logs Respect an Accuracy Budget? Evidence from KuaiRec author = Zhe Dong repo_url = None primary = cs.IR
-[12/14/2026 10:53:01 INFO] Time = 2026-12-08 title = When the Best Items Disappear First: Availability Bias in Recommender Systems author = Wenjun Zhou repo_url = None primary = cs.IR
-[12/14/2026 10:53:01 INFO] Time = 2026-12-08 title = EvoUSR: Self-Evolving Expert Teachers for Low-Resource User Simulation in Recommender Systems author = Chenghao Yang (myhexin.com) repo_url = None primary = cs.IR
-[12/14/2026 10:53:01 INFO] Time = 2026-12-08 title = GRAM-RR: Generative Rationale Alignment for Multi-Intent Retrieval and Ranking in E-commerce Search author = Chunyuan Yuan (gmail.com) repo_url = None primary = cs.IR
-[12/14/2026 10:53:01 INFO] Final Query: (cat:cs.LG) AND (
-  ti:"recommendation system" OR abs:"recommendation system"
-  OR ti:"recommender system" OR abs:"recommender system"
-  OR ti:"recommendation" OR abs:"recommendation"
-  OR ti:"recsys" OR abs:"recsys"
-  OR ti:"collaborative filtering" OR abs:"collaborative filtering"
-  OR ti:"matrix factorization" OR abs:"matrix factorization"
-  OR ti:"sequential recommendation" OR abs:"sequential recommendation"
-  OR ti:"session-based recommendation" OR abs:"session-based recommendation"
-  OR ti:"click-through rate" OR abs:"click-through rate"
-  OR ti:"CTR prediction" OR abs:"CTR prediction"
-  OR ti:"conversion rate prediction" OR abs:"conversion rate prediction"
-  OR ti:"CVR prediction" OR abs:"CVR prediction"
-  OR ti:"user engagement" OR abs:"user engagement"
-  OR ti:"engagement prediction" OR abs:"engagement prediction"
-  OR ti:"user behavior modeling" OR abs:"user behavior modeling"
-  OR ti:"user interest" OR abs:"user interest"
-  OR ti:"user modeling" OR abs:"user modeling"
-  OR ti:"personalization" OR abs:"personalization"
-  OR ti:"personalized ranking" OR abs:"personalized ranking"
-  OR ti:"learning to rank" OR abs:"learning to rank"
-  OR ti:"ranking model" OR abs:"ranking model"
-  OR ti:"retrieval and ranking" OR abs:"retrieval and ranking"
-  OR ti:"candidate generation" OR abs:"candidate generation"
-  OR ti:"feature interaction" OR abs:"feature interaction"
-  OR ti:"advertising system" OR abs:"advertising system"
-  OR ti:"computational advertising" OR abs:"computational advertising"
-  OR ti:"online advertising" OR abs:"online advertising"
-  OR abs:"advertising"
-  OR ti:"search engine" OR abs:"search engine"
-  OR ti:"sponsored search" OR abs:"sponsored search"
-  OR ti:"cold start" OR abs:"cold-start recommendation"
-)
-[12/14/2026 10:53:01 INFO] [Recsys] Searching category = cs.LG, per_category_quota = 10
-[12/14/2026 10:53:01 INFO] Sleeping: 1.484668 seconds
-[12/14/2026 10:53:03 INFO] Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=%28cat%3Acs.LG%29+AND+%28%0A++ti%3A%22recommendation+system%22+OR+abs%3A%22recommendation+system%22%0A++OR+ti%3A%22recommender+system%22+OR+abs%3A%22recommender+system%22%0A++OR+ti%3A%22recommendation%22+OR+abs%3A%22recommendation%22%0A++OR+ti%3A%22recsys%22+OR+abs%3A%22recsys%22%0A++OR+ti%3A%22collaborative+filtering%22+OR+abs%3A%22collaborative+filtering%22%0A++OR+ti%3A%22matrix+factorization%22+OR+abs%3A%22matrix+factorization%22%0A++OR+ti%3A%22sequential+recommendation%22+OR+abs%3A%22sequential+recommendation%22%0A++OR+ti%3A%22session-based+recommendation%22+OR+abs%3A%22session-based+recommendation%22%0A++OR+ti%3A%22click-through+rate%22+OR+abs%3A%22click-through+rate%22%0A++OR+ti%3A%22CTR+prediction%22+OR+abs%3A%22CTR+prediction%22%0A++OR+ti%3A%22conversion+rate+prediction%22+OR+abs%3A%22conversion+rate+prediction%22%0A++OR+ti%3A%22CVR+prediction%22+OR+abs%3A%22CVR+prediction%22%0A++OR+ti%3A%22user+engagement%22+OR+abs%3A%22user+engagement%22%0A++OR+ti%3A%22engagement+prediction%22+OR+abs%3A%22engagement+prediction%22%0A++OR+ti%3A%22user+behavior+modeling%22+OR+abs%3A%22user+behavior+modeling%22%0A++OR+ti%3A%22user+interest%22+OR+abs%3A%22user+interest%22%0A++OR+ti%3A%22user+modeling%22+OR+abs%3A%22user+modeling%22%0A++OR+ti%3A%22personalization%22+OR+abs%3A%22personalization%22%0A++OR+ti%3A%22personalized+ranking%22+OR+abs%3A%22personalized+ranking%22%0A++OR+ti%3A%22learning+to+rank%22+OR+abs%3A%22learning+to+rank%22%0A++OR+ti%3A%22ranking+model%22+OR+abs%3A%22ranking+model%22%0A++OR+ti%3A%22retrieval+and+ranking%22+OR+abs%3A%22retrieval+and+ranking%22%0A++OR+ti%3A%22candidate+generation%22+OR+abs%3A%22candidate+generation%22%0A++OR+ti%3A%22feature+interaction%22+OR+abs%3A%22feature+interaction%22%0A++OR+ti%3A%22advertising+system%22+OR+abs%3A%22advertising+system%22%0A++OR+ti%3A%22computational+advertising%22+OR+abs%3A%22computational+advertising%22%0A++OR+ti%3A%22online+advertising%22+OR+abs%3A%22online+advertising%22%0A++OR+abs%3A%22advertising%22%0A++OR+ti%3A%22search+engine%22+OR+abs%3A%22search+engine%22%0A++OR+ti%3A%22sponsored+search%22+OR+abs%3A%22sponsored+search%22%0A++OR+ti%3A%22cold+start%22+OR+abs%3A%22cold-start+recommendation%22%0A%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
-[12/14/2026 10:53:03 INFO] Got first page: 100 of 18652 total results
-[12/14/2026 10:53:04 INFO] Time = 2026-12-11 title = musicspace: Interactive Visualization of Music Recommendation Embedding Spaces author = Shober Akbari repo_url = None primary = cs.AI
-[12/14/2026 10:53:04 INFO] Time = 2026-12-11 title = FedIBS: Federated Vision-Language Adaptation via Intrinsic Bias Selection author = Xiaoming Wu (qlu.edu.cn) repo_url = None primary = cs.LG
-[12/14/2026 10:53:04 INFO] Time = 2026-12-11 title = Bayesian Hamiltonian Neural Networks for Scalable Probabilistic Dynamics Learning author = Matthis R. Vosberg (STUD.UNI-HANNOVER.DE) repo_url = None primary = cs.LG
-[12/14/2026 10:53:04 INFO] Time = 2026-12-11 title = CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation author = Kyungkeon Chung (uxf.ai) repo_url = None primary = cs.LG
-[12/14/2026 10:53:05 INFO] Time = 2026-12-11 title = Interpretable Bangla Fake News Classification Using BERT and Traditional Machine Learning Approaches author = Ramisa Anan (g.bracu.ac.bd) repo_url = None primary = cs.LG
-[12/14/2026 10:53:06 INFO] Time = 2026-12-11 title = Answer likelihood and person-specific recall after a training context change author = Rory Garland (hotmail.com) repo_url = None primary = cs.LG
-[12/14/2026 10:53:06 INFO] [Recsys] dedup skip: paper_key = 2612.17611 (already seen, current category = cs.LG)
-[12/14/2026 10:53:06 INFO] Time = 2026-12-10 title = AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems author = Yueli He (cornell.edu) repo_url = None primary = cs.LG
-[12/14/2026 10:53:06 INFO] Time = 2026-12-10 title = RSIGames-PlayBench: Versioned Real-Time Game Evaluation Data, Score Recalculation, and Evidence Boundaries author = Lin Wang repo_url = https://github.com/Coolnextai/RSIGames-PlayBench primary = cs.AI
-[12/14/2026 10:53:06 INFO] Time = 2026-12-10 title = Benchmarking Causal Machine Learning for Heterogeneous Dose-Response in African Smallholder Agriculture author = Diego Quintero (wur.nl) repo_url = None primary = cs.LG
-[12/14/2026 10:53:06 INFO] Final Query: (cat:cs.CL) AND (
-  ti:"recommendation system" OR abs:"recommendation system"
-  OR ti:"recommender system" OR abs:"recommender system"
-  OR ti:"recommendation" OR abs:"recommendation"
-  OR ti:"recsys" OR abs:"recsys"
-  OR ti:"collaborative filtering" OR abs:"collaborative filtering"
-  OR ti:"matrix factorization" OR abs:"matrix factorization"
-  OR ti:"sequential recommendation" OR abs:"sequential recommendation"
-  OR ti:"session-based recommendation" OR abs:"session-based recommendation"
-  OR ti:"click-through rate" OR abs:"click-through rate"
-  OR ti:"CTR prediction" OR abs:"CTR prediction"
-  OR ti:"conversion rate prediction" OR abs:"conversion rate prediction"
-  OR ti:"CVR prediction" OR abs:"CVR prediction"
-  OR ti:"user engagement" OR abs:"user engagement"
-  OR ti:"engagement prediction" OR abs:"engagement prediction"
-  OR ti:"user behavior modeling" OR abs:"user behavior modeling"
-  OR ti:"user interest" OR abs:"user interest"
-  OR ti:"user modeling" OR abs:"user modeling"
-  OR ti:"personalization" OR abs:"personalization"
-  OR ti:"personalized ranking" OR abs:"personalized ranking"
-  OR ti:"learning to rank" OR abs:"learning to rank"
-  OR ti:"ranking model" OR abs:"ranking model"
-  OR ti:"retrieval and ranking" OR abs:"retrieval and ranking"
-  OR ti:"candidate generation" OR abs:"candidate generation"
-  OR ti:"feature interaction" OR abs:"feature interaction"
-  OR ti:"advertising system" OR abs:"advertising system"
-  OR ti:"computational advertising" OR abs:"computational advertising"
-  OR ti:"online advertising" OR abs:"online advertising"
-  OR abs:"advertising"
-  OR ti:"search engine" OR abs:"search engine"
-  OR ti:"sponsored search" OR abs:"sponsored search"
-  OR ti:"cold start" OR abs:"cold-start recommendation"
-)
-[12/14/2026 10:53:06 INFO] [Recsys] Searching category = cs.CL, per_category_quota = 10
-[12/14/2026 10:53:06 INFO] Sleeping: 2.230998 seconds
-[12/14/2026 10:53:08 INFO] Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CL%29+AND+%28%0A++ti%3A%22recommendation+system%22+OR+abs%3A%22recommendation+system%22%0A++OR+ti%3A%22recommender+system%22+OR+abs%3A%22recommender+system%22%0A++OR+ti%3A%22recommendation%22+OR+abs%3A%22recommendation%22%0A++OR+ti%3A%22recsys%22+OR+abs%3A%22recsys%22%0A++OR+ti%3A%22collaborative+filtering%22+OR+abs%3A%22collaborative+filtering%22%0A++OR+ti%3A%22matrix+factorization%22+OR+abs%3A%22matrix+factorization%22%0A++OR+ti%3A%22sequential+recommendation%22+OR+abs%3A%22sequential+recommendation%22%0A++OR+ti%3A%22session-based+recommendation%22+OR+abs%3A%22session-based+recommendation%22%0A++OR+ti%3A%22click-through+rate%22+OR+abs%3A%22click-through+rate%22%0A++OR+ti%3A%22CTR+prediction%22+OR+abs%3A%22CTR+prediction%22%0A++OR+ti%3A%22conversion+rate+prediction%22+OR+abs%3A%22conversion+rate+prediction%22%0A++OR+ti%3A%22CVR+prediction%22+OR+abs%3A%22CVR+prediction%22%0A++OR+ti%3A%22user+engagement%22+OR+abs%3A%22user+engagement%22%0A++OR+ti%3A%22engagement+prediction%22+OR+abs%3A%22engagement+prediction%22%0A++OR+ti%3A%22user+behavior+modeling%22+OR+abs%3A%22user+behavior+modeling%22%0A++OR+ti%3A%22user+interest%22+OR+abs%3A%22user+interest%22%0A++OR+ti%3A%22user+modeling%22+OR+abs%3A%22user+modeling%22%0A++OR+ti%3A%22personalization%22+OR+abs%3A%22personalization%22%0A++OR+ti%3A%22personalized+ranking%22+OR+abs%3A%22personalized+ranking%22%0A++OR+ti%3A%22learning+to+rank%22+OR+abs%3A%22learning+to+rank%22%0A++OR+ti%3A%22ranking+model%22+OR+abs%3A%22ranking+model%22%0A++OR+ti%3A%22retrieval+and+ranking%22+OR+abs%3A%22retrieval+and+ranking%22%0A++OR+ti%3A%22candidate+generation%22+OR+abs%3A%22candidate+generation%22%0A++OR+ti%3A%22feature+interaction%22+OR+abs%3A%22feature+interaction%22%0A++OR+ti%3A%22advertising+system%22+OR+abs%3A%22advertising+system%22%0A++OR+ti%3A%22computational+advertising%22+OR+abs%3A%22computational+advertising%22%0A++OR+ti%3A%22online+advertising%22+OR+abs%3A%22online+advertising%22%0A++OR+abs%3A%22advertising%22%0A++OR+ti%3A%22search+engine%22+OR+abs%3A%22search+engine%22%0A++OR+ti%3A%22sponsored+search%22+OR+abs%3A%22sponsored+search%22%0A++OR+ti%3A%22cold+start%22+OR+abs%3A%22cold-start+recommendation%22%0A%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
-[12/14/2026 10:53:11 INFO] Got first page: 100 of 8833 total results
-[12/14/2026 10:53:11 INFO] Time = 2026-12-11 title = Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation author = Yi-Kai Yang (gmail.com) repo_url = None primary = cs.CR
-[12/14/2026 10:53:12 INFO] Time = 2026-12-11 title = Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy author = Faith Sang repo_url = None primary = cs.AI
-[12/14/2026 10:53:12 INFO] Time = 2026-12-10 title = Learning How to Ask: Closing the User Information Gap through Multi-Turn Interactions author = Brihi Joshi (usc.edu) repo_url = https://brihijoshi.github.io/bluepen/ primary = cs.CL
-[12/14/2026 10:53:12 INFO] [Recsys] dedup skip: paper_key = 2612.16984 (already seen, current category = cs.CL)
-[12/14/2026 10:53:12 INFO] Time = 2026-12-10 title = Cross-Lingual Parity in Candidate-Job Matching: Twin-Rank Evaluation of Multilingual Resume Retrieval author = Sai Yashwant (manpowergroup.com) repo_url = None primary = cs.CL
-[12/14/2026 10:53:12 INFO] Time = 2026-12-10 title = Large Language Models in Historical Studies: From Short Answer Scoring to Subject Indexing author = Georg Hofmann repo_url = None primary = cs.CL
-[12/14/2026 10:53:12 INFO] Time = 2026-12-10 title = EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents author = Nicholas Kluge Corrêa repo_url = None primary = cs.AI
-[12/14/2026 10:53:12 INFO] Time = 2026-12-10 title = Regional Language and Artificial Intelligence in the Era of Digital Transformation: Position Paper on the Future of Regional Language Research author = Network for Regional Language repo_url = None primary = cs.CL
-[12/14/2026 10:53:12 INFO] Time = 2026-12-09 title = Question-Bottleneck Scoring: Decomposing Expert Judgment into Questions for Decision Models author = Jason Fan repo_url = https://github.com/finic-ai/question-bottleneck-scoring primary = cs.LG
-[12/14/2026 10:53:13 INFO] Time = 2026-12-09 title = A Survey on Representing Linguistic Style: Challenges and Opportunities author = Anna Wegmann (uu.nl) repo_url = https://annawegmann.github.io/StyleSurvey/ primary = cs.CL
-[12/14/2026 10:53:13 INFO] Final Query: (cat:cs.AI) AND (
-  ti:"recommendation system" OR abs:"recommendation system"
-  OR ti:"recommender system" OR abs:"recommender system"
-  OR ti:"recommendation" OR abs:"recommendation"
-  OR ti:"recsys" OR abs:"recsys"
-  OR ti:"collaborative filtering" OR abs:"collaborative filtering"
-  OR ti:"matrix factorization" OR abs:"matrix factorization"
-  OR ti:"sequential recommendation" OR abs:"sequential recommendation"
-  OR ti:"session-based recommendation" OR abs:"session-based recommendation"
-  OR ti:"click-through rate" OR abs:"click-through rate"
-  OR ti:"CTR prediction" OR abs:"CTR prediction"
-  OR ti:"conversion rate prediction" OR abs:"conversion rate prediction"
-  OR ti:"CVR prediction" OR abs:"CVR prediction"
-  OR ti:"user engagement" OR abs:"user engagement"
-  OR ti:"engagement prediction" OR abs:"engagement prediction"
-  OR ti:"user behavior modeling" OR abs:"user behavior modeling"
-  OR ti:"user interest" OR abs:"user interest"
-  OR ti:"user modeling" OR abs:"user modeling"
-  OR ti:"personalization" OR abs:"personalization"
-  OR ti:"personalized ranking" OR abs:"personalized ranking"
-  OR ti:"learning to rank" OR abs:"learning to rank"
-  OR ti:"ranking model" OR abs:"ranking model"
-  OR ti:"retrieval and ranking" OR abs:"retrieval and ranking"
-  OR ti:"candidate generation" OR abs:"candidate generation"
-  OR ti:"feature interaction" OR abs:"feature interaction"
-  OR ti:"advertising system" OR abs:"advertising system"
-  OR ti:"computational advertising" OR abs:"computational advertising"
-  OR ti:"online advertising" OR abs:"online advertising"
-  OR abs:"advertising"
-  OR ti:"search engine" OR abs:"search engine"
-  OR ti:"sponsored search" OR abs:"sponsored search"
-  OR ti:"cold start" OR abs:"cold-start recommendation"
-)
-[12/14/2026 10:53:13 INFO] [Recsys] Searching category = cs.AI, per_category_quota = 10
-[12/14/2026 10:53:13 INFO] Sleeping: 3.737772 seconds
-[12/14/2026 10:53:16 INFO] Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%29+AND+%28%0A++ti%3A%22recommendation+system%22+OR+abs%3A%22recommendation+system%22%0A++OR+ti%3A%22recommender+system%22+OR+abs%3A%22recommender+system%22%0A++OR+ti%3A%22recommendation%22+OR+abs%3A%22recommendation%22%0A++OR+ti%3A%22recsys%22+OR+abs%3A%22recsys%22%0A++OR+ti%3A%22collaborative+filtering%22+OR+abs%3A%22collaborative+filtering%22%0A++OR+ti%3A%22matrix+factorization%22+OR+abs%3A%22matrix+factorization%22%0A++OR+ti%3A%22sequential+recommendation%22+OR+abs%3A%22sequential+recommendation%22%0A++OR+ti%3A%22session-based+recommendation%22+OR+abs%3A%22session-based+recommendation%22%0A++OR+ti%3A%22click-through+rate%22+OR+abs%3A%22click-through+rate%22%0A++OR+ti%3A%22CTR+prediction%22+OR+abs%3A%22CTR+prediction%22%0A++OR+ti%3A%22conversion+rate+prediction%22+OR+abs%3A%22conversion+rate+prediction%22%0A++OR+ti%3A%22CVR+prediction%22+OR+abs%3A%22CVR+prediction%22%0A++OR+ti%3A%22user+engagement%22+OR+abs%3A%22user+engagement%22%0A++OR+ti%3A%22engagement+prediction%22+OR+abs%3A%22engagement+prediction%22%0A++OR+ti%3A%22user+behavior+modeling%22+OR+abs%3A%22user+behavior+modeling%22%0A++OR+ti%3A%22user+interest%22+OR+abs%3A%22user+interest%22%0A++OR+ti%3A%22user+modeling%22+OR+abs%3A%22user+modeling%22%0A++OR+ti%3A%22personalization%22+OR+abs%3A%22personalization%22%0A++OR+ti%3A%22personalized+ranking%22+OR+abs%3A%22personalized+ranking%22%0A++OR+ti%3A%22learning+to+rank%22+OR+abs%3A%22learning+to+rank%22%0A++OR+ti%3A%22ranking+model%22+OR+abs%3A%22ranking+model%22%0A++OR+ti%3A%22retrieval+and+ranking%22+OR+abs%3A%22retrieval+and+ranking%22%0A++OR+ti%3A%22candidate+generation%22+OR+abs%3A%22candidate+generation%22%0A++OR+ti%3A%22feature+interaction%22+OR+abs%3A%22feature+interaction%22%0A++OR+ti%3A%22advertising+system%22+OR+abs%3A%22advertising+system%22%0A++OR+ti%3A%22computational+advertising%22+OR+abs%3A%22computational+advertising%22%0A++OR+ti%3A%22online+advertising%22+OR+abs%3A%22online+advertising%22%0A++OR+abs%3A%22advertising%22%0A++OR+ti%3A%22search+engine%22+OR+abs%3A%22search+engine%22%0A++OR+ti%3A%22sponsored+search%22+OR+abs%3A%22sponsored+search%22%0A++OR+ti%3A%22cold+start%22+OR+abs%3A%22cold-start+recommendation%22%0A%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
-[12/14/2026 10:53:17 INFO] Got first page: 100 of 16843 total results
-[12/14/2026 10:53:17 INFO] [Recsys] dedup skip: paper_key = 2612.18837 (already seen, current category = cs.AI)
-[12/14/2026 10:53:17 INFO] [Recsys] dedup skip: paper_key = 2612.18742 (already seen, current category = cs.AI)
-[12/14/2026 10:53:17 INFO] [Recsys] dedup skip: paper_key = 2612.18630 (already seen, current category = cs.AI)
-[12/14/2026 10:53:18 INFO] Time = 2026-12-11 title = MDO: A File Format for Teaching LLMs to Define a Design Space author = Martin Lukasiewycz (axiomfab.org) repo_url = https://github.com/axiomfab/mdo primary = cs.AI
-[12/14/2026 10:53:18 INFO] Time = 2026-12-11 title = Agentic Artificial Intelligence for Distributed Large Multimodal Models author = Zhuoyu Yao repo_url = None primary = cs.AI
-[12/14/2026 10:53:18 INFO] Time = 2026-12-11 title = Partially Observable Multi-action Restless Multi-Armed Bandits: A Heuristic Approach author = Rahul Meshram (ee.iitm.ac.in) repo_url = None primary = eess.SY
-[12/14/2026 10:53:18 INFO] Time = 2026-12-11 title = CardKS: Residual Key-Structure Modeling for Long-Horizon Decisions author = Zhenxin Lin (gmail.com) repo_url = https://github.com/Calix-L/CardKS primary = cs.AI
-[12/14/2026 10:53:18 INFO] Time = 2026-12-11 title = Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation author = Anqi Zou (gmail.com) repo_url = None primary = cs.AI
-[12/14/2026 10:53:18 INFO] [Recsys] dedup skip: paper_key = 2612.17860 (already seen, current category = cs.AI)
-[12/14/2026 10:53:18 INFO] Time = 2026-12-11 title = From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems author = Rudrendu Kumar Paul (gmail.com) repo_url = None primary = cs.AI
-[12/14/2026 10:53:18 INFO] [Recsys] total unique papers after dedup = 44
-[12/14/2026 10:53:18 INFO] Download Topic: Recsys LLM
-[12/14/2026 10:53:18 INFO] Query: {'description': '推荐系统&大模型', 'categories': {'cs.IR': 20, 'cs.LG': 10, 'cs.CL': 10, 'cs.AI': 10}, 'query': '(\n  ti:"recommendation system" OR abs:"recommendation system"\n  OR ti:"recommender system" OR abs:"recommender system"\n  OR ti:"recommendation" OR abs:"recommendation"\n  OR ti:"recsys" OR abs:"recsys"\n  OR ti:"collaborative filtering" OR abs:"collaborative filtering"\n  OR ti:"sequential recommendation" OR abs:"sequential recommendation"\n  OR ti:"click-through rate" OR abs:"click-through rate"\n  OR ti:"CTR prediction" OR abs:"CTR prediction"\n  OR ti:"user engagement" OR abs:"user engagement"\n  OR ti:"user behavior modeling" OR abs:"user behavior modeling"\n  OR ti:"personalization" OR abs:"personalization"\n  OR ti:"learning to rank" OR abs:"learning to rank"\n  OR ti:"advertising system" OR abs:"advertising system"\n  OR abs:"advertising"\n  OR ti:"search engine" OR abs:"search engine"\n) AND (ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model")\n', 'max_results': 20, 'sort_by': 'submitted_date', 'sort_order': 'descending'}
-[12/14/2026 10:53:18 INFO] Final Query: (cat:cs.IR) AND (
-  ti:"recommendation system" OR abs:"recommendation system"
-  OR ti:"recommender system" OR abs:"recommender system"
-  OR ti:"recommendation" OR abs:"recommendation"
-  OR ti:"recsys" OR abs:"recsys"
-  OR ti:"collaborative filtering" OR abs:"collaborative filtering"
-  OR ti:"sequential recommendation" OR abs:"sequential recommendation"
-  OR ti:"click-through rate" OR abs:"click-through rate"
-  OR ti:"CTR prediction" OR abs:"CTR prediction"
-  OR ti:"user engagement" OR abs:"user engagement"
-  OR ti:"user behavior modeling" OR abs:"user behavior modeling"
-  OR ti:"personalization" OR abs:"personalization"
-  OR ti:"learning to rank" OR abs:"learning to rank"
-  OR ti:"advertising system" OR abs:"advertising system"
-  OR abs:"advertising"
-  OR ti:"search engine" OR abs:"search engine"
-) AND (ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model")
-[12/14/2026 10:53:18 INFO] [Recsys LLM] Searching category = cs.IR, per_category_quota = 20
-[12/14/2026 10:53:18 INFO] Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=%28cat%3Acs.IR%29+AND+%28%0A++ti%3A%22recommendation+system%22+OR+abs%3A%22recommendation+system%22%0A++OR+ti%3A%22recommender+system%22+OR+abs%3A%22recommender+system%22%0A++OR+ti%3A%22recommendation%22+OR+abs%3A%22recommendation%22%0A++OR+ti%3A%22recsys%22+OR+abs%3A%22recsys%22%0A++OR+ti%3A%22collaborative+filtering%22+OR+abs%3A%22collaborative+filtering%22%0A++OR+ti%3A%22sequential+recommendation%22+OR+abs%3A%22sequential+recommendation%22%0A++OR+ti%3A%22click-through+rate%22+OR+abs%3A%22click-through+rate%22%0A++OR+ti%3A%22CTR+prediction%22+OR+abs%3A%22CTR+prediction%22%0A++OR+ti%3A%22user+engagement%22+OR+abs%3A%22user+engagement%22%0A++OR+ti%3A%22user+behavior+modeling%22+OR+abs%3A%22user+behavior+modeling%22%0A++OR+ti%3A%22personalization%22+OR+abs%3A%22personalization%22%0A++OR+ti%3A%22learning+to+rank%22+OR+abs%3A%22learning+to+rank%22%0A++OR+ti%3A%22advertising+system%22+OR+abs%3A%22advertising+system%22%0A++OR+abs%3A%22advertising%22%0A++OR+ti%3A%22search+engine%22+OR+abs%3A%22search+engine%22%0A%29+AND+%28ti%3A%22large+language+model%22+OR+abs%3A%22large+language+model%22+OR+ti%3ALLM+OR+abs%3ALLM+OR+ti%3A%22language+model%22+OR+abs%3A%22language+model%22%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
-[12/14/2026 10:53:19 INFO] Got first page: 100 of 2337 total results
-[12/14/2026 10:53:20 INFO] Time = 2026-12-11 title = SnapIR: Capturing Web Search Over Time author = Jüri Keller repo_url = None primary = cs.IR
-[12/14/2026 10:53:20 INFO] Time = 2026-12-11 title = Temporal Dynamics of Topical Relevance author = Jüri Keller repo_url = None primary = cs.IR
-[12/14/2026 10:53:20 INFO] Time = 2026-12-10 title = Can Coding Agents Build Search Engines? author = Jianlyu Chen (mail.ustc.edu.cn) repo_url = None primary = cs.IR
-[12/14/2026 10:53:20 INFO] Time = 2026-12-10 title = Fill in the Blanks: Efficient Cloze-Based User Profiling for Personalized Recommendation author = Hongren Wang (e.ntu.edu.sg) repo_url = None primary = cs.IR
-[12/14/2026 10:53:20 INFO] Time = 2026-12-09 title = GRIPS: Evidence-grounded RAG for Sustainable Public Procurement author = Yingqiang Gao (uzh.ch) repo_url = None primary = cs.IR
-[12/14/2026 10:53:20 INFO] Time = 2026-12-09 title = Auditing Title-Style Exposure Shifts in LLM Recommenders with Item Title Generation author = Jie Zhao (chd.edu.cn) repo_url = None primary = cs.IR
-[12/14/2026 10:53:20 INFO] Time = 2026-12-08 title = EvoUSR: Self-Evolving Expert Teachers for Low-Resource User Simulation in Recommender Systems author = Chenghao Yang (myhexin.com) repo_url = None primary = cs.IR
-[12/14/2026 10:53:21 INFO] Time = 2026-12-08 title = ChemVD: Constructing Open-world Reaction Variable Spaces via Hierarchical Contrastive Alignment author = Pengxinag Cai (pjlab.org.cn) repo_url = None primary = cs.LG
-[12/14/2026 10:53:21 INFO] Time = 2026-12-07 title = Is There a "17" for Brands? Category-Specific Brand Associations in Real Consumer AI Prompts author = Benjamin Tannenbaum repo_url = None primary = cs.IR
-[12/14/2026 10:53:22 INFO] Time = 2026-12-07 title = Learning Semantic and Co-engagement Aware Embedding for Item-to-Item Recommendation author = Jingbing Wang (meta.com) repo_url = None primary = cs.IR
-[12/14/2026 10:53:22 INFO] Time = 2026-12-06 title = Diagnosing Cross-Domain Gains in LLM-Enhanced Sequential Recommendation author = Ruiying Liu (stu.xmu.edu.cn) repo_url = None primary = cs.IR
-[12/14/2026 10:53:22 INFO] Time = 2026-12-06 title = ADEPT: Adaptive Dual-Path Evolution with Per-User Tuning for Graph-Based Recommendation author = Xiaolong Luo (gmail.com) repo_url = None primary = cs.IR
-[12/14/2026 10:53:22 INFO] Time = 2026-12-05 title = Search, Sources and Facts: What Drives an LLM's Car-Brand Recommendations in Poland and Estonia author = Dmitrij Żatuchin (rankfor.ai) repo_url = None primary = cs.IR
-[12/14/2026 10:53:22 INFO] Time = 2026-12-05 title = Base-Preserving Boundary Calibration for LLM-Enhanced Sequential Recommendation author = Jinfeng Xu (ubc.ca) repo_url = None primary = cs.IR
-[12/14/2026 10:53:23 INFO] Time = 2026-12-05 title = A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization author = Jiawei Sun repo_url = None primary = cs.AI
-[12/14/2026 10:53:23 INFO] Time = 2026-12-07 title = LLM-Enhanced Multi-Hypergraph Diffusion Network for API Recommendation author = Haobing Liu (ouc.edu.cn) repo_url = None primary = cs.IR
-[12/14/2026 10:53:23 INFO] Time = 2026-12-04 title = Vision-Language Identity Reranking for Text-to-Image Person Retrieval author = Jiayi Ni repo_url = None primary = cs.CV
-[12/14/2026 10:53:23 INFO] Time = 2026-12-03 title = Ranking Beyond Retrieval: Bounded Personalization, LLM Reranking and Exact-Name Resolution for Enterprise MCP Tool Discovery author = Olympia Saha repo_url = None primary = cs.IR
-[12/14/2026 10:53:24 INFO] Time = 2026-12-03 title = HAFAR: Hallucination-Aware Filtering and Augmentation Refinement for LLM-Augmented Recommender Systems author = Faisal Baber (hse.ru) repo_url = https://github.com/BaberFaisal/Hallucination-Aware-Filtering-for-LLM-Augmented-Recommender-Systems primary = cs.IR
-[12/14/2026 10:53:24 INFO] Time = 2026-12-03 title = Diversity Is Measured, Not Assumed: Generating Memory Evaluations from Real Order Histories author = Mario Michael Krell (doordash.com) repo_url = None primary = cs.LG
-[12/14/2026 10:53:24 INFO] Final Query: (cat:cs.LG) AND (
-  ti:"recommendation system" OR abs:"recommendation system"
-  OR ti:"recommender system" OR abs:"recommender system"
-  OR ti:"recommendation" OR abs:"recommendation"
-  OR ti:"recsys" OR abs:"recsys"
-  OR ti:"collaborative filtering" OR abs:"collaborative filtering"
-  OR ti:"sequential recommendation" OR abs:"sequential recommendation"
-  OR ti:"click-through rate" OR abs:"click-through rate"
-  OR ti:"CTR prediction" OR abs:"CTR prediction"
-  OR ti:"user engagement" OR abs:"user engagement"
-  OR ti:"user behavior modeling" OR abs:"user behavior modeling"
-  OR ti:"personalization" OR abs:"personalization"
-  OR ti:"learning to rank" OR abs:"learning to rank"
-  OR ti:"advertising system" OR abs:"advertising system"
-  OR abs:"advertising"
-  OR ti:"search engine" OR abs:"search engine"
-) AND (ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model")
-[12/14/2026 10:53:24 INFO] [Recsys LLM] Searching category = cs.LG, per_category_quota = 10
-[12/14/2026 10:53:24 INFO] Sleeping: 0.112525 seconds
-[12/14/2026 10:53:24 INFO] Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=%28cat%3Acs.LG%29+AND+%28%0A++ti%3A%22recommendation+system%22+OR+abs%3A%22recommendation+system%22%0A++OR+ti%3A%22recommender+system%22+OR+abs%3A%22recommender+system%22%0A++OR+ti%3A%22recommendation%22+OR+abs%3A%22recommendation%22%0A++OR+ti%3A%22recsys%22+OR+abs%3A%22recsys%22%0A++OR+ti%3A%22collaborative+filtering%22+OR+abs%3A%22collaborative+filtering%22%0A++OR+ti%3A%22sequential+recommendation%22+OR+abs%3A%22sequential+recommendation%22%0A++OR+ti%3A%22click-through+rate%22+OR+abs%3A%22click-through+rate%22%0A++OR+ti%3A%22CTR+prediction%22+OR+abs%3A%22CTR+prediction%22%0A++OR+ti%3A%22user+engagement%22+OR+abs%3A%22user+engagement%22%0A++OR+ti%3A%22user+behavior+modeling%22+OR+abs%3A%22user+behavior+modeling%22%0A++OR+ti%3A%22personalization%22+OR+abs%3A%22personalization%22%0A++OR+ti%3A%22learning+to+rank%22+OR+abs%3A%22learning+to+rank%22%0A++OR+ti%3A%22advertising+system%22+OR+abs%3A%22advertising+system%22%0A++OR+abs%3A%22advertising%22%0A++OR+ti%3A%22search+engine%22+OR+abs%3A%22search+engine%22%0A%29+AND+%28ti%3A%22large+language+model%22+OR+abs%3A%22large+language+model%22+OR+ti%3ALLM+OR+abs%3ALLM+OR+ti%3A%22language+model%22+OR+abs%3A%22language+model%22%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
-[12/14/2026 10:53:25 INFO] Got first page: 100 of 2208 total results
-[12/14/2026 10:53:25 INFO] Time = 2026-12-11 title = FedIBS: Federated Vision-Language Adaptation via Intrinsic Bias Selection author = Xiaoming Wu (qlu.edu.cn) repo_url = None primary = cs.LG
-[12/14/2026 10:53:25 INFO] Time = 2026-12-11 title = CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation author = Kyungkeon Chung (uxf.ai) repo_url = None primary = cs.LG
-[12/14/2026 10:53:26 INFO] Time = 2026-12-11 title = Answer likelihood and person-specific recall after a training context change author = Rory Garland (hotmail.com) repo_url = None primary = cs.LG
-[12/14/2026 10:53:26 INFO] Time = 2026-12-10 title = AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems author = Yueli He (cornell.edu) repo_url = None primary = cs.LG
-[12/14/2026 10:53:26 INFO] Time = 2026-12-10 title = REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation author = Wolin Liang (mail.scut.edu.cn) repo_url = None primary = cs.RO
-[12/14/2026 10:53:26 INFO] Time = 2026-12-10 title = Open-Ended Autonomous Model Research for Recommendation Systems author = Ziqi Chen (google.com) repo_url = None primary = cs.AI
-[12/14/2026 10:53:26 INFO] Time = 2026-12-10 title = CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation author = Ke Chen (mails.jlu.edu.cn) repo_url = None primary = cs.AI
-[12/14/2026 10:53:26 INFO] Time = 2026-12-10 title = Stand Alone, Improve Together: Distributed Error-Aware Collaborative Inference for Edge Large Language Models author = Feiye Ye (connect.hkust-gz.edu.cn) repo_url = None primary = cs.LG
-[12/14/2026 10:53:26 INFO] Time = 2026-12-09 title = Question-Bottleneck Scoring: Decomposing Expert Judgment into Questions for Decision Models author = Jason Fan repo_url = https://github.com/finic-ai/question-bottleneck-scoring primary = cs.LG
-[12/14/2026 10:53:26 INFO] Time = 2026-12-09 title = Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training author = Benjamín Schindler (gmail.com) repo_url = https://github.com/BenjaSchindler/teach-one-read-another primary = cs.LG
-[12/14/2026 10:53:26 INFO] Final Query: (cat:cs.CL) AND (
-  ti:"recommendation system" OR abs:"recommendation system"
-  OR ti:"recommender system" OR abs:"recommender system"
-  OR ti:"recommendation" OR abs:"recommendation"
-  OR ti:"recsys" OR abs:"recsys"
-  OR ti:"collaborative filtering" OR abs:"collaborative filtering"
-  OR ti:"sequential recommendation" OR abs:"sequential recommendation"
-  OR ti:"click-through rate" OR abs:"click-through rate"
-  OR ti:"CTR prediction" OR abs:"CTR prediction"
-  OR ti:"user engagement" OR abs:"user engagement"
-  OR ti:"user behavior modeling" OR abs:"user behavior modeling"
-  OR ti:"personalization" OR abs:"personalization"
-  OR ti:"learning to rank" OR abs:"learning to rank"
-  OR ti:"advertising system" OR abs:"advertising system"
-  OR abs:"advertising"
-  OR ti:"search engine" OR abs:"search engine"
-) AND (ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model")
-[12/14/2026 10:53:26 INFO] [Recsys LLM] Searching category = cs.CL, per_category_quota = 10
-[12/14/2026 10:53:26 INFO] Sleeping: 3.696776 seconds
-[12/14/2026 10:53:30 INFO] Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CL%29+AND+%28%0A++ti%3A%22recommendation+system%22+OR+abs%3A%22recommendation+system%22%0A++OR+ti%3A%22recommender+system%22+OR+abs%3A%22recommender+system%22%0A++OR+ti%3A%22recommendation%22+OR+abs%3A%22recommendation%22%0A++OR+ti%3A%22recsys%22+OR+abs%3A%22recsys%22%0A++OR+ti%3A%22collaborative+filtering%22+OR+abs%3A%22collaborative+filtering%22%0A++OR+ti%3A%22sequential+recommendation%22+OR+abs%3A%22sequential+recommendation%22%0A++OR+ti%3A%22click-through+rate%22+OR+abs%3A%22click-through+rate%22%0A++OR+ti%3A%22CTR+prediction%22+OR+abs%3A%22CTR+prediction%22%0A++OR+ti%3A%22user+engagement%22+OR+abs%3A%22user+engagement%22%0A++OR+ti%3A%22user+behavior+modeling%22+OR+abs%3A%22user+behavior+modeling%22%0A++OR+ti%3A%22personalization%22+OR+abs%3A%22personalization%22%0A++OR+ti%3A%22learning+to+rank%22+OR+abs%3A%22learning+to+rank%22%0A++OR+ti%3A%22advertising+system%22+OR+abs%3A%22advertising+system%22%0A++OR+abs%3A%22advertising%22%0A++OR+ti%3A%22search+engine%22+OR+abs%3A%22search+engine%22%0A%29+AND+%28ti%3A%22large+language+model%22+OR+abs%3A%22large+language+model%22+OR+ti%3ALLM+OR+abs%3ALLM+OR+ti%3A%22language+model%22+OR+abs%3A%22language+model%22%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
-[12/14/2026 10:53:31 INFO] Got first page: 100 of 4396 total results
-[12/14/2026 10:53:31 INFO] Time = 2026-12-11 title = Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation author = Yi-Kai Yang (gmail.com) repo_url = None primary = cs.CR
-[12/14/2026 10:53:31 INFO] Time = 2026-12-11 title = Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy author = Faith Sang repo_url = None primary = cs.AI
-[12/14/2026 10:53:31 INFO] [Recsys LLM] dedup skip: paper_key = 2612.16984 (already seen, current category = cs.CL)
-[12/14/2026 10:53:31 INFO] Time = 2026-12-10 title = Large Language Models in Historical Studies: From Short Answer Scoring to Subject Indexing author = Georg Hofmann repo_url = None primary = cs.CL
-[12/14/2026 10:53:31 INFO] Time = 2026-12-10 title = EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents author = Nicholas Kluge Corrêa repo_url = None primary = cs.AI
-[12/14/2026 10:53:31 INFO] [Recsys LLM] dedup skip: paper_key = 2612.15884 (already seen, current category = cs.CL)
-[12/14/2026 10:53:32 INFO] Time = 2026-12-08 title = Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue author = Laurentiu-Georgian Vasilescu (plythosai.com) repo_url = None primary = cs.LG
-[12/14/2026 10:53:32 INFO] Time = 2026-12-08 title = Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2 author = Umair Mehmood Imam (bineric.com) repo_url = https://github.com/binericai/heimdal-examples primary = cs.CL
-[12/14/2026 10:53:32 INFO] Time = 2026-12-08 title = Synthetic Identities as Demographic Priors: Anchoring Digital Twins to Estimate Subgroup Opinion author = Virgile Rennard (mit.edu) repo_url = None primary = cs.CL
-[12/14/2026 10:53:32 INFO] Time = 2026-12-07 title = Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents author = Nathan Sekar repo_url = None primary = cs.AI
-[12/14/2026 10:53:32 INFO] Final Query: (cat:cs.AI) AND (
-  ti:"recommendation system" OR abs:"recommendation system"
-  OR ti:"recommender system" OR abs:"recommender system"
-  OR ti:"recommendation" OR abs:"recommendation"
-  OR ti:"recsys" OR abs:"recsys"
-  OR ti:"collaborative filtering" OR abs:"collaborative filtering"
-  OR ti:"sequential recommendation" OR abs:"sequential recommendation"
-  OR ti:"click-through rate" OR abs:"click-through rate"
-  OR ti:"CTR prediction" OR abs:"CTR prediction"
-  OR ti:"user engagement" OR abs:"user engagement"
-  OR ti:"user behavior modeling" OR abs:"user behavior modeling"
-  OR ti:"personalization" OR abs:"personalization"
-  OR ti:"learning to rank" OR abs:"learning to rank"
-  OR ti:"advertising system" OR abs:"advertising system"
-  OR abs:"advertising"
-  OR ti:"search engine" OR abs:"search engine"
-) AND (ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model")
-[12/14/2026 10:53:32 INFO] [Recsys LLM] Searching category = cs.AI, per_category_quota = 10
-[12/14/2026 10:53:32 INFO] Sleeping: 3.918422 seconds
-[12/14/2026 10:53:36 INFO] Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%29+AND+%28%0A++ti%3A%22recommendation+system%22+OR+abs%3A%22recommendation+system%22%0A++OR+ti%3A%22recommender+system%22+OR+abs%3A%22recommender+system%22%0A++OR+ti%3A%22recommendation%22+OR+abs%3A%22recommendation%22%0A++OR+ti%3A%22recsys%22+OR+abs%3A%22recsys%22%0A++OR+ti%3A%22collaborative+filtering%22+OR+abs%3A%22collaborative+filtering%22%0A++OR+ti%3A%22sequential+recommendation%22+OR+abs%3A%22sequential+recommendation%22%0A++OR+ti%3A%22click-through+rate%22+OR+abs%3A%22click-through+rate%22%0A++OR+ti%3A%22CTR+prediction%22+OR+abs%3A%22CTR+prediction%22%0A++OR+ti%3A%22user+engagement%22+OR+abs%3A%22user+engagement%22%0A++OR+ti%3A%22user+behavior+modeling%22+OR+abs%3A%22user+behavior+modeling%22%0A++OR+ti%3A%22personalization%22+OR+abs%3A%22personalization%22%0A++OR+ti%3A%22learning+to+rank%22+OR+abs%3A%22learning+to+rank%22%0A++OR+ti%3A%22advertising+system%22+OR+abs%3A%22advertising+system%22%0A++OR+abs%3A%22advertising%22%0A++OR+ti%3A%22search+engine%22+OR+abs%3A%22search+engine%22%0A%29+AND+%28ti%3A%22large+language+model%22+OR+abs%3A%22large+language+model%22+OR+ti%3ALLM+OR+abs%3ALLM+OR+ti%3A%22language+model%22+OR+abs%3A%22language+model%22%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
-[12/14/2026 10:53:36 INFO] Got first page: 100 of 5360 total results
-[12/14/2026 10:53:36 INFO] [Recsys LLM] dedup skip: paper_key = 2612.18837 (already seen, current category = cs.AI)
-[12/14/2026 10:53:36 INFO] [Recsys LLM] dedup skip: paper_key = 2612.18742 (already seen, current category = cs.AI)
-[12/14/2026 10:53:37 INFO] Time = 2026-12-11 title = MDO: A File Format for Teaching LLMs to Define a Design Space author = Martin Lukasiewycz (axiomfab.org) repo_url = https://github.com/axiomfab/mdo primary = cs.AI
-[12/14/2026 10:53:37 INFO] [Recsys LLM] dedup skip: paper_key = 2612.17860 (already seen, current category = cs.AI)
-[12/14/2026 10:53:37 INFO] Time = 2026-12-11 title = From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems author = Rudrendu Kumar Paul (gmail.com) repo_url = None primary = cs.AI
-[12/14/2026 10:53:37 INFO] [Recsys LLM] dedup skip: paper_key = 2612.17228 (already seen, current category = cs.AI)
-[12/14/2026 10:53:37 INFO] [Recsys LLM] dedup skip: paper_key = 2612.16984 (already seen, current category = cs.AI)
-[12/14/2026 10:53:37 INFO] Time = 2026-12-10 title = Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents author = Logan Cross (google.com) repo_url = https://github.com/google-deepmind/concordia/tree/main/examples/concordia_island primary = cs.MA
-[12/14/2026 10:53:37 INFO] [Recsys LLM] dedup skip: paper_key = 2612.16826 (already seen, current category = cs.AI)
-[12/14/2026 10:53:37 INFO] [Recsys LLM] dedup skip: paper_key = 2612.16579 (already seen, current category = cs.AI)
-[12/14/2026 10:53:37 INFO] [Recsys LLM] total unique papers after dedup = 41
-[12/14/2026 10:53:37 INFO] Download Topic: LLM
-[12/14/2026 10:53:37 INFO] Query: {'description': '大模型论文', 'categories': ['cs.CL', 'cs.IR', 'cs.LG', 'cs.AI'], 'query': '(ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model") AND (abs:"chatgpt" OR abs:"openai" OR abs:"gpt" OR abs:"claude" OR abs:"gemini" OR abs:"llama" OR abs:"mistral" OR abs:"deepseek" OR abs:"moonshot" OR abs:"kimi" OR abs:"internlm" OR abs:"qwen" OR abs:"baichuan" OR abs:"glm" OR abs:"pangu" OR abs:"minimax" OR abs:"minimaxgpt" OR abs:"doubao" OR abs:"bytedance" OR abs:"google" OR abs:"apple" OR abs:"deepmind")\n', 'max_results': 30, 'sort_by': 'submitted_date', 'sort_order': 'descending'}
-[12/14/2026 10:53:37 INFO] Final Query: (cat:cs.CL) AND (ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model") AND (abs:"chatgpt" OR abs:"openai" OR abs:"gpt" OR abs:"claude" OR abs:"gemini" OR abs:"llama" OR abs:"mistral" OR abs:"deepseek" OR abs:"moonshot" OR abs:"kimi" OR abs:"internlm" OR abs:"qwen" OR abs:"baichuan" OR abs:"glm" OR abs:"pangu" OR abs:"minimax" OR abs:"minimaxgpt" OR abs:"doubao" OR abs:"bytedance" OR abs:"google" OR abs:"apple" OR abs:"deepmind")
-[12/14/2026 10:53:37 INFO] [LLM] Searching category = cs.CL, per_category_quota = 30
-[12/14/2026 10:53:37 INFO] Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CL%29+AND+%28ti%3A%22large+language+model%22+OR+abs%3A%22large+language+model%22+OR+ti%3ALLM+OR+abs%3ALLM+OR+ti%3A%22language+model%22+OR+abs%3A%22language+model%22%29+AND+%28abs%3A%22chatgpt%22+OR+abs%3A%22openai%22+OR+abs%3A%22gpt%22+OR+abs%3A%22claude%22+OR+abs%3A%22gemini%22+OR+abs%3A%22llama%22+OR+abs%3A%22mistral%22+OR+abs%3A%22deepseek%22+OR+abs%3A%22moonshot%22+OR+abs%3A%22kimi%22+OR+abs%3A%22internlm%22+OR+abs%3A%22qwen%22+OR+abs%3A%22baichuan%22+OR+abs%3A%22glm%22+OR+abs%3A%22pangu%22+OR+abs%3A%22minimax%22+OR+abs%3A%22minimaxgpt%22+OR+abs%3A%22doubao%22+OR+abs%3A%22bytedance%22+OR+abs%3A%22google%22+OR+abs%3A%22apple%22+OR+abs%3A%22deepmind%22%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
-[12/14/2026 10:53:37 INFO] Got first page: 100 of 14280 total results
-[12/14/2026 10:53:38 INFO] Time = 2026-12-11 title = Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision author = Sanjay Raghavendra (capitalone.com) repo_url = None primary = cs.CL
-[12/14/2026 10:53:38 INFO] Time = 2026-12-11 title = Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI Interactions author = Sarwat Zabeen (my.harrisburgu) repo_url = None primary = cs.AI
-[12/14/2026 10:53:38 INFO] Time = 2026-12-11 title = When Safety and Task Accuracy Diverge in Language Models with Circuit Breakers author = George Yakushev (yandex-team.ru) repo_url = None primary = cs.CL
-[12/14/2026 10:53:38 INFO] Time = 2026-12-11 title = Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entropy Invariant Subsystems author = Yoshihiko Kayama (baika.ac.jp) repo_url = None primary = cs.AI
-[12/14/2026 10:53:38 INFO] Time = 2026-12-11 title = Manifold Recrystallization: Phase Transitions, Geometric Barriers, and Capability Survival in Large Language Models author = Mingming Hu (m.fudan.edu.cn) repo_url = None primary = cs.LG
-[12/14/2026 10:53:38 INFO] Time = 2026-12-10 title = Cultural Alignment in Large Language Models: Temporal Shifts and Version Effects Across Languages and Subcultures author = Tim Schlippe (iu.org) repo_url = None primary = cs.CL
-[12/14/2026 10:53:39 INFO] Time = 2026-12-10 title = SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions author = William Watson (andrew.cmu.edu) repo_url = None primary = cs.AI
-[12/14/2026 10:53:39 INFO] Time = 2026-12-10 title = Physics First Exam: Can Frontier Agents Complete Foundational Physics Experiments? author = Zhengzhou Cai repo_url = None primary = cs.CL
-[12/14/2026 10:53:39 INFO] Time = 2026-12-10 title = SMSPsych: Automated Multi-Label Mapping of Psychological Techniques and Factors in SMS Texts author = Seyed Mohammad Sanjari (tntech.edu) repo_url = None primary = cs.CL
-[12/14/2026 10:53:39 INFO] Time = 2026-12-10 title = ASSAY: Testing Harness Edits Where the Agent Fails author = Yang Meng (uchicago.edu) repo_url = https://github.com/ymeng3/assay primary = cs.LG
-[12/14/2026 10:53:39 INFO] Time = 2026-12-10 title = When Can One Medical Term Stand for Another?Sense and Substitution in a Language Model Audit of WHO-MeSH Pairs author = Ruiqi Liu (m.fudan.edu.cn) repo_url = None primary = cs.CL
-[12/14/2026 10:53:39 INFO] Time = 2026-12-10 title = Coling-UniA at GermEval 2025 Shared Task on Candy Speech Detection: Retrieval Augmented Generation for Identifying Expressions of Positive Attitudes in German YouTube Comments author = Georg Hofmann (uni-a.de) repo_url = None primary = cs.CL
-[12/14/2026 10:53:39 INFO] Time = 2026-12-10 title = From Contrastive Embeddings to Generative Manifolds: Vocabulary-Free Output Heads for Small Language Models author = Nihal Gazi repo_url = https://github.com/nihal-gazi/IsoLM primary = cs.CL
-[12/14/2026 10:53:40 INFO] Time = 2026-12-10 title = Reliability Must Be A Protocol-Level Requirement of the Agentic Web author = Vishesh Narayan repo_url = None primary = cs.AI
-[12/14/2026 10:53:40 INFO] Time = 2026-12-10 title = Benchmarking Discriminative Fine-Tuning vs. Generative In-Context Prompting for Nepali Named Entity Recognition on the EverestNER Corpus author = Ujjwal Nepal (gmail.com) repo_url = https://github.com/ujjwal-207/Nepali-Named-Entity-Recognition primary = cs.CL
-[12/14/2026 10:53:40 INFO] Time = 2026-12-10 title = Probe Hygiene: Same Hidden States, Opposite Probe Conclusions author = Liming Liu (stumail.neu.edu.cn) repo_url = https://github.com/keepkeen/probe-hygiene primary = cs.CL
-[12/14/2026 10:53:40 INFO] Time = 2026-12-10 title = State-Grouped Task Memory and Repeated Reads in LLM Agents for Batch Verification author = Zehua Zhang (umich.edu) repo_url = None primary = cs.AI
-[12/14/2026 10:53:40 INFO] Time = 2026-12-10 title = ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience author = Heng Lu (microsoft.com) repo_url = None primary = cs.AI
-[12/14/2026 10:53:40 INFO] Time = 2026-12-09 title = Healing Unlocks Deep Cross-Layer KV Cache Compression author = Denys Ruban (multiversecomputing.com) repo_url = None primary = cs.LG
-[12/14/2026 10:53:40 INFO] Time = 2026-12-09 title = Running a Lap Until LLMs Output the Same Word: Language Models Converge Faster and More Directly Than Humans in As One author = Cheng Arn David Goh (cs.toronto.edu) repo_url = None primary = cs.CL
-[12/14/2026 10:53:40 INFO] Time = 2026-12-09 title = Auditing Evidence Use in LLM Judges: An Evidence-Contract Pilot author = Gangzhen Qian (google.com) repo_url = None primary = cs.CL
-[12/14/2026 10:53:41 INFO] Time = 2026-12-09 title = CoRefact: Compute-Efficient Claim Extraction from Prose, Tables, and Everything in Between author = Jyotin Goel (domyn.com) repo_url = None primary = cs.CL
-[12/14/2026 10:53:41 INFO] Time = 2026-12-09 title = Can a Language Model Lose Its Global Workspace Without Changing Its Behavior? author = Xin Zhang (ttu.edu) repo_url = None primary = cs.CL
-[12/14/2026 10:53:41 INFO] Time = 2026-12-09 title = Cooperation Bench: Tools Are Easy, People Are Hard author = Razvan-Gabriel Dumitru (scale.com) repo_url = None primary = cs.AI
-[12/14/2026 10:53:41 INFO] Time = 2026-12-09 title = Mid-Layer Speech Alignment: From 2.4-Second Closed-Form Ridge to Local Full-Duplex Tool-Using Voice Agents author = Aswin Chandrasekaran (gmail.com) repo_url = https://github.com/aswincsekar/l3-voice primary = cs.SD
-[12/14/2026 10:53:41 INFO] Time = 2026-12-09 title = Automated Arabic Employment Contract Compliance Review under the Saudi Labor Law: The AraEmpCont Dataset and a Comparison of Fine-Tuning, RAG, and Hybrid LLM Approaches author = Lulwah Al-Harigy (kau.edu.sa) repo_url = None primary = cs.CL
-[12/14/2026 10:53:41 INFO] Time = 2026-12-09 title = Alfa 1: Efficient Pretraining of a Small Bilingual Spanish/English Model author = Álvar-Ginés Legaz-Aparicio (murciaeduca.es) repo_url = None primary = cs.CL
-[12/14/2026 10:53:42 INFO] Time = 2026-12-09 title = Towards Training Compact Encoders on Large Language Model Annotated Labels to Check Disclosures in Financial Reports author = Max Hahnbück (iais.fraunhofer.de) repo_url = None primary = cs.CL
 [12/14/2026 10:53:42 INFO] Time = 2026-12-09 title = Residual Thinking Injection: Rethinking Soft Token Signals for LLM Reasoning Enhancement author = Xuanbo Su (gmail.com) repo_url = https://github.com/TomySu404/ResidualThinking_Injection primary = cs.AI
 [12/14/2026 10:53:42 INFO] Time = 2026-12-09 title = Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification author = Manuela Bergau (iais.fraunhofer.de) repo_url = None primary = cs.IR
 [12/14/2026 10:53:42 INFO] Final Query: (cat:cs.IR) AND (ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model") AND (abs:"chatgpt" OR abs:"openai" OR abs:"gpt" OR abs:"claude" OR abs:"gemini" OR abs:"llama" OR abs:"mistral" OR abs:"deepseek" OR abs:"moonshot" OR abs:"kimi" OR abs:"internlm" OR abs:"qwen" OR abs:"baichuan" OR abs:"glm" OR abs:"pangu" OR abs:"minimax" OR abs:"minimaxgpt" OR abs:"doubao" OR abs:"bytedance" OR abs:"google" OR abs:"apple" OR abs:"deepmind")
@@ -10479,3 +9998,487 @@
 [12/29/2026 04:46:40 INFO] GET daily papers end
 [12/29/2026 04:46:40 INFO] Update Readme finished
 [12/29/2026 04:46:40 INFO] Update GitPage finished
+[12/30/2026 03:35:09 INFO] config = {'base_url': 'https://arxiv.paperswithcode.com/api/v0/papers/', 'user_name': 'Vincentqyw', 'repo_name': 'cv-arxiv-daily', 'show_authors': True, 'show_links': True, 'show_badge': True, 'max_results': 10, 'publish_readme': True, 'publish_gitpage': True, 'publish_wechat': False, 'json_readme_path': './docs/cv-arxiv-daily.json', 'json_gitpage_path': './docs/cv-arxiv-daily-web.json', 'json_wechat_path': './docs/cv-arxiv-daily-wechat.json', 'md_readme_path': 'README.md', 'md_gitpage_path': './docs/index.md', 'md_wechat_path': './docs/wechat.md', 'logging_path': 'run.log', 'update_code_link_num': 200, 'keywords': {'Recsys': {'description': '推荐系统', 'categories': {'cs.IR': 20, 'cs.LG': 10, 'cs.CL': 10, 'cs.AI': 10}, 'query': '(\n  ti:"recommendation system" OR abs:"recommendation system"\n  OR ti:"recommender system" OR abs:"recommender system"\n  OR ti:"recommendation" OR abs:"recommendation"\n  OR ti:"recsys" OR abs:"recsys"\n  OR ti:"collaborative filtering" OR abs:"collaborative filtering"\n  OR ti:"matrix factorization" OR abs:"matrix factorization"\n  OR ti:"sequential recommendation" OR abs:"sequential recommendation"\n  OR ti:"session-based recommendation" OR abs:"session-based recommendation"\n  OR ti:"click-through rate" OR abs:"click-through rate"\n  OR ti:"CTR prediction" OR abs:"CTR prediction"\n  OR ti:"conversion rate prediction" OR abs:"conversion rate prediction"\n  OR ti:"CVR prediction" OR abs:"CVR prediction"\n  OR ti:"user engagement" OR abs:"user engagement"\n  OR ti:"engagement prediction" OR abs:"engagement prediction"\n  OR ti:"user behavior modeling" OR abs:"user behavior modeling"\n  OR ti:"user interest" OR abs:"user interest"\n  OR ti:"user modeling" OR abs:"user modeling"\n  OR ti:"personalization" OR abs:"personalization"\n  OR ti:"personalized ranking" OR abs:"personalized ranking"\n  OR ti:"learning to rank" OR abs:"learning to rank"\n  OR ti:"ranking model" OR abs:"ranking model"\n  OR ti:"retrieval and ranking" OR abs:"retrieval and ranking"\n  OR ti:"candidate generation" OR abs:"candidate generation"\n  OR ti:"feature interaction" OR abs:"feature interaction"\n  OR ti:"advertising system" OR abs:"advertising system"\n  OR ti:"computational advertising" OR abs:"computational advertising"\n  OR ti:"online advertising" OR abs:"online advertising"\n  OR abs:"advertising"\n  OR ti:"search engine" OR abs:"search engine"\n  OR ti:"sponsored search" OR abs:"sponsored search"\n  OR ti:"cold start" OR abs:"cold-start recommendation"\n)\n', 'max_results': 20, 'sort_by': 'submitted_date', 'sort_order': 'descending'}, 'Recsys LLM': {'description': '推荐系统&大模型', 'categories': {'cs.IR': 20, 'cs.LG': 10, 'cs.CL': 10, 'cs.AI': 10}, 'query': '(\n  ti:"recommendation system" OR abs:"recommendation system"\n  OR ti:"recommender system" OR abs:"recommender system"\n  OR ti:"recommendation" OR abs:"recommendation"\n  OR ti:"recsys" OR abs:"recsys"\n  OR ti:"collaborative filtering" OR abs:"collaborative filtering"\n  OR ti:"sequential recommendation" OR abs:"sequential recommendation"\n  OR ti:"click-through rate" OR abs:"click-through rate"\n  OR ti:"CTR prediction" OR abs:"CTR prediction"\n  OR ti:"user engagement" OR abs:"user engagement"\n  OR ti:"user behavior modeling" OR abs:"user behavior modeling"\n  OR ti:"personalization" OR abs:"personalization"\n  OR ti:"learning to rank" OR abs:"learning to rank"\n  OR ti:"advertising system" OR abs:"advertising system"\n  OR abs:"advertising"\n  OR ti:"search engine" OR abs:"search engine"\n) AND (ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model")\n', 'max_results': 20, 'sort_by': 'submitted_date', 'sort_order': 'descending'}, 'LLM': {'description': '大模型论文', 'categories': ['cs.CL', 'cs.IR', 'cs.LG', 'cs.AI'], 'query': '(ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model") AND (abs:"chatgpt" OR abs:"openai" OR abs:"gpt" OR abs:"claude" OR abs:"gemini" OR abs:"llama" OR abs:"mistral" OR abs:"deepseek" OR abs:"moonshot" OR abs:"kimi" OR abs:"internlm" OR abs:"qwen" OR abs:"baichuan" OR abs:"glm" OR abs:"pangu" OR abs:"minimax" OR abs:"minimaxgpt" OR abs:"doubao" OR abs:"bytedance" OR abs:"google" OR abs:"apple" OR abs:"deepmind")\n', 'max_results': 30, 'sort_by': 'submitted_date', 'sort_order': 'descending'}}}
+[12/30/2026 03:35:09 INFO] Update Paper Link = False
+[12/30/2026 03:35:09 INFO] GET daily papers begin
+[12/30/2026 03:35:09 INFO] Download Topic: Recsys
+[12/30/2026 03:35:09 INFO] Query: {'description': '推荐系统', 'categories': {'cs.IR': 20, 'cs.LG': 10, 'cs.CL': 10, 'cs.AI': 10}, 'query': '(\n  ti:"recommendation system" OR abs:"recommendation system"\n  OR ti:"recommender system" OR abs:"recommender system"\n  OR ti:"recommendation" OR abs:"recommendation"\n  OR ti:"recsys" OR abs:"recsys"\n  OR ti:"collaborative filtering" OR abs:"collaborative filtering"\n  OR ti:"matrix factorization" OR abs:"matrix factorization"\n  OR ti:"sequential recommendation" OR abs:"sequential recommendation"\n  OR ti:"session-based recommendation" OR abs:"session-based recommendation"\n  OR ti:"click-through rate" OR abs:"click-through rate"\n  OR ti:"CTR prediction" OR abs:"CTR prediction"\n  OR ti:"conversion rate prediction" OR abs:"conversion rate prediction"\n  OR ti:"CVR prediction" OR abs:"CVR prediction"\n  OR ti:"user engagement" OR abs:"user engagement"\n  OR ti:"engagement prediction" OR abs:"engagement prediction"\n  OR ti:"user behavior modeling" OR abs:"user behavior modeling"\n  OR ti:"user interest" OR abs:"user interest"\n  OR ti:"user modeling" OR abs:"user modeling"\n  OR ti:"personalization" OR abs:"personalization"\n  OR ti:"personalized ranking" OR abs:"personalized ranking"\n  OR ti:"learning to rank" OR abs:"learning to rank"\n  OR ti:"ranking model" OR abs:"ranking model"\n  OR ti:"retrieval and ranking" OR abs:"retrieval and ranking"\n  OR ti:"candidate generation" OR abs:"candidate generation"\n  OR ti:"feature interaction" OR abs:"feature interaction"\n  OR ti:"advertising system" OR abs:"advertising system"\n  OR ti:"computational advertising" OR abs:"computational advertising"\n  OR ti:"online advertising" OR abs:"online advertising"\n  OR abs:"advertising"\n  OR ti:"search engine" OR abs:"search engine"\n  OR ti:"sponsored search" OR abs:"sponsored search"\n  OR ti:"cold start" OR abs:"cold-start recommendation"\n)\n', 'max_results': 20, 'sort_by': 'submitted_date', 'sort_order': 'descending'}
+[12/30/2026 03:35:09 INFO] Final Query: (cat:cs.IR) AND (
+  ti:"recommendation system" OR abs:"recommendation system"
+  OR ti:"recommender system" OR abs:"recommender system"
+  OR ti:"recommendation" OR abs:"recommendation"
+  OR ti:"recsys" OR abs:"recsys"
+  OR ti:"collaborative filtering" OR abs:"collaborative filtering"
+  OR ti:"matrix factorization" OR abs:"matrix factorization"
+  OR ti:"sequential recommendation" OR abs:"sequential recommendation"
+  OR ti:"session-based recommendation" OR abs:"session-based recommendation"
+  OR ti:"click-through rate" OR abs:"click-through rate"
+  OR ti:"CTR prediction" OR abs:"CTR prediction"
+  OR ti:"conversion rate prediction" OR abs:"conversion rate prediction"
+  OR ti:"CVR prediction" OR abs:"CVR prediction"
+  OR ti:"user engagement" OR abs:"user engagement"
+  OR ti:"engagement prediction" OR abs:"engagement prediction"
+  OR ti:"user behavior modeling" OR abs:"user behavior modeling"
+  OR ti:"user interest" OR abs:"user interest"
+  OR ti:"user modeling" OR abs:"user modeling"
+  OR ti:"personalization" OR abs:"personalization"
+  OR ti:"personalized ranking" OR abs:"personalized ranking"
+  OR ti:"learning to rank" OR abs:"learning to rank"
+  OR ti:"ranking model" OR abs:"ranking model"
+  OR ti:"retrieval and ranking" OR abs:"retrieval and ranking"
+  OR ti:"candidate generation" OR abs:"candidate generation"
+  OR ti:"feature interaction" OR abs:"feature interaction"
+  OR ti:"advertising system" OR abs:"advertising system"
+  OR ti:"computational advertising" OR abs:"computational advertising"
+  OR ti:"online advertising" OR abs:"online advertising"
+  OR abs:"advertising"
+  OR ti:"search engine" OR abs:"search engine"
+  OR ti:"sponsored search" OR abs:"sponsored search"
+  OR ti:"cold start" OR abs:"cold-start recommendation"
+)
+[12/30/2026 03:35:09 INFO] [Recsys] Searching category = cs.IR, per_category_quota = 20
+[12/30/2026 03:35:09 INFO] Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=%28cat%3Acs.IR%29+AND+%28%0A++ti%3A%22recommendation+system%22+OR+abs%3A%22recommendation+system%22%0A++OR+ti%3A%22recommender+system%22+OR+abs%3A%22recommender+system%22%0A++OR+ti%3A%22recommendation%22+OR+abs%3A%22recommendation%22%0A++OR+ti%3A%22recsys%22+OR+abs%3A%22recsys%22%0A++OR+ti%3A%22collaborative+filtering%22+OR+abs%3A%22collaborative+filtering%22%0A++OR+ti%3A%22matrix+factorization%22+OR+abs%3A%22matrix+factorization%22%0A++OR+ti%3A%22sequential+recommendation%22+OR+abs%3A%22sequential+recommendation%22%0A++OR+ti%3A%22session-based+recommendation%22+OR+abs%3A%22session-based+recommendation%22%0A++OR+ti%3A%22click-through+rate%22+OR+abs%3A%22click-through+rate%22%0A++OR+ti%3A%22CTR+prediction%22+OR+abs%3A%22CTR+prediction%22%0A++OR+ti%3A%22conversion+rate+prediction%22+OR+abs%3A%22conversion+rate+prediction%22%0A++OR+ti%3A%22CVR+prediction%22+OR+abs%3A%22CVR+prediction%22%0A++OR+ti%3A%22user+engagement%22+OR+abs%3A%22user+engagement%22%0A++OR+ti%3A%22engagement+prediction%22+OR+abs%3A%22engagement+prediction%22%0A++OR+ti%3A%22user+behavior+modeling%22+OR+abs%3A%22user+behavior+modeling%22%0A++OR+ti%3A%22user+interest%22+OR+abs%3A%22user+interest%22%0A++OR+ti%3A%22user+modeling%22+OR+abs%3A%22user+modeling%22%0A++OR+ti%3A%22personalization%22+OR+abs%3A%22personalization%22%0A++OR+ti%3A%22personalized+ranking%22+OR+abs%3A%22personalized+ranking%22%0A++OR+ti%3A%22learning+to+rank%22+OR+abs%3A%22learning+to+rank%22%0A++OR+ti%3A%22ranking+model%22+OR+abs%3A%22ranking+model%22%0A++OR+ti%3A%22retrieval+and+ranking%22+OR+abs%3A%22retrieval+and+ranking%22%0A++OR+ti%3A%22candidate+generation%22+OR+abs%3A%22candidate+generation%22%0A++OR+ti%3A%22feature+interaction%22+OR+abs%3A%22feature+interaction%22%0A++OR+ti%3A%22advertising+system%22+OR+abs%3A%22advertising+system%22%0A++OR+ti%3A%22computational+advertising%22+OR+abs%3A%22computational+advertising%22%0A++OR+ti%3A%22online+advertising%22+OR+abs%3A%22online+advertising%22%0A++OR+abs%3A%22advertising%22%0A++OR+ti%3A%22search+engine%22+OR+abs%3A%22search+engine%22%0A++OR+ti%3A%22sponsored+search%22+OR+abs%3A%22sponsored+search%22%0A++OR+ti%3A%22cold+start%22+OR+abs%3A%22cold-start+recommendation%22%0A%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+[12/30/2026 03:35:11 INFO] Got first page: 100 of 12910 total results
+[12/30/2026 03:35:11 INFO] Time = 2026-12-29 title = ColdCast: Building and Operating a Generative Audience Index for Cold-Start Commerce Videos author = Ling Li (bytedance.com) repo_url = None primary = cs.IR
+[12/30/2026 03:35:11 INFO] Time = 2026-12-29 title = TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models author = Maojun Sun (polyu.edu.hk) repo_url = None primary = cs.IR
+[12/30/2026 03:35:11 INFO] Time = 2026-12-29 title = After Cold Start: Why Post-Cutoff Items Still Miss the Candidate List author = Xiang Chen repo_url = None primary = cs.IR
+[12/30/2026 03:35:11 INFO] Time = 2026-12-29 title = The Closed-World Fallacy in User Simulation: What Chat-Only Evaluation Misses author = Michael Iannelli (scrunchai.com) repo_url = None primary = cs.IR
+[12/30/2026 03:35:11 INFO] Time = 2026-12-29 title = Learning spatiotemporal preferences from online travelogues for tourist itinerary planning author = Xinxi Yang (connect.hkust-gz.edu.cn) repo_url = None primary = cs.LG
+[12/30/2026 03:35:11 INFO] Time = 2026-12-28 title = A Second Look at System One: What Reranking Benchmarks Miss author = Michael Iannelli (scrunchai.com) repo_url = None primary = cs.IR
+[12/30/2026 03:35:11 INFO] Time = 2026-12-28 title = Guaranteed Adaptive-K in Recommendations author = Nitin Bisht repo_url = None primary = cs.IR
+[12/30/2026 03:35:12 INFO] Time = 2026-12-28 title = The Company You Keep: Modeling Product Context for Search Advertising Image Generation author = Wenhong Huang (mail2.sysu.edu.cn) repo_url = None primary = cs.CV
+[12/30/2026 03:35:12 INFO] Time = 2026-12-28 title = When Images Speak with Titles: Cooperative Diffusion and Autoregressive Models for Multimodal Advertisement Generation author = Wenhong Huang (mail2.sysu.edu.cn) repo_url = None primary = cs.CV
+[12/30/2026 03:35:12 INFO] Time = 2026-12-28 title = Retrieval Layers: Fast End-to-End Retrieval with Sparse Attention author = Rohun Agrawal (columbia.edu) repo_url = None primary = cs.CL
+[12/30/2026 03:35:12 INFO] Time = 2026-12-27 title = Blocking Is Not Enough: Real-Time Item Filtering for Generative Recommendation author = Jie Li (gmail.com) repo_url = None primary = cs.IR
+[12/30/2026 03:35:12 INFO] Time = 2026-12-27 title = Auditing RAG and Agent-Memory Evaluations with Measured Error Rates author = Jason McInerney (provsight.com) repo_url = https://github.com/ProvSight/ProvGauge primary = cs.CL
+[12/30/2026 03:35:12 INFO] Time = 2026-12-27 title = Responsible Consumption as an Information and Communication Problem for Search Engines author = Frans van der Sluis (acm.org) repo_url = None primary = cs.IR
+[12/30/2026 03:35:12 INFO] Time = 2026-12-27 title = Beyond Two-Tower, Back to Local: Reproducing and Benchmarking ContextGNN for Top-K Recommendation author = Cosimo Curri (studenti.poliba.it) repo_url = None primary = cs.IR
+[12/30/2026 03:35:13 INFO] Time = 2026-12-27 title = Mitigating Reward Hacking in LLM-based Recommendation: A Preference Optimization Approach author = Heyu Chen (gmail.com) repo_url = https://github.com/heyucchen/sirius primary = cs.IR
+[12/30/2026 03:35:13 INFO] Time = 2026-12-26 title = Small Vectors, Lost Meaning: Why Embedding Compression Reverses Fine-Grained Decisions that Benchmarks Miss author = Muhammad Imran (udc.es) repo_url = None primary = cs.IR
+[12/30/2026 03:35:13 INFO] Time = 2026-12-25 title = DriftSID-Bench: Measuring Semantic-ID Codebook Drift, Head-vs-Cold Trade-Offs, and Serving Physics in Generative Recommendation author = Rishabh Misra (gmail.com) repo_url = https://rishabhmisra.github.io/datasets/driftsid-bench/ primary = cs.IR
+[12/30/2026 03:35:13 INFO] Time = 2026-12-25 title = Who Gets Seen? Creator Visibility from Ranking to Generation author = Niloufar Naeeni (torontomu.ca) repo_url = None primary = cs.IR
+[12/30/2026 03:35:13 INFO] Time = 2026-12-25 title = Geo-Scenic Affect Coding: A Music Recommendation Method That Estimates the Atmosphere of a Scene from Location and Time author = Riku Hayashi repo_url = None primary = cs.IR
+[12/30/2026 03:35:13 INFO] Time = 2026-12-25 title = GR-MARC: Group-Robust Multi-Attribution Reward Calibration for Long-Term User Retention in Short-Video Recommendation author = Dezhao Yang repo_url = None primary = cs.IR
+[12/30/2026 03:35:13 INFO] Final Query: (cat:cs.LG) AND (
+  ti:"recommendation system" OR abs:"recommendation system"
+  OR ti:"recommender system" OR abs:"recommender system"
+  OR ti:"recommendation" OR abs:"recommendation"
+  OR ti:"recsys" OR abs:"recsys"
+  OR ti:"collaborative filtering" OR abs:"collaborative filtering"
+  OR ti:"matrix factorization" OR abs:"matrix factorization"
+  OR ti:"sequential recommendation" OR abs:"sequential recommendation"
+  OR ti:"session-based recommendation" OR abs:"session-based recommendation"
+  OR ti:"click-through rate" OR abs:"click-through rate"
+  OR ti:"CTR prediction" OR abs:"CTR prediction"
+  OR ti:"conversion rate prediction" OR abs:"conversion rate prediction"
+  OR ti:"CVR prediction" OR abs:"CVR prediction"
+  OR ti:"user engagement" OR abs:"user engagement"
+  OR ti:"engagement prediction" OR abs:"engagement prediction"
+  OR ti:"user behavior modeling" OR abs:"user behavior modeling"
+  OR ti:"user interest" OR abs:"user interest"
+  OR ti:"user modeling" OR abs:"user modeling"
+  OR ti:"personalization" OR abs:"personalization"
+  OR ti:"personalized ranking" OR abs:"personalized ranking"
+  OR ti:"learning to rank" OR abs:"learning to rank"
+  OR ti:"ranking model" OR abs:"ranking model"
+  OR ti:"retrieval and ranking" OR abs:"retrieval and ranking"
+  OR ti:"candidate generation" OR abs:"candidate generation"
+  OR ti:"feature interaction" OR abs:"feature interaction"
+  OR ti:"advertising system" OR abs:"advertising system"
+  OR ti:"computational advertising" OR abs:"computational advertising"
+  OR ti:"online advertising" OR abs:"online advertising"
+  OR abs:"advertising"
+  OR ti:"search engine" OR abs:"search engine"
+  OR ti:"sponsored search" OR abs:"sponsored search"
+  OR ti:"cold start" OR abs:"cold-start recommendation"
+)
+[12/30/2026 03:35:13 INFO] [Recsys] Searching category = cs.LG, per_category_quota = 10
+[12/30/2026 03:35:13 INFO] Sleeping: 2.511740 seconds
+[12/30/2026 03:35:16 INFO] Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=%28cat%3Acs.LG%29+AND+%28%0A++ti%3A%22recommendation+system%22+OR+abs%3A%22recommendation+system%22%0A++OR+ti%3A%22recommender+system%22+OR+abs%3A%22recommender+system%22%0A++OR+ti%3A%22recommendation%22+OR+abs%3A%22recommendation%22%0A++OR+ti%3A%22recsys%22+OR+abs%3A%22recsys%22%0A++OR+ti%3A%22collaborative+filtering%22+OR+abs%3A%22collaborative+filtering%22%0A++OR+ti%3A%22matrix+factorization%22+OR+abs%3A%22matrix+factorization%22%0A++OR+ti%3A%22sequential+recommendation%22+OR+abs%3A%22sequential+recommendation%22%0A++OR+ti%3A%22session-based+recommendation%22+OR+abs%3A%22session-based+recommendation%22%0A++OR+ti%3A%22click-through+rate%22+OR+abs%3A%22click-through+rate%22%0A++OR+ti%3A%22CTR+prediction%22+OR+abs%3A%22CTR+prediction%22%0A++OR+ti%3A%22conversion+rate+prediction%22+OR+abs%3A%22conversion+rate+prediction%22%0A++OR+ti%3A%22CVR+prediction%22+OR+abs%3A%22CVR+prediction%22%0A++OR+ti%3A%22user+engagement%22+OR+abs%3A%22user+engagement%22%0A++OR+ti%3A%22engagement+prediction%22+OR+abs%3A%22engagement+prediction%22%0A++OR+ti%3A%22user+behavior+modeling%22+OR+abs%3A%22user+behavior+modeling%22%0A++OR+ti%3A%22user+interest%22+OR+abs%3A%22user+interest%22%0A++OR+ti%3A%22user+modeling%22+OR+abs%3A%22user+modeling%22%0A++OR+ti%3A%22personalization%22+OR+abs%3A%22personalization%22%0A++OR+ti%3A%22personalized+ranking%22+OR+abs%3A%22personalized+ranking%22%0A++OR+ti%3A%22learning+to+rank%22+OR+abs%3A%22learning+to+rank%22%0A++OR+ti%3A%22ranking+model%22+OR+abs%3A%22ranking+model%22%0A++OR+ti%3A%22retrieval+and+ranking%22+OR+abs%3A%22retrieval+and+ranking%22%0A++OR+ti%3A%22candidate+generation%22+OR+abs%3A%22candidate+generation%22%0A++OR+ti%3A%22feature+interaction%22+OR+abs%3A%22feature+interaction%22%0A++OR+ti%3A%22advertising+system%22+OR+abs%3A%22advertising+system%22%0A++OR+ti%3A%22computational+advertising%22+OR+abs%3A%22computational+advertising%22%0A++OR+ti%3A%22online+advertising%22+OR+abs%3A%22online+advertising%22%0A++OR+abs%3A%22advertising%22%0A++OR+ti%3A%22search+engine%22+OR+abs%3A%22search+engine%22%0A++OR+ti%3A%22sponsored+search%22+OR+abs%3A%22sponsored+search%22%0A++OR+ti%3A%22cold+start%22+OR+abs%3A%22cold-start+recommendation%22%0A%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+[12/30/2026 03:35:17 INFO] Got first page: 100 of 18844 total results
+[12/30/2026 03:35:17 INFO] [Recsys] dedup skip: paper_key = 2612.46070 (already seen, current category = cs.LG)
+[12/30/2026 03:35:17 INFO] Time = 2026-12-29 title = Auditing world models with limited controller access author = Ayush Bhardwaj repo_url = None primary = stat.ML
+[12/30/2026 03:35:17 INFO] Time = 2026-12-29 title = Screening tables as supervision: a contemporary reaction benchmark and data-efficient condition recommendation author = Lingli Ge (pjlab.org.cn) repo_url = None primary = cs.LG
+[12/30/2026 03:35:17 INFO] [Recsys] dedup skip: paper_key = 2612.45916 (already seen, current category = cs.LG)
+[12/30/2026 03:35:17 INFO] Time = 2026-12-29 title = BaseQuant: High-Fidelity Quantisation for Local LLM Inference author = Fabian Waschkowski (basecompute.co) repo_url = None primary = cs.CL
+[12/30/2026 03:35:17 INFO] Time = 2026-12-29 title = SALF: A Similarity-Aware Association Learning Framework for Cold-Start Protein--Protein Interaction Prediction author = Wenbo Zhang (email.swu.edu.cn) repo_url = None primary = q-bio.QM
+[12/30/2026 03:35:17 INFO] Time = 2026-12-29 title = A Tutorial on Multi-Objective Optimization for Modern Machine Learning: Foundations, Recent Advances, and Emerging Applications author = Liuyuan Jiang repo_url = None primary = cs.LG
+[12/30/2026 03:35:17 INFO] Time = 2026-12-28 title = Binarization in low-rank approximation and non-negative matrix factorization author = Alexander Sietsema (math.ucla.edu) repo_url = None primary = cs.LG
+[12/30/2026 03:35:17 INFO] Time = 2026-12-28 title = CoDiet: What went wrong? A methodological retrospective author = Vyacheslav Kungurtsev (fel.cvut.cz) repo_url = None primary = stat.ML
+[12/30/2026 03:35:17 INFO] Time = 2026-12-28 title = Tailrace: Severity-Conditioned Heavy-Tailed Flow Matching for Probabilistic Forecasting of Extreme Troughs in Sleep EEG author = Jayabrata Bhaduri (capa.cloud) repo_url = None primary = cs.LG
+[12/30/2026 03:35:17 INFO] Final Query: (cat:cs.CL) AND (
+  ti:"recommendation system" OR abs:"recommendation system"
+  OR ti:"recommender system" OR abs:"recommender system"
+  OR ti:"recommendation" OR abs:"recommendation"
+  OR ti:"recsys" OR abs:"recsys"
+  OR ti:"collaborative filtering" OR abs:"collaborative filtering"
+  OR ti:"matrix factorization" OR abs:"matrix factorization"
+  OR ti:"sequential recommendation" OR abs:"sequential recommendation"
+  OR ti:"session-based recommendation" OR abs:"session-based recommendation"
+  OR ti:"click-through rate" OR abs:"click-through rate"
+  OR ti:"CTR prediction" OR abs:"CTR prediction"
+  OR ti:"conversion rate prediction" OR abs:"conversion rate prediction"
+  OR ti:"CVR prediction" OR abs:"CVR prediction"
+  OR ti:"user engagement" OR abs:"user engagement"
+  OR ti:"engagement prediction" OR abs:"engagement prediction"
+  OR ti:"user behavior modeling" OR abs:"user behavior modeling"
+  OR ti:"user interest" OR abs:"user interest"
+  OR ti:"user modeling" OR abs:"user modeling"
+  OR ti:"personalization" OR abs:"personalization"
+  OR ti:"personalized ranking" OR abs:"personalized ranking"
+  OR ti:"learning to rank" OR abs:"learning to rank"
+  OR ti:"ranking model" OR abs:"ranking model"
+  OR ti:"retrieval and ranking" OR abs:"retrieval and ranking"
+  OR ti:"candidate generation" OR abs:"candidate generation"
+  OR ti:"feature interaction" OR abs:"feature interaction"
+  OR ti:"advertising system" OR abs:"advertising system"
+  OR ti:"computational advertising" OR abs:"computational advertising"
+  OR ti:"online advertising" OR abs:"online advertising"
+  OR abs:"advertising"
+  OR ti:"search engine" OR abs:"search engine"
+  OR ti:"sponsored search" OR abs:"sponsored search"
+  OR ti:"cold start" OR abs:"cold-start recommendation"
+)
+[12/30/2026 03:35:17 INFO] [Recsys] Searching category = cs.CL, per_category_quota = 10
+[12/30/2026 03:35:17 INFO] Sleeping: 4.205685 seconds
+[12/30/2026 03:35:22 INFO] Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CL%29+AND+%28%0A++ti%3A%22recommendation+system%22+OR+abs%3A%22recommendation+system%22%0A++OR+ti%3A%22recommender+system%22+OR+abs%3A%22recommender+system%22%0A++OR+ti%3A%22recommendation%22+OR+abs%3A%22recommendation%22%0A++OR+ti%3A%22recsys%22+OR+abs%3A%22recsys%22%0A++OR+ti%3A%22collaborative+filtering%22+OR+abs%3A%22collaborative+filtering%22%0A++OR+ti%3A%22matrix+factorization%22+OR+abs%3A%22matrix+factorization%22%0A++OR+ti%3A%22sequential+recommendation%22+OR+abs%3A%22sequential+recommendation%22%0A++OR+ti%3A%22session-based+recommendation%22+OR+abs%3A%22session-based+recommendation%22%0A++OR+ti%3A%22click-through+rate%22+OR+abs%3A%22click-through+rate%22%0A++OR+ti%3A%22CTR+prediction%22+OR+abs%3A%22CTR+prediction%22%0A++OR+ti%3A%22conversion+rate+prediction%22+OR+abs%3A%22conversion+rate+prediction%22%0A++OR+ti%3A%22CVR+prediction%22+OR+abs%3A%22CVR+prediction%22%0A++OR+ti%3A%22user+engagement%22+OR+abs%3A%22user+engagement%22%0A++OR+ti%3A%22engagement+prediction%22+OR+abs%3A%22engagement+prediction%22%0A++OR+ti%3A%22user+behavior+modeling%22+OR+abs%3A%22user+behavior+modeling%22%0A++OR+ti%3A%22user+interest%22+OR+abs%3A%22user+interest%22%0A++OR+ti%3A%22user+modeling%22+OR+abs%3A%22user+modeling%22%0A++OR+ti%3A%22personalization%22+OR+abs%3A%22personalization%22%0A++OR+ti%3A%22personalized+ranking%22+OR+abs%3A%22personalized+ranking%22%0A++OR+ti%3A%22learning+to+rank%22+OR+abs%3A%22learning+to+rank%22%0A++OR+ti%3A%22ranking+model%22+OR+abs%3A%22ranking+model%22%0A++OR+ti%3A%22retrieval+and+ranking%22+OR+abs%3A%22retrieval+and+ranking%22%0A++OR+ti%3A%22candidate+generation%22+OR+abs%3A%22candidate+generation%22%0A++OR+ti%3A%22feature+interaction%22+OR+abs%3A%22feature+interaction%22%0A++OR+ti%3A%22advertising+system%22+OR+abs%3A%22advertising+system%22%0A++OR+ti%3A%22computational+advertising%22+OR+abs%3A%22computational+advertising%22%0A++OR+ti%3A%22online+advertising%22+OR+abs%3A%22online+advertising%22%0A++OR+abs%3A%22advertising%22%0A++OR+ti%3A%22search+engine%22+OR+abs%3A%22search+engine%22%0A++OR+ti%3A%22sponsored+search%22+OR+abs%3A%22sponsored+search%22%0A++OR+ti%3A%22cold+start%22+OR+abs%3A%22cold-start+recommendation%22%0A%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+[12/30/2026 03:35:22 INFO] Got first page: 100 of 8972 total results
+[12/30/2026 03:35:22 INFO] Time = 2026-12-29 title = Same Checkpoints, Opposite Conclusions: How Evaluation Choices Shape Measured Evidence Use Across Post-Training author = Md Arid Hasan (cs.toronto.edu) repo_url = None primary = cs.CL
+[12/30/2026 03:35:22 INFO] [Recsys] dedup skip: paper_key = 2612.45938 (already seen, current category = cs.CL)
+[12/30/2026 03:35:22 INFO] [Recsys] dedup skip: paper_key = 2612.45785 (already seen, current category = cs.CL)
+[12/30/2026 03:35:23 INFO] Time = 2026-12-29 title = Why Silicon Sampling Fails author = Carter Blair (g.harvard.edu) repo_url = https://github.com/cartgr/why-silicon-sampling-fails primary = cs.CL
+[12/30/2026 03:35:23 INFO] Time = 2026-12-29 title = Deleted Rare Successes: Importance-Ratio Masking and Knowledge Collapse in Agentic RL author = Chuanqi Gao (csu.edu.cn) repo_url = None primary = cs.CL
+[12/30/2026 03:35:23 INFO] [Recsys] dedup skip: paper_key = 2612.45640 (already seen, current category = cs.CL)
+[12/30/2026 03:35:23 INFO] Time = 2026-12-28 title = Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models author = Kinga Tshering repo_url = None primary = cs.CL
+[12/30/2026 03:35:23 INFO] Time = 2026-12-28 title = Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs author = Ivaxi Sheth (gmail.com) repo_url = None primary = cs.CL
+[12/30/2026 03:35:23 INFO] Time = 2026-12-28 title = There's Something Inside Me: Racing Through a Spiking Language Model author = Vova Zakharov repo_url = https://github.com/vzakharov/vovazakharov.com/tree/main/research/spiking-race primary = cs.AI
+[12/30/2026 03:35:23 INFO] Time = 2026-12-28 title = An Entity-Criterion-Action graph for cross-specialty SGLT2 inhibitor guidance: knowledge representation and clinical decision support author = Shiyao Xie (bjmu.edu.cn) repo_url = https://github.com/Shiyaoa/guideline2action primary = cs.AI
+[12/30/2026 03:35:23 INFO] Final Query: (cat:cs.AI) AND (
+  ti:"recommendation system" OR abs:"recommendation system"
+  OR ti:"recommender system" OR abs:"recommender system"
+  OR ti:"recommendation" OR abs:"recommendation"
+  OR ti:"recsys" OR abs:"recsys"
+  OR ti:"collaborative filtering" OR abs:"collaborative filtering"
+  OR ti:"matrix factorization" OR abs:"matrix factorization"
+  OR ti:"sequential recommendation" OR abs:"sequential recommendation"
+  OR ti:"session-based recommendation" OR abs:"session-based recommendation"
+  OR ti:"click-through rate" OR abs:"click-through rate"
+  OR ti:"CTR prediction" OR abs:"CTR prediction"
+  OR ti:"conversion rate prediction" OR abs:"conversion rate prediction"
+  OR ti:"CVR prediction" OR abs:"CVR prediction"
+  OR ti:"user engagement" OR abs:"user engagement"
+  OR ti:"engagement prediction" OR abs:"engagement prediction"
+  OR ti:"user behavior modeling" OR abs:"user behavior modeling"
+  OR ti:"user interest" OR abs:"user interest"
+  OR ti:"user modeling" OR abs:"user modeling"
+  OR ti:"personalization" OR abs:"personalization"
+  OR ti:"personalized ranking" OR abs:"personalized ranking"
+  OR ti:"learning to rank" OR abs:"learning to rank"
+  OR ti:"ranking model" OR abs:"ranking model"
+  OR ti:"retrieval and ranking" OR abs:"retrieval and ranking"
+  OR ti:"candidate generation" OR abs:"candidate generation"
+  OR ti:"feature interaction" OR abs:"feature interaction"
+  OR ti:"advertising system" OR abs:"advertising system"
+  OR ti:"computational advertising" OR abs:"computational advertising"
+  OR ti:"online advertising" OR abs:"online advertising"
+  OR abs:"advertising"
+  OR ti:"search engine" OR abs:"search engine"
+  OR ti:"sponsored search" OR abs:"sponsored search"
+  OR ti:"cold start" OR abs:"cold-start recommendation"
+)
+[12/30/2026 03:35:23 INFO] [Recsys] Searching category = cs.AI, per_category_quota = 10
+[12/30/2026 03:35:23 INFO] Sleeping: 4.456342 seconds
+[12/30/2026 03:35:27 INFO] Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%29+AND+%28%0A++ti%3A%22recommendation+system%22+OR+abs%3A%22recommendation+system%22%0A++OR+ti%3A%22recommender+system%22+OR+abs%3A%22recommender+system%22%0A++OR+ti%3A%22recommendation%22+OR+abs%3A%22recommendation%22%0A++OR+ti%3A%22recsys%22+OR+abs%3A%22recsys%22%0A++OR+ti%3A%22collaborative+filtering%22+OR+abs%3A%22collaborative+filtering%22%0A++OR+ti%3A%22matrix+factorization%22+OR+abs%3A%22matrix+factorization%22%0A++OR+ti%3A%22sequential+recommendation%22+OR+abs%3A%22sequential+recommendation%22%0A++OR+ti%3A%22session-based+recommendation%22+OR+abs%3A%22session-based+recommendation%22%0A++OR+ti%3A%22click-through+rate%22+OR+abs%3A%22click-through+rate%22%0A++OR+ti%3A%22CTR+prediction%22+OR+abs%3A%22CTR+prediction%22%0A++OR+ti%3A%22conversion+rate+prediction%22+OR+abs%3A%22conversion+rate+prediction%22%0A++OR+ti%3A%22CVR+prediction%22+OR+abs%3A%22CVR+prediction%22%0A++OR+ti%3A%22user+engagement%22+OR+abs%3A%22user+engagement%22%0A++OR+ti%3A%22engagement+prediction%22+OR+abs%3A%22engagement+prediction%22%0A++OR+ti%3A%22user+behavior+modeling%22+OR+abs%3A%22user+behavior+modeling%22%0A++OR+ti%3A%22user+interest%22+OR+abs%3A%22user+interest%22%0A++OR+ti%3A%22user+modeling%22+OR+abs%3A%22user+modeling%22%0A++OR+ti%3A%22personalization%22+OR+abs%3A%22personalization%22%0A++OR+ti%3A%22personalized+ranking%22+OR+abs%3A%22personalized+ranking%22%0A++OR+ti%3A%22learning+to+rank%22+OR+abs%3A%22learning+to+rank%22%0A++OR+ti%3A%22ranking+model%22+OR+abs%3A%22ranking+model%22%0A++OR+ti%3A%22retrieval+and+ranking%22+OR+abs%3A%22retrieval+and+ranking%22%0A++OR+ti%3A%22candidate+generation%22+OR+abs%3A%22candidate+generation%22%0A++OR+ti%3A%22feature+interaction%22+OR+abs%3A%22feature+interaction%22%0A++OR+ti%3A%22advertising+system%22+OR+abs%3A%22advertising+system%22%0A++OR+ti%3A%22computational+advertising%22+OR+abs%3A%22computational+advertising%22%0A++OR+ti%3A%22online+advertising%22+OR+abs%3A%22online+advertising%22%0A++OR+abs%3A%22advertising%22%0A++OR+ti%3A%22search+engine%22+OR+abs%3A%22search+engine%22%0A++OR+ti%3A%22sponsored+search%22+OR+abs%3A%22sponsored+search%22%0A++OR+ti%3A%22cold+start%22+OR+abs%3A%22cold-start+recommendation%22%0A%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+[12/30/2026 03:35:28 INFO] Got first page: 100 of 17093 total results
+[12/30/2026 03:35:28 INFO] Time = 2026-12-29 title = Continual Self-Improvement for Personal Agents author = Junming Liu repo_url = https://github.com/modelscope/twinkle primary = cs.AI
+[12/30/2026 03:35:28 INFO] [Recsys] dedup skip: paper_key = 2612.46119 (already seen, current category = cs.AI)
+[12/30/2026 03:35:28 INFO] Time = 2026-12-29 title = Neural-to-Symbolic Web Content Extraction at Billion Scale author = Yang Zhou repo_url = None primary = cs.AI
+[12/30/2026 03:35:28 INFO] [Recsys] dedup skip: paper_key = 2612.45785 (already seen, current category = cs.AI)
+[12/30/2026 03:35:28 INFO] [Recsys] dedup skip: paper_key = 2612.45780 (already seen, current category = cs.AI)
+[12/30/2026 03:35:28 INFO] [Recsys] dedup skip: paper_key = 2612.45751 (already seen, current category = cs.AI)
+[12/30/2026 03:35:28 INFO] Time = 2026-12-29 title = Neo-Vitalist Intuitions About AI Consciousness author = Hakwan Lau (gmail.com) repo_url = None primary = cs.AI
+[12/30/2026 03:35:28 INFO] Time = 2026-12-29 title = Who Checks the Trader? Intent, Mandate and Review for Personal AI Trading Agents author = Yang Lu repo_url = None primary = cs.CY
+[12/30/2026 03:35:28 INFO] Time = 2026-12-28 title = For Whom the Skill Tolls: Disability and the Unaided Baseline in Artificial Intelligence Deskilling Research author = Travis Gilly repo_url = None primary = cs.CY
+[12/30/2026 03:35:28 INFO] [Recsys] dedup skip: paper_key = 2612.45098 (already seen, current category = cs.AI)
+[12/30/2026 03:35:28 INFO] [Recsys] total unique papers after dedup = 40
+[12/30/2026 03:35:28 INFO] Download Topic: Recsys LLM
+[12/30/2026 03:35:28 INFO] Query: {'description': '推荐系统&大模型', 'categories': {'cs.IR': 20, 'cs.LG': 10, 'cs.CL': 10, 'cs.AI': 10}, 'query': '(\n  ti:"recommendation system" OR abs:"recommendation system"\n  OR ti:"recommender system" OR abs:"recommender system"\n  OR ti:"recommendation" OR abs:"recommendation"\n  OR ti:"recsys" OR abs:"recsys"\n  OR ti:"collaborative filtering" OR abs:"collaborative filtering"\n  OR ti:"sequential recommendation" OR abs:"sequential recommendation"\n  OR ti:"click-through rate" OR abs:"click-through rate"\n  OR ti:"CTR prediction" OR abs:"CTR prediction"\n  OR ti:"user engagement" OR abs:"user engagement"\n  OR ti:"user behavior modeling" OR abs:"user behavior modeling"\n  OR ti:"personalization" OR abs:"personalization"\n  OR ti:"learning to rank" OR abs:"learning to rank"\n  OR ti:"advertising system" OR abs:"advertising system"\n  OR abs:"advertising"\n  OR ti:"search engine" OR abs:"search engine"\n) AND (ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model")\n', 'max_results': 20, 'sort_by': 'submitted_date', 'sort_order': 'descending'}
+[12/30/2026 03:35:28 INFO] Final Query: (cat:cs.IR) AND (
+  ti:"recommendation system" OR abs:"recommendation system"
+  OR ti:"recommender system" OR abs:"recommender system"
+  OR ti:"recommendation" OR abs:"recommendation"
+  OR ti:"recsys" OR abs:"recsys"
+  OR ti:"collaborative filtering" OR abs:"collaborative filtering"
+  OR ti:"sequential recommendation" OR abs:"sequential recommendation"
+  OR ti:"click-through rate" OR abs:"click-through rate"
+  OR ti:"CTR prediction" OR abs:"CTR prediction"
+  OR ti:"user engagement" OR abs:"user engagement"
+  OR ti:"user behavior modeling" OR abs:"user behavior modeling"
+  OR ti:"personalization" OR abs:"personalization"
+  OR ti:"learning to rank" OR abs:"learning to rank"
+  OR ti:"advertising system" OR abs:"advertising system"
+  OR abs:"advertising"
+  OR ti:"search engine" OR abs:"search engine"
+) AND (ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model")
+[12/30/2026 03:35:28 INFO] [Recsys LLM] Searching category = cs.IR, per_category_quota = 20
+[12/30/2026 03:35:28 INFO] Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=%28cat%3Acs.IR%29+AND+%28%0A++ti%3A%22recommendation+system%22+OR+abs%3A%22recommendation+system%22%0A++OR+ti%3A%22recommender+system%22+OR+abs%3A%22recommender+system%22%0A++OR+ti%3A%22recommendation%22+OR+abs%3A%22recommendation%22%0A++OR+ti%3A%22recsys%22+OR+abs%3A%22recsys%22%0A++OR+ti%3A%22collaborative+filtering%22+OR+abs%3A%22collaborative+filtering%22%0A++OR+ti%3A%22sequential+recommendation%22+OR+abs%3A%22sequential+recommendation%22%0A++OR+ti%3A%22click-through+rate%22+OR+abs%3A%22click-through+rate%22%0A++OR+ti%3A%22CTR+prediction%22+OR+abs%3A%22CTR+prediction%22%0A++OR+ti%3A%22user+engagement%22+OR+abs%3A%22user+engagement%22%0A++OR+ti%3A%22user+behavior+modeling%22+OR+abs%3A%22user+behavior+modeling%22%0A++OR+ti%3A%22personalization%22+OR+abs%3A%22personalization%22%0A++OR+ti%3A%22learning+to+rank%22+OR+abs%3A%22learning+to+rank%22%0A++OR+ti%3A%22advertising+system%22+OR+abs%3A%22advertising+system%22%0A++OR+abs%3A%22advertising%22%0A++OR+ti%3A%22search+engine%22+OR+abs%3A%22search+engine%22%0A%29+AND+%28ti%3A%22large+language+model%22+OR+abs%3A%22large+language+model%22+OR+ti%3ALLM+OR+abs%3ALLM+OR+ti%3A%22language+model%22+OR+abs%3A%22language+model%22%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+[12/30/2026 03:35:30 INFO] Got first page: 100 of 2377 total results
+[12/30/2026 03:35:30 INFO] Time = 2026-12-29 title = ColdCast: Building and Operating a Generative Audience Index for Cold-Start Commerce Videos author = Ling Li (bytedance.com) repo_url = None primary = cs.IR
+[12/30/2026 03:35:30 INFO] Time = 2026-12-29 title = The Closed-World Fallacy in User Simulation: What Chat-Only Evaluation Misses author = Michael Iannelli (scrunchai.com) repo_url = None primary = cs.IR
+[12/30/2026 03:35:30 INFO] Time = 2026-12-29 title = Learning spatiotemporal preferences from online travelogues for tourist itinerary planning author = Xinxi Yang (connect.hkust-gz.edu.cn) repo_url = None primary = cs.LG
+[12/30/2026 03:35:30 INFO] Time = 2026-12-28 title = A Second Look at System One: What Reranking Benchmarks Miss author = Michael Iannelli (scrunchai.com) repo_url = None primary = cs.IR
+[12/30/2026 03:35:30 INFO] Time = 2026-12-28 title = Retrieval Layers: Fast End-to-End Retrieval with Sparse Attention author = Rohun Agrawal (columbia.edu) repo_url = None primary = cs.CL
+[12/30/2026 03:35:30 INFO] Time = 2026-12-27 title = Mitigating Reward Hacking in LLM-based Recommendation: A Preference Optimization Approach author = Heyu Chen (gmail.com) repo_url = https://github.com/heyucchen/sirius primary = cs.IR
+[12/30/2026 03:35:30 INFO] Time = 2026-12-26 title = Small Vectors, Lost Meaning: Why Embedding Compression Reverses Fine-Grained Decisions that Benchmarks Miss author = Muhammad Imran (udc.es) repo_url = None primary = cs.IR
+[12/30/2026 03:35:30 INFO] Time = 2026-12-25 title = What Does Personalization Buy a Small RAG Writer? Topic, Length and Judges in Personalized Long-Form Generation author = Ghadir Alselwi (unsw.edu.au) repo_url = None primary = cs.IR
+[12/30/2026 03:35:30 INFO] Time = 2026-12-24 title = SARAF: Review-guided Sequence Augmentation with Reasoning and AI Feedback author = Zixuan Li (comp.nus.edu.sg) repo_url = None primary = cs.IR
+[12/30/2026 03:35:30 INFO] Time = 2026-12-24 title = GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine author = Yeongji Noh (lguplus.co.kr) repo_url = None primary = cs.CL
+[12/30/2026 03:35:31 INFO] Time = 2026-12-23 title = TENANT: Tenant-specific Evolution of Nomenclature for Accurate Network Triggering in Agentic Enterprise Search author = Subhadip Maji (microsoft.com) repo_url = None primary = cs.IR
+[12/30/2026 03:35:31 INFO] Time = 2026-12-22 title = HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering author = Hanqi Su repo_url = None primary = cs.MA
+[12/30/2026 03:35:31 INFO] Time = 2026-12-22 title = HighwayRAG: Compiling Entity-Mediated Walks into a Passage Graph for Millisecond Multi-Hop Retrieval author = Shuning Tang (163.com) repo_url = None primary = cs.AI
+[12/30/2026 03:35:31 INFO] Time = 2026-12-22 title = Title Anchors Help, Tested Co-occurrence Edges Do Not: A Component Analysis of LLM-Free Entity Graphs on Wikipedia Multi-Hop Benchmarks author = Yawar Azad (gcetj.ac.in) repo_url = None primary = cs.CL
+[12/30/2026 03:35:31 INFO] Time = 2026-12-22 title = Scale-aware Identifiers for Generative Recommendation author = Peiyao Xiao (buffalo.edu) repo_url = None primary = cs.IR
+[12/30/2026 03:35:31 INFO] Time = 2026-12-21 title = The Art of Multi-Modal RAG Search in Vector-Relational Databases: a Systematic Evaluation author = Suchitra Roy (unb.ca) repo_url = None primary = cs.DB
+[12/30/2026 03:35:31 INFO] Time = 2026-12-21 title = Real-Time Adaptive Tour Recommendation with Agentic AI author = Kwan Hui Lim (suss.edu.sg) repo_url = None primary = cs.AI
+[12/30/2026 03:35:31 INFO] Time = 2026-12-21 title = MemVista: Domain-Adaptive User Memory Evolution for LLM Recommendation Agents author = Ziyi Ni repo_url = None primary = cs.IR
+[12/30/2026 03:35:31 INFO] Time = 2026-12-28 title = A Hippocampus-Inspired Node Index for Biomedical RAG: What Helped and What Did Not on a Small, Lexically Strong Benchmark author = Sojung Lucia Kim (snu.ac.kr) repo_url = None primary = cs.IR
+[12/30/2026 03:35:32 INFO] Time = 2026-12-21 title = DualSpec: Joint Spectral Inversion and Distillation for LLM-enhanced Sequential Recommendation author = Zesheng Li (mails.ucas.ac.cn) repo_url = https://github.com/LIZESHENG13/DualSpec primary = cs.IR
+[12/30/2026 03:35:32 INFO] Final Query: (cat:cs.LG) AND (
+  ti:"recommendation system" OR abs:"recommendation system"
+  OR ti:"recommender system" OR abs:"recommender system"
+  OR ti:"recommendation" OR abs:"recommendation"
+  OR ti:"recsys" OR abs:"recsys"
+  OR ti:"collaborative filtering" OR abs:"collaborative filtering"
+  OR ti:"sequential recommendation" OR abs:"sequential recommendation"
+  OR ti:"click-through rate" OR abs:"click-through rate"
+  OR ti:"CTR prediction" OR abs:"CTR prediction"
+  OR ti:"user engagement" OR abs:"user engagement"
+  OR ti:"user behavior modeling" OR abs:"user behavior modeling"
+  OR ti:"personalization" OR abs:"personalization"
+  OR ti:"learning to rank" OR abs:"learning to rank"
+  OR ti:"advertising system" OR abs:"advertising system"
+  OR abs:"advertising"
+  OR ti:"search engine" OR abs:"search engine"
+) AND (ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model")
+[12/30/2026 03:35:32 INFO] [Recsys LLM] Searching category = cs.LG, per_category_quota = 10
+[12/30/2026 03:35:32 INFO] Sleeping: 2.918838 seconds
+[12/30/2026 03:35:35 INFO] Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=%28cat%3Acs.LG%29+AND+%28%0A++ti%3A%22recommendation+system%22+OR+abs%3A%22recommendation+system%22%0A++OR+ti%3A%22recommender+system%22+OR+abs%3A%22recommender+system%22%0A++OR+ti%3A%22recommendation%22+OR+abs%3A%22recommendation%22%0A++OR+ti%3A%22recsys%22+OR+abs%3A%22recsys%22%0A++OR+ti%3A%22collaborative+filtering%22+OR+abs%3A%22collaborative+filtering%22%0A++OR+ti%3A%22sequential+recommendation%22+OR+abs%3A%22sequential+recommendation%22%0A++OR+ti%3A%22click-through+rate%22+OR+abs%3A%22click-through+rate%22%0A++OR+ti%3A%22CTR+prediction%22+OR+abs%3A%22CTR+prediction%22%0A++OR+ti%3A%22user+engagement%22+OR+abs%3A%22user+engagement%22%0A++OR+ti%3A%22user+behavior+modeling%22+OR+abs%3A%22user+behavior+modeling%22%0A++OR+ti%3A%22personalization%22+OR+abs%3A%22personalization%22%0A++OR+ti%3A%22learning+to+rank%22+OR+abs%3A%22learning+to+rank%22%0A++OR+ti%3A%22advertising+system%22+OR+abs%3A%22advertising+system%22%0A++OR+abs%3A%22advertising%22%0A++OR+ti%3A%22search+engine%22+OR+abs%3A%22search+engine%22%0A%29+AND+%28ti%3A%22large+language+model%22+OR+abs%3A%22large+language+model%22+OR+ti%3ALLM+OR+abs%3ALLM+OR+ti%3A%22language+model%22+OR+abs%3A%22language+model%22%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+[12/30/2026 03:35:35 INFO] Got first page: 100 of 2268 total results
+[12/30/2026 03:35:35 INFO] [Recsys LLM] dedup skip: paper_key = 2612.45916 (already seen, current category = cs.LG)
+[12/30/2026 03:35:35 INFO] Time = 2026-12-29 title = BaseQuant: High-Fidelity Quantisation for Local LLM Inference author = Fabian Waschkowski (basecompute.co) repo_url = None primary = cs.CL
+[12/30/2026 03:35:35 INFO] Time = 2026-12-29 title = A Tutorial on Multi-Objective Optimization for Modern Machine Learning: Foundations, Recent Advances, and Emerging Applications author = Liuyuan Jiang repo_url = None primary = cs.LG
+[12/30/2026 03:35:36 INFO] Time = 2026-12-28 title = There's Something Inside Me: Racing Through a Spiking Language Model author = Vova Zakharov repo_url = https://github.com/vzakharov/vovazakharov.com/tree/main/research/spiking-race primary = cs.AI
+[12/30/2026 03:35:36 INFO] Time = 2026-12-28 title = Forget as if Never Learned: LLM Unlearning by Agentic Weight Programming author = Peng Zhang (hust.edu.cn) repo_url = None primary = cs.LG
+[12/30/2026 03:35:36 INFO] [Recsys LLM] dedup skip: paper_key = 2612.44477 (already seen, current category = cs.LG)
+[12/30/2026 03:35:36 INFO] Time = 2026-12-28 title = Where Does LLM Routing Gain Come From? A Recoverability Plateau in Query-Based Routing author = Guanghui Wang (pku.edu.cn) repo_url = https://github.com/guanghui0607/routing-gain-decomposition primary = cs.LG
+[12/30/2026 03:35:36 INFO] Time = 2026-12-27 title = Synthetic Lethality in Language Models author = T. Y. Tsui (gmail.com) repo_url = https://github.com/TSUITUENYUE/Synthetic-Lethality-in-Language-Models primary = cs.LG
+[12/30/2026 03:35:36 INFO] Time = 2026-12-26 title = From Treatment Effect Estimation to Actionable Policies: A Framework for Real-World Observational Data author = Niki Kiriakidou (uop.gr) repo_url = None primary = cs.AI
+[12/30/2026 03:35:36 INFO] Time = 2026-12-25 title = Noise-tolerant Interest-Chain Distillation from Heterogeneous Evidence for LLM-based Recommendation Systems author = Jing Gao (bjut.edu.cn) repo_url = None primary = cs.LG
+[12/30/2026 03:35:36 INFO] Final Query: (cat:cs.CL) AND (
+  ti:"recommendation system" OR abs:"recommendation system"
+  OR ti:"recommender system" OR abs:"recommender system"
+  OR ti:"recommendation" OR abs:"recommendation"
+  OR ti:"recsys" OR abs:"recsys"
+  OR ti:"collaborative filtering" OR abs:"collaborative filtering"
+  OR ti:"sequential recommendation" OR abs:"sequential recommendation"
+  OR ti:"click-through rate" OR abs:"click-through rate"
+  OR ti:"CTR prediction" OR abs:"CTR prediction"
+  OR ti:"user engagement" OR abs:"user engagement"
+  OR ti:"user behavior modeling" OR abs:"user behavior modeling"
+  OR ti:"personalization" OR abs:"personalization"
+  OR ti:"learning to rank" OR abs:"learning to rank"
+  OR ti:"advertising system" OR abs:"advertising system"
+  OR abs:"advertising"
+  OR ti:"search engine" OR abs:"search engine"
+) AND (ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model")
+[12/30/2026 03:35:36 INFO] [Recsys LLM] Searching category = cs.CL, per_category_quota = 10
+[12/30/2026 03:35:36 INFO] Sleeping: 4.043163 seconds
+[12/30/2026 03:35:40 INFO] Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CL%29+AND+%28%0A++ti%3A%22recommendation+system%22+OR+abs%3A%22recommendation+system%22%0A++OR+ti%3A%22recommender+system%22+OR+abs%3A%22recommender+system%22%0A++OR+ti%3A%22recommendation%22+OR+abs%3A%22recommendation%22%0A++OR+ti%3A%22recsys%22+OR+abs%3A%22recsys%22%0A++OR+ti%3A%22collaborative+filtering%22+OR+abs%3A%22collaborative+filtering%22%0A++OR+ti%3A%22sequential+recommendation%22+OR+abs%3A%22sequential+recommendation%22%0A++OR+ti%3A%22click-through+rate%22+OR+abs%3A%22click-through+rate%22%0A++OR+ti%3A%22CTR+prediction%22+OR+abs%3A%22CTR+prediction%22%0A++OR+ti%3A%22user+engagement%22+OR+abs%3A%22user+engagement%22%0A++OR+ti%3A%22user+behavior+modeling%22+OR+abs%3A%22user+behavior+modeling%22%0A++OR+ti%3A%22personalization%22+OR+abs%3A%22personalization%22%0A++OR+ti%3A%22learning+to+rank%22+OR+abs%3A%22learning+to+rank%22%0A++OR+ti%3A%22advertising+system%22+OR+abs%3A%22advertising+system%22%0A++OR+abs%3A%22advertising%22%0A++OR+ti%3A%22search+engine%22+OR+abs%3A%22search+engine%22%0A%29+AND+%28ti%3A%22large+language+model%22+OR+abs%3A%22large+language+model%22+OR+ti%3ALLM+OR+abs%3ALLM+OR+ti%3A%22language+model%22+OR+abs%3A%22language+model%22%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+[12/30/2026 03:35:41 INFO] Got first page: 100 of 4490 total results
+[12/30/2026 03:35:41 INFO] Time = 2026-12-29 title = Same Checkpoints, Opposite Conclusions: How Evaluation Choices Shape Measured Evidence Use Across Post-Training author = Md Arid Hasan (cs.toronto.edu) repo_url = None primary = cs.CL
+[12/30/2026 03:35:41 INFO] [Recsys LLM] dedup skip: paper_key = 2612.45938 (already seen, current category = cs.CL)
+[12/30/2026 03:35:41 INFO] [Recsys LLM] dedup skip: paper_key = 2612.45785 (already seen, current category = cs.CL)
+[12/30/2026 03:35:41 INFO] Time = 2026-12-29 title = Why Silicon Sampling Fails author = Carter Blair (g.harvard.edu) repo_url = https://github.com/cartgr/why-silicon-sampling-fails primary = cs.CL
+[12/30/2026 03:35:41 INFO] Time = 2026-12-29 title = Deleted Rare Successes: Importance-Ratio Masking and Knowledge Collapse in Agentic RL author = Chuanqi Gao (csu.edu.cn) repo_url = None primary = cs.CL
+[12/30/2026 03:35:41 INFO] [Recsys LLM] dedup skip: paper_key = 2612.45640 (already seen, current category = cs.CL)
+[12/30/2026 03:35:41 INFO] Time = 2026-12-28 title = Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models author = Kinga Tshering repo_url = None primary = cs.CL
+[12/30/2026 03:35:41 INFO] Time = 2026-12-28 title = Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs author = Ivaxi Sheth (gmail.com) repo_url = None primary = cs.CL
+[12/30/2026 03:35:41 INFO] [Recsys LLM] dedup skip: paper_key = 2612.45098 (already seen, current category = cs.CL)
+[12/30/2026 03:35:41 INFO] Time = 2026-12-28 title = An Entity-Criterion-Action graph for cross-specialty SGLT2 inhibitor guidance: knowledge representation and clinical decision support author = Shiyao Xie (bjmu.edu.cn) repo_url = https://github.com/Shiyaoa/guideline2action primary = cs.AI
+[12/30/2026 03:35:41 INFO] Final Query: (cat:cs.AI) AND (
+  ti:"recommendation system" OR abs:"recommendation system"
+  OR ti:"recommender system" OR abs:"recommender system"
+  OR ti:"recommendation" OR abs:"recommendation"
+  OR ti:"recsys" OR abs:"recsys"
+  OR ti:"collaborative filtering" OR abs:"collaborative filtering"
+  OR ti:"sequential recommendation" OR abs:"sequential recommendation"
+  OR ti:"click-through rate" OR abs:"click-through rate"
+  OR ti:"CTR prediction" OR abs:"CTR prediction"
+  OR ti:"user engagement" OR abs:"user engagement"
+  OR ti:"user behavior modeling" OR abs:"user behavior modeling"
+  OR ti:"personalization" OR abs:"personalization"
+  OR ti:"learning to rank" OR abs:"learning to rank"
+  OR ti:"advertising system" OR abs:"advertising system"
+  OR abs:"advertising"
+  OR ti:"search engine" OR abs:"search engine"
+) AND (ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model")
+[12/30/2026 03:35:41 INFO] [Recsys LLM] Searching category = cs.AI, per_category_quota = 10
+[12/30/2026 03:35:41 INFO] Sleeping: 4.531567 seconds
+[12/30/2026 03:35:46 INFO] Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%29+AND+%28%0A++ti%3A%22recommendation+system%22+OR+abs%3A%22recommendation+system%22%0A++OR+ti%3A%22recommender+system%22+OR+abs%3A%22recommender+system%22%0A++OR+ti%3A%22recommendation%22+OR+abs%3A%22recommendation%22%0A++OR+ti%3A%22recsys%22+OR+abs%3A%22recsys%22%0A++OR+ti%3A%22collaborative+filtering%22+OR+abs%3A%22collaborative+filtering%22%0A++OR+ti%3A%22sequential+recommendation%22+OR+abs%3A%22sequential+recommendation%22%0A++OR+ti%3A%22click-through+rate%22+OR+abs%3A%22click-through+rate%22%0A++OR+ti%3A%22CTR+prediction%22+OR+abs%3A%22CTR+prediction%22%0A++OR+ti%3A%22user+engagement%22+OR+abs%3A%22user+engagement%22%0A++OR+ti%3A%22user+behavior+modeling%22+OR+abs%3A%22user+behavior+modeling%22%0A++OR+ti%3A%22personalization%22+OR+abs%3A%22personalization%22%0A++OR+ti%3A%22learning+to+rank%22+OR+abs%3A%22learning+to+rank%22%0A++OR+ti%3A%22advertising+system%22+OR+abs%3A%22advertising+system%22%0A++OR+abs%3A%22advertising%22%0A++OR+ti%3A%22search+engine%22+OR+abs%3A%22search+engine%22%0A%29+AND+%28ti%3A%22large+language+model%22+OR+abs%3A%22large+language+model%22+OR+ti%3ALLM+OR+abs%3ALLM+OR+ti%3A%22language+model%22+OR+abs%3A%22language+model%22%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+[12/30/2026 03:35:46 INFO] Got first page: 100 of 5487 total results
+[12/30/2026 03:35:46 INFO] Time = 2026-12-29 title = Continual Self-Improvement for Personal Agents author = Junming Liu repo_url = https://github.com/modelscope/twinkle primary = cs.AI
+[12/30/2026 03:35:46 INFO] [Recsys LLM] dedup skip: paper_key = 2612.46119 (already seen, current category = cs.AI)
+[12/30/2026 03:35:46 INFO] Time = 2026-12-29 title = Neural-to-Symbolic Web Content Extraction at Billion Scale author = Yang Zhou repo_url = None primary = cs.AI
+[12/30/2026 03:35:46 INFO] [Recsys LLM] dedup skip: paper_key = 2612.45785 (already seen, current category = cs.AI)
+[12/30/2026 03:35:46 INFO] [Recsys LLM] dedup skip: paper_key = 2612.45751 (already seen, current category = cs.AI)
+[12/30/2026 03:35:46 INFO] Time = 2026-12-29 title = Neo-Vitalist Intuitions About AI Consciousness author = Hakwan Lau (gmail.com) repo_url = None primary = cs.AI
+[12/30/2026 03:35:47 INFO] Time = 2026-12-29 title = Who Checks the Trader? Intent, Mandate and Review for Personal AI Trading Agents author = Yang Lu repo_url = None primary = cs.CY
+[12/30/2026 03:35:47 INFO] [Recsys LLM] dedup skip: paper_key = 2612.45098 (already seen, current category = cs.AI)
+[12/30/2026 03:35:47 INFO] [Recsys LLM] dedup skip: paper_key = 2612.44854 (already seen, current category = cs.AI)
+[12/30/2026 03:35:47 INFO] [Recsys LLM] dedup skip: paper_key = 2612.44693 (already seen, current category = cs.AI)
+[12/30/2026 03:35:47 INFO] [Recsys LLM] total unique papers after dedup = 38
+[12/30/2026 03:35:47 INFO] Download Topic: LLM
+[12/30/2026 03:35:47 INFO] Query: {'description': '大模型论文', 'categories': ['cs.CL', 'cs.IR', 'cs.LG', 'cs.AI'], 'query': '(ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model") AND (abs:"chatgpt" OR abs:"openai" OR abs:"gpt" OR abs:"claude" OR abs:"gemini" OR abs:"llama" OR abs:"mistral" OR abs:"deepseek" OR abs:"moonshot" OR abs:"kimi" OR abs:"internlm" OR abs:"qwen" OR abs:"baichuan" OR abs:"glm" OR abs:"pangu" OR abs:"minimax" OR abs:"minimaxgpt" OR abs:"doubao" OR abs:"bytedance" OR abs:"google" OR abs:"apple" OR abs:"deepmind")\n', 'max_results': 30, 'sort_by': 'submitted_date', 'sort_order': 'descending'}
+[12/30/2026 03:35:47 INFO] Final Query: (cat:cs.CL) AND (ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model") AND (abs:"chatgpt" OR abs:"openai" OR abs:"gpt" OR abs:"claude" OR abs:"gemini" OR abs:"llama" OR abs:"mistral" OR abs:"deepseek" OR abs:"moonshot" OR abs:"kimi" OR abs:"internlm" OR abs:"qwen" OR abs:"baichuan" OR abs:"glm" OR abs:"pangu" OR abs:"minimax" OR abs:"minimaxgpt" OR abs:"doubao" OR abs:"bytedance" OR abs:"google" OR abs:"apple" OR abs:"deepmind")
+[12/30/2026 03:35:47 INFO] [LLM] Searching category = cs.CL, per_category_quota = 30
+[12/30/2026 03:35:47 INFO] Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CL%29+AND+%28ti%3A%22large+language+model%22+OR+abs%3A%22large+language+model%22+OR+ti%3ALLM+OR+abs%3ALLM+OR+ti%3A%22language+model%22+OR+abs%3A%22language+model%22%29+AND+%28abs%3A%22chatgpt%22+OR+abs%3A%22openai%22+OR+abs%3A%22gpt%22+OR+abs%3A%22claude%22+OR+abs%3A%22gemini%22+OR+abs%3A%22llama%22+OR+abs%3A%22mistral%22+OR+abs%3A%22deepseek%22+OR+abs%3A%22moonshot%22+OR+abs%3A%22kimi%22+OR+abs%3A%22internlm%22+OR+abs%3A%22qwen%22+OR+abs%3A%22baichuan%22+OR+abs%3A%22glm%22+OR+abs%3A%22pangu%22+OR+abs%3A%22minimax%22+OR+abs%3A%22minimaxgpt%22+OR+abs%3A%22doubao%22+OR+abs%3A%22bytedance%22+OR+abs%3A%22google%22+OR+abs%3A%22apple%22+OR+abs%3A%22deepmind%22%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+[12/30/2026 03:35:47 INFO] Got first page: 100 of 14506 total results
+[12/30/2026 03:35:47 INFO] Time = 2026-12-29 title = SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models author = Zidan Zhu (uairi.org) repo_url = https://github.com/UAIRI/SPOF-Bench primary = cs.CL
+[12/30/2026 03:35:47 INFO] Time = 2026-12-29 title = Who Is "You"? What Context Interventions Reveal About Language Model Self-Reports author = Filipe Altoe (tecnico.ulisboa.pt) repo_url = None primary = cs.CL
+[12/30/2026 03:35:48 INFO] Time = 2026-12-29 title = PanGlyph: Expanding VLMs to the long tail of writing systems author = Raphael Merx repo_url = None primary = cs.CL
+[12/30/2026 03:35:48 INFO] Time = 2026-12-29 title = Privasis Enterprise: Learning Need-to-Know Text Sanitization from the Sharing Context author = Yunze Xiao (andrew.cmu.edu) repo_url = None primary = cs.CL
+[12/30/2026 03:35:48 INFO] Time = 2026-12-29 title = Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents author = Lalit Yadav (gmail.com) repo_url = None primary = cs.AI
+[12/30/2026 03:35:48 INFO] Time = 2026-12-29 title = BaseQuant: High-Fidelity Quantisation for Local LLM Inference author = Fabian Waschkowski (basecompute.co) repo_url = None primary = cs.CL
+[12/30/2026 03:35:48 INFO] Time = 2026-12-28 title = Steering with a Single Token Can Change a Language Model's Choice of Strategy author = Hongnian Huang (gmail.com) repo_url = None primary = cs.CL
+[12/30/2026 03:35:48 INFO] Time = 2026-12-28 title = Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right author = Yiwei Liu (163.com) repo_url = None primary = cs.CL
+[12/30/2026 03:35:48 INFO] Time = 2026-12-28 title = SinhalaLM: A Compute-Efficient Language Model Trained from Scratch for Sinhala author = Chamara Vishwajith (engug.ruh.ac.lk) repo_url = None primary = cs.CL
+[12/30/2026 03:35:48 INFO] Time = 2026-12-28 title = Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages author = Raviraj Joshi (nvidia.com) repo_url = None primary = cs.CL
+[12/30/2026 03:35:48 INFO] Time = 2026-12-28 title = Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models author = Travis Lelle repo_url = https://github.com/Travis-ML/ChineseOpenWeightExperimentation primary = cs.CR
+[12/30/2026 03:35:48 INFO] Time = 2026-12-28 title = Open Judges for Emergent Misalignment: Towards Cost-Efficient, Reproducible Evaluation author = Mikhail Seleznyov repo_url = None primary = cs.CL
+[12/30/2026 03:35:48 INFO] Time = 2026-12-28 title = How Conversations About Values Influence Choices in Language Models author = Naama Rozen (gmail.com) repo_url = None primary = cs.CL
+[12/30/2026 03:35:49 INFO] Time = 2026-12-29 title = CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback author = Jiaxin Bai (hkbu.edu.hk) repo_url = https://github.com/HKBU-KnowComp/CodeWM-RL primary = cs.LG
+[12/30/2026 03:35:49 INFO] Time = 2026-12-28 title = The First One Cycle: Language-Based Battery Cycle Life Prediction author = Tosin Adewumi (ltu.se) repo_url = None primary = cs.CL
+[12/30/2026 03:35:49 INFO] Time = 2026-12-28 title = NormGenesis-Evo: Does Multi-Agent Social Simulation Teach Scope-Sensitive Dialogue Adaptation? author = Minki Hong (dgu.ac.kr) repo_url = None primary = cs.CL
+[12/30/2026 03:35:49 INFO] Time = 2026-12-27 title = Science Intelligence Index: Measuring How AI Agents Discover, Test, and Improve Scientific Programs author = Hejia Geng (embedding.studio) repo_url = None primary = cs.CL
+[12/30/2026 03:35:49 INFO] Time = 2026-12-27 title = Healing Without Forgetting: Uncovering and Mitigating Catastrophic Forgetting in Multilingual and Low Resource Medical Language Models author = Adrián Sánchez-Freire (ehu.eus) repo_url = None primary = cs.CL
+[12/30/2026 03:35:49 INFO] Time = 2026-12-27 title = Who Plays the Patient? Benchmarking LLMs for Patient Simulation author = Matthew J. Vowels (kivira.health) repo_url = None primary = cs.CL
+[12/30/2026 03:35:49 INFO] Time = 2026-12-27 title = Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations author = Hyunjung Byun (yonsei.ac.kr) repo_url = https://github.com/hjbyun25/prosodic-faithfulness-audit primary = cs.CL
+[12/30/2026 03:35:49 INFO] Time = 2026-12-27 title = Does Visual Feedback Correct the Referent or Refine the Box? Matched Tests of Second-Pass Grounding in Vision-Language Models author = Yingxin Jia repo_url = None primary = cs.CV
+[12/30/2026 03:35:49 INFO] Time = 2026-12-26 title = The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks author = Jon Saad-Falcon repo_url = None primary = cs.CL
+[12/30/2026 03:35:49 INFO] Time = 2026-12-26 title = MiniDots: A Minimalist Harness for Proactive and Personal Agents author = Fangzhou Xie (hust.edu.cn) repo_url = https://github.com/123xfz/minidots primary = cs.AI
+[12/30/2026 03:35:49 INFO] Time = 2026-12-26 title = Lightweight Detection of AI-Generated Text Across Domains: A Comparative Study of TF-IDF and Sentence Embedding Classifiers on the HC3 Benchmark author = Kriti Faujdar (gmail.com) repo_url = None primary = cs.CL
+[12/30/2026 03:35:50 INFO] Time = 2026-12-26 title = Reading Is Not Endorsing: Low-Dimensional Control of Religious Claim Endorsement in Language Models author = Yujiao Chen repo_url = None primary = cs.CL
+[12/30/2026 03:35:50 INFO] Time = 2026-12-25 title = Do Better Answers Make Better Learners? Testing a Path to Recursive Self-Improvement in Language Models author = Lilian Xu (quant.global) repo_url = None primary = cs.CL
+[12/30/2026 03:35:50 INFO] Time = 2026-12-25 title = Assessing Implicit Gender and Racial Biases Towards Professions in Large Language Models: An Empirical Investigation author = Evan Chen (gmail.com) repo_url = None primary = cs.CL
+[12/30/2026 03:35:50 INFO] Time = 2026-12-25 title = Are Engrams in Large Language Models the Same? author = Xiaoce Wang (mails.tsinghua.edu.cn) repo_url = None primary = cs.CL
+[12/30/2026 03:35:50 INFO] Time = 2026-12-25 title = A language model for eliciting evidence and identifying core concerns in depression counselling author = Jiaxiang Liu (bnu.edu.cn) repo_url = None primary = cs.CL
+[12/30/2026 03:35:50 INFO] Time = 2026-12-25 title = Right Format, Wrong Value: Diagnosing Argument Failures in LLM Tool Use author = Akiharu Esashi (unt.edu) repo_url = None primary = cs.AI
+[12/30/2026 03:35:50 INFO] Final Query: (cat:cs.IR) AND (ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model") AND (abs:"chatgpt" OR abs:"openai" OR abs:"gpt" OR abs:"claude" OR abs:"gemini" OR abs:"llama" OR abs:"mistral" OR abs:"deepseek" OR abs:"moonshot" OR abs:"kimi" OR abs:"internlm" OR abs:"qwen" OR abs:"baichuan" OR abs:"glm" OR abs:"pangu" OR abs:"minimax" OR abs:"minimaxgpt" OR abs:"doubao" OR abs:"bytedance" OR abs:"google" OR abs:"apple" OR abs:"deepmind")
+[12/30/2026 03:35:50 INFO] [LLM] Searching category = cs.IR, per_category_quota = 30
+[12/30/2026 03:35:50 INFO] Sleeping: 2.181115 seconds
+[12/30/2026 03:35:52 INFO] Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=%28cat%3Acs.IR%29+AND+%28ti%3A%22large+language+model%22+OR+abs%3A%22large+language+model%22+OR+ti%3ALLM+OR+abs%3ALLM+OR+ti%3A%22language+model%22+OR+abs%3A%22language+model%22%29+AND+%28abs%3A%22chatgpt%22+OR+abs%3A%22openai%22+OR+abs%3A%22gpt%22+OR+abs%3A%22claude%22+OR+abs%3A%22gemini%22+OR+abs%3A%22llama%22+OR+abs%3A%22mistral%22+OR+abs%3A%22deepseek%22+OR+abs%3A%22moonshot%22+OR+abs%3A%22kimi%22+OR+abs%3A%22internlm%22+OR+abs%3A%22qwen%22+OR+abs%3A%22baichuan%22+OR+abs%3A%22glm%22+OR+abs%3A%22pangu%22+OR+abs%3A%22minimax%22+OR+abs%3A%22minimaxgpt%22+OR+abs%3A%22doubao%22+OR+abs%3A%22bytedance%22+OR+abs%3A%22google%22+OR+abs%3A%22apple%22+OR+abs%3A%22deepmind%22%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+[12/30/2026 03:35:53 INFO] Got first page: 100 of 964 total results
+[12/30/2026 03:35:53 INFO] Time = 2026-12-24 title = GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine author = Yeongji Noh (lguplus.co.kr) repo_url = None primary = cs.CL
+[12/30/2026 03:35:53 INFO] Time = 2026-12-23 title = Evaluating Domain-Specific Language Models for Medical Report-Trial Linkage on a Large Expert-Curated Dataset: A Case Study on Schizophrenia Trials author = Joshua Oehms (tum.de) repo_url = None primary = cs.CL
+[12/30/2026 03:35:53 INFO] Time = 2026-12-22 title = TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval author = Yu-Shu Chen (ucsd.edu) repo_url = None primary = cs.AI
+[12/30/2026 03:35:53 INFO] Time = 2026-12-22 title = Does Reinforcement-Learned Reasoning Make LLM Rerankers Generalise? A Reproducibility Study of Rank-R1 author = Anpu Li (nyu.edu) repo_url = None primary = cs.IR
+[12/30/2026 03:35:53 INFO] Time = 2026-12-21 title = RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling author = Callin M. Switzer (amazon.com) repo_url = None primary = cs.IR
+[12/30/2026 03:35:53 INFO] Time = 2026-12-21 title = When Retrieval Becomes Authority: Measuring and Mitigating Epistemic Drift in Retrieval-Augmented Generation author = Emanuela Gallinelli repo_url = None primary = cs.CL
+[12/30/2026 03:35:53 INFO] Time = 2026-12-21 title = MemVista: Domain-Adaptive User Memory Evolution for LLM Recommendation Agents author = Ziyi Ni repo_url = None primary = cs.IR
+[12/30/2026 03:35:53 INFO] Time = 2026-12-18 title = MosaicRec: Diagnosing Specification Grounding and Set Construction in Recommendation Agents author = Zhiyi Shi repo_url = https://github.com/zhiyiscs/MosaicRec primary = cs.IR
+[12/30/2026 03:35:53 INFO] Time = 2026-12-17 title = SR Data Extraction Plugin: A Browser-Based Tool for AI-Assisted Data Extraction with Source Highlighting and Human Verification in Systematic Reviews author = Yuki Kataoka repo_url = https://github.com/youkiti/sr-data-extraction-plugin primary = cs.DL
+[12/30/2026 03:35:53 INFO] Time = 2026-12-16 title = Hierarchical Encoders Outperform Large Language Models on Speaker and Role Attribution in Court Judgments author = Ashraya Singh (cassie.in) repo_url = None primary = cs.CL
+[12/30/2026 03:35:53 INFO] Time = 2026-12-15 title = Are LLM Rankers Worth It? Compact Fine-Tuned Rankers on Two Financial Retrieval Tasks author = Yuzhen Hu (uh.edu) repo_url = https://github.com/hutuhehe/icaif25-agentic-retrieval-pipeline primary = cs.IR
+[12/30/2026 03:35:54 INFO] Time = 2026-12-13 title = Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions author = Kovan Mzwri (inf.elte.hu) repo_url = None primary = cs.HC
+[12/30/2026 03:35:54 INFO] Time = 2026-12-12 title = HAB: Benchmarking Hardware-Grounded Arduino Code Generation from Natural Language author = Amrutha Kanakatte Ravishankar repo_url = None primary = cs.IR
+[12/30/2026 03:35:54 INFO] Time = 2026-12-12 title = QoSkill: Unifying Skill Selection and Execution for QoS-Aware LLM Agents author = Jingyuan Zheng (hdu.edu.cn) repo_url = None primary = cs.IR
+[12/30/2026 03:35:54 INFO] Time = 2026-12-12 title = Near-Miss Context Contamination and Language-Asymmetric Evidence Arbitration in LLMs author = Jebish Purbey (gmail.com) repo_url = None primary = cs.CL
+[12/30/2026 03:35:54 INFO] Time = 2026-12-09 title = Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification author = Manuela Bergau (iais.fraunhofer.de) repo_url = None primary = cs.IR
+[12/30/2026 03:35:54 INFO] Time = 2026-12-09 title = BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection author = Xinlong Xu repo_url = None primary = cs.CL
+[12/30/2026 03:35:54 INFO] Time = 2026-12-08 title = Mapping Retailer Assortments onto Aid Categories: Multilingual Product Categorisation on the CPU for Cash and Voucher Assistance author = Mark Nowak (confluxlab.org) repo_url = None primary = cs.CL
+[12/30/2026 03:35:54 INFO] Time = 2026-12-08 title = Biolab at TREC 2026 RAG Track: Evidence Preparation and Generator Choice After Retrieval author = Yun Wang (fri.uni-lj.si) repo_url = https://github.com/fulaibaowang/trec-rag primary = cs.IR
+[12/30/2026 03:35:55 INFO] Time = 2026-12-07 title = Discourse Boundaries Shape Context Retrieval in Language Models author = Matthew DosSantos DiSorbo (microsoft.com) repo_url = None primary = cs.CL
+[12/30/2026 03:35:55 INFO] Time = 2026-12-07 title = Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL author = Arjun Rao (sap.com) repo_url = None primary = cs.IR
+[12/30/2026 03:35:55 INFO] Time = 2026-12-07 title = Is There a "17" for Brands? Category-Specific Brand Associations in Real Consumer AI Prompts author = Benjamin Tannenbaum repo_url = None primary = cs.IR
+[12/30/2026 03:35:55 INFO] Time = 2026-12-06 title = WikiSetRisk: Bounded Graph-Conditioned Evidence-Set Retrieval for LLM-Compiled Wikis author = Xingyu Chen (ruc.edu.cn) repo_url = None primary = cs.IR
+[12/30/2026 03:35:55 INFO] Time = 2026-12-06 title = EduRAG: A Retrieval-Augmented Chatbot for Open Educational Resource Discovery author = Tayyab Ali repo_url = None primary = cs.IR
+[12/30/2026 03:35:55 INFO] Time = 2026-12-05 title = Search, Sources and Facts: What Drives an LLM's Car-Brand Recommendations in Poland and Estonia author = Dmitrij Żatuchin (rankfor.ai) repo_url = None primary = cs.IR
+[12/30/2026 03:35:55 INFO] Time = 2026-12-15 title = Diversity Is Measured, Not Assumed: Generating Memory Evaluations from Real Order Histories author = Mario Michael Krell (doordash.com) repo_url = None primary = cs.LG
+[12/30/2026 03:35:56 INFO] Time = 2026-12-02 title = Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning author = Fuyuan Zhang (163.com) repo_url = None primary = cs.CL
+[12/30/2026 03:35:56 INFO] Time = 2026-12-02 title = An Approach to the External Auditing of Query Fan-Out: Derived Queries, Sources, and Observability in Web-Search-Enabled LLM APIs author = Kizzy Terra (pgdinamica.com) repo_url = None primary = cs.IR
+[12/30/2026 03:35:56 INFO] Time = 2026-12-02 title = Hypergraph Reasoning and Clustering-based Aspect Enhancement for Explainable Recommendation author = Quang-Huy Nguyen (vnu.edu.vn) repo_url = https://github.com/L2R-UET/H-CLARE primary = cs.IR
+[12/30/2026 03:35:56 INFO] Time = 2026-12-01 title = AdLoop: An Agentic Feedback Loop for Domain-Specific LLMs Post-Training in Local-Life Service Advertising author = Long Zhang (kuaishou.com) repo_url = None primary = cs.IR
+[12/30/2026 03:35:56 INFO] Final Query: (cat:cs.LG) AND (ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model") AND (abs:"chatgpt" OR abs:"openai" OR abs:"gpt" OR abs:"claude" OR abs:"gemini" OR abs:"llama" OR abs:"mistral" OR abs:"deepseek" OR abs:"moonshot" OR abs:"kimi" OR abs:"internlm" OR abs:"qwen" OR abs:"baichuan" OR abs:"glm" OR abs:"pangu" OR abs:"minimax" OR abs:"minimaxgpt" OR abs:"doubao" OR abs:"bytedance" OR abs:"google" OR abs:"apple" OR abs:"deepmind")
+[12/30/2026 03:35:56 INFO] [LLM] Searching category = cs.LG, per_category_quota = 30
+[12/30/2026 03:35:56 INFO] Sleeping: 1.409737 seconds
+[12/30/2026 03:35:58 INFO] Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=%28cat%3Acs.LG%29+AND+%28ti%3A%22large+language+model%22+OR+abs%3A%22large+language+model%22+OR+ti%3ALLM+OR+abs%3ALLM+OR+ti%3A%22language+model%22+OR+abs%3A%22language+model%22%29+AND+%28abs%3A%22chatgpt%22+OR+abs%3A%22openai%22+OR+abs%3A%22gpt%22+OR+abs%3A%22claude%22+OR+abs%3A%22gemini%22+OR+abs%3A%22llama%22+OR+abs%3A%22mistral%22+OR+abs%3A%22deepseek%22+OR+abs%3A%22moonshot%22+OR+abs%3A%22kimi%22+OR+abs%3A%22internlm%22+OR+abs%3A%22qwen%22+OR+abs%3A%22baichuan%22+OR+abs%3A%22glm%22+OR+abs%3A%22pangu%22+OR+abs%3A%22minimax%22+OR+abs%3A%22minimaxgpt%22+OR+abs%3A%22doubao%22+OR+abs%3A%22bytedance%22+OR+abs%3A%22google%22+OR+abs%3A%22apple%22+OR+abs%3A%22deepmind%22%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+[12/30/2026 03:35:58 INFO] Got first page: 100 of 7514 total results
+[12/30/2026 03:35:58 INFO] Time = 2026-12-29 title = Optimal Calibration and Power Limits for Large Language Model Watermark Detection author = Caixing Wang repo_url = None primary = stat.ML
+[12/30/2026 03:35:58 INFO] [LLM] dedup skip: paper_key = 2612.45785 (already seen, current category = cs.LG)
+[12/30/2026 03:35:58 INFO] Time = 2026-12-29 title = Behavioral Control and Capability Transfer with Closed-Form Weight Edits in Language Models author = Zhiyuan Ma repo_url = None primary = cs.LG
+[12/30/2026 03:35:58 INFO] Time = 2026-12-28 title = What Survives Preemption? Validating LLM Post-Training Recovery Across Accelerators author = Loki Chen (meta.com) repo_url = None primary = cs.DC
+[12/30/2026 03:35:58 INFO] Time = 2026-12-28 title = FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines author = Yifei Wu repo_url = None primary = cs.DC
+[12/30/2026 03:35:59 INFO] Time = 2026-12-28 title = Extracting a Bit More from Microscaling Formats author = Ian Colbert repo_url = None primary = cs.LG
+[12/30/2026 03:35:59 INFO] [LLM] dedup skip: paper_key = 2612.45210 (already seen, current category = cs.LG)
+[12/30/2026 03:35:59 INFO] Time = 2026-12-28 title = Fire and Forget: Simulating a Spiking GPT-2 Spread Across Unreliable Volunteers author = Vova Zakharov repo_url = https://github.com/vzakharov/vovazakharov.com/tree/main/research/spiking-swarm primary = cs.AI
+[12/30/2026 03:35:59 INFO] Time = 2026-12-28 title = TreeStack: Bounded-State Tree Verification for Language Models with Recurrent Layers author = Ziyu Fei (xiaohongshu.com) repo_url = None primary = cs.LG
+[12/30/2026 03:35:59 INFO] Time = 2026-12-28 title = Agentic Weight Programming: Gradient-Free Fine-Tuning that Learns New Tasks While Preserving Safety author = Peng Zhang (hust.edu.cn) repo_url = None primary = cs.LG
+[12/30/2026 03:35:59 INFO] [LLM] dedup skip: paper_key = 2612.44708 (already seen, current category = cs.LG)
+[12/30/2026 03:35:59 INFO] [LLM] dedup skip: paper_key = 2612.44518 (already seen, current category = cs.LG)
+[12/30/2026 03:35:59 INFO] Time = 2026-12-28 title = Failure-Driven Flywheel author = Heliang Pu (fmc3-robotics.ai) repo_url = None primary = cs.RO
+[12/30/2026 03:35:59 INFO] Time = 2026-12-28 title = mdx-MaaS: A Scalable AI Inference Service on the Academic Cloud mdx author = Toyotaro Suzumura (acm.org) repo_url = None primary = cs.DC
+[12/30/2026 03:35:59 INFO] Time = 2026-12-28 title = Revisiting Execution and Persistence Granularity for Hybrid LLM Prefill author = Pengyu Li (buaa.edu.cn) repo_url = None primary = cs.LG
+[12/30/2026 03:35:59 INFO] Time = 2026-12-28 title = Where the Policy Moves Matters: Capability Preservation via Cumulative Fisher Protection in Post-Training author = Yuming Lu (illinois.edu) repo_url = https://github.com/Yuming-Lu/cumulative-fisher-protection primary = cs.LG
+[12/30/2026 03:35:59 INFO] Time = 2026-12-27 title = QwenQPU: A Large Language Model with an Internal Quantum Processing Unit author = Xi Zhao (bjtu.edu.cn) repo_url = https://github.com/xi-zhao/QwenQPU primary = quant-ph
+[12/30/2026 03:35:59 INFO] Time = 2026-12-29 title = SHED: Decoupling Parametric Knowledge from Agentic Capabilities in Large Language Models author = Zhixuan Liu (sjtu.edu.cn) repo_url = None primary = cs.AI
+[12/30/2026 03:35:59 INFO] [LLM] dedup skip: paper_key = 2612.42955 (already seen, current category = cs.LG)
+[12/30/2026 03:35:59 INFO] Time = 2026-12-26 title = Do News-Derived Sentiment Signals Improve Bitcoin Price Forecasting? Evidence from Large Language Models author = Maryam Fakhari (ec.iut.ac.ir) repo_url = None primary = cs.LG
+[12/30/2026 03:36:00 INFO] Time = 2026-12-26 title = PinForge-QuasiQuant: GPU-Native DC-Centered Hadamard Lloyd-Max KV-Cache, Live 4K-16K transformers.Cache, and 36/36-Win Vector Compression author = Dico Angelo repo_url = https://github.com/Dicoangelo/pinforge primary = cs.LG
+[12/30/2026 03:36:00 INFO] Time = 2026-12-26 title = CANest: Converting a Dense LLM into a Prefix-Nested Backbone for Multi-Budget Adaptive Inference author = Yanqi Zhang (tju.edu.cn) repo_url = None primary = cs.LG
+[12/30/2026 03:36:00 INFO] Time = 2026-12-25 title = Clinical prediction models written by a large language model without patient data: a frozen evaluation in the International Stroke Trial author = Zhiyu Liu (gmail.com) repo_url = https://github.com/Chth1z/llm-written-prediction-models primary = cs.LG
+[12/30/2026 03:36:00 INFO] [LLM] dedup skip: paper_key = 2612.42002 (already seen, current category = cs.LG)
+[12/30/2026 03:36:00 INFO] Time = 2026-12-25 title = Writing Features, Struggling to Classify: Inside Zero-Shot Weight-Space Programming author = Yoshihiro Yamada (preferred.jp) repo_url = None primary = cs.LG
+[12/30/2026 03:36:00 INFO] Time = 2026-12-25 title = Just Look at the Weights: Auditing LoRA Adapters Without Running the Model author = Yosef Sokol (touro.edu) repo_url = None primary = cs.LG
+[12/30/2026 03:36:00 INFO] Time = 2026-12-24 title = A Reliable Reading of LLMs' Internal Representation of Code Correctness author = Xing Shen (uottawa.ca) repo_url = None primary = cs.LG
+[12/30/2026 03:36:00 INFO] Time = 2026-12-24 title = Shared DP Noise Inflates Shadow-Model Privacy Audits of Differentially Private LLM Adaptations author = Mohammad Shahab Uddin (smsu.edu) repo_url = None primary = cs.CR
+[12/30/2026 03:36:00 INFO] Time = 2026-12-24 title = CREMA: Stable RL in LLMs without importance ratios or router replay author = Laurence Aitchison (mistral.ai) repo_url = None primary = cs.LG
+[12/30/2026 03:36:00 INFO] Time = 2026-12-24 title = TorchSpec: A Framework for Disaggregated Speculative Decode Training author = Yubo Wang repo_url = None primary = cs.DC
+[12/30/2026 03:36:00 INFO] Final Query: (cat:cs.AI) AND (ti:"large language model" OR abs:"large language model" OR ti:LLM OR abs:LLM OR ti:"language model" OR abs:"language model") AND (abs:"chatgpt" OR abs:"openai" OR abs:"gpt" OR abs:"claude" OR abs:"gemini" OR abs:"llama" OR abs:"mistral" OR abs:"deepseek" OR abs:"moonshot" OR abs:"kimi" OR abs:"internlm" OR abs:"qwen" OR abs:"baichuan" OR abs:"glm" OR abs:"pangu" OR abs:"minimax" OR abs:"minimaxgpt" OR abs:"doubao" OR abs:"bytedance" OR abs:"google" OR abs:"apple" OR abs:"deepmind")
+[12/30/2026 03:36:00 INFO] [LLM] Searching category = cs.AI, per_category_quota = 30
+[12/30/2026 03:36:00 INFO] Sleeping: 2.876179 seconds
+[12/30/2026 03:36:03 INFO] Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%29+AND+%28ti%3A%22large+language+model%22+OR+abs%3A%22large+language+model%22+OR+ti%3ALLM+OR+abs%3ALLM+OR+ti%3A%22language+model%22+OR+abs%3A%22language+model%22%29+AND+%28abs%3A%22chatgpt%22+OR+abs%3A%22openai%22+OR+abs%3A%22gpt%22+OR+abs%3A%22claude%22+OR+abs%3A%22gemini%22+OR+abs%3A%22llama%22+OR+abs%3A%22mistral%22+OR+abs%3A%22deepseek%22+OR+abs%3A%22moonshot%22+OR+abs%3A%22kimi%22+OR+abs%3A%22internlm%22+OR+abs%3A%22qwen%22+OR+abs%3A%22baichuan%22+OR+abs%3A%22glm%22+OR+abs%3A%22pangu%22+OR+abs%3A%22minimax%22+OR+abs%3A%22minimaxgpt%22+OR+abs%3A%22doubao%22+OR+abs%3A%22bytedance%22+OR+abs%3A%22google%22+OR+abs%3A%22apple%22+OR+abs%3A%22deepmind%22%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+[12/30/2026 03:36:04 INFO] Got first page: 100 of 14161 total results
+[12/30/2026 03:36:04 INFO] [LLM] dedup skip: paper_key = 2612.46406 (already seen, current category = cs.AI)
+[12/30/2026 03:36:04 INFO] Time = 2026-12-29 title = Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting author = Yulin Song (link.cuhk.edu.cn) repo_url = https://github.com/SYLLABLE604/agent-induces-EV-costarting primary = cs.AI
+[12/30/2026 03:36:04 INFO] [LLM] dedup skip: paper_key = 2612.46129 (already seen, current category = cs.AI)
+[12/30/2026 03:36:04 INFO] Time = 2026-12-29 title = Scalable photonic neural processing on networking chiplets author = Mitsumasa Nakajima (ntt.com) repo_url = None primary = physics.optics
+[12/30/2026 03:36:04 INFO] Time = 2026-12-29 title = Evaluating Fluency and Knowledge Transfer in LLM Weight Editing author = Navapat Nananukul repo_url = None primary = cs.AI
+[12/30/2026 03:36:04 INFO] Time = 2026-12-29 title = When Must a Robot Plan Change? Safety Judgements and Action Changes in Language Models author = Shrish Choudhary repo_url = None primary = cs.RO
+[12/30/2026 03:36:04 INFO] [LLM] dedup skip: paper_key = 2612.45789 (already seen, current category = cs.AI)
+[12/30/2026 03:36:04 INFO] [LLM] dedup skip: paper_key = 2612.45785 (already seen, current category = cs.AI)
+[12/30/2026 03:36:04 INFO] Time = 2026-12-29 title = Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange author = Nahom Birhan repo_url = None primary = cs.AI
+[12/30/2026 03:36:04 INFO] Time = 2026-12-28 title = Connecting Sight and Sound: Benchmarking Audio-Visual Scene Graph Generation author = Yuanqing Wang (utdallas.edu) repo_url = https://github.com/Wang-Yuanqing/AVSG-Audio-Visual-Scene-Graphs-Measure-What-Omni-Modal-Models-Actually-Hear primary = cs.CV
+[12/30/2026 03:36:04 INFO] [LLM] dedup skip: paper_key = 2612.45097 (already seen, current category = cs.AI)
+[12/30/2026 03:36:04 INFO] [LLM] dedup skip: paper_key = 2612.45073 (already seen, current category = cs.AI)
+[12/30/2026 03:36:04 INFO] Time = 2026-12-28 title = RTS-Bench for Measuring Repeatability and Transfer After First Success in Open-Weight LLMs author = Zhenyu Peng (sjtu.edu.cn) repo_url = None primary = cs.AI
+[12/30/2026 03:36:04 INFO] Time = 2026-12-28 title = SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search author = Mahir Labib Dihan (cse.buet.ac.bd) repo_url = https://mahirlabibdihan.github.io/SWE-Xplorer/ primary = cs.AI
+[12/30/2026 03:36:04 INFO] Time = 2026-12-28 title = SkillMonitor: Applicability-Driven Dynamic Skill Injection for LLM Agents author = Xi Wang (bit.edu.cn) repo_url = None primary = cs.AI
+[12/30/2026 03:36:04 INFO] [LLM] dedup skip: paper_key = 2612.44735 (already seen, current category = cs.AI)
+[12/30/2026 03:36:05 INFO] Time = 2026-12-28 title = When is a verification gate safe? An exact characterisation, an extraction floor and a gate with a proved checker for pre-output verification of language-model agents author = Fabio Rovai repo_url = None primary = cs.AI
+[12/30/2026 03:36:05 INFO] [LLM] dedup skip: paper_key = 2612.44708 (already seen, current category = cs.AI)
+[12/30/2026 03:36:05 INFO] Time = 2026-12-28 title = ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation author = Honggang Jiang (yaowutech.com) repo_url = https://github.com/yaowu-ai/actbridge-robodojo-submission primary = cs.RO
+[12/30/2026 03:36:05 INFO] Time = 2026-12-28 title = GridOPA: A Large Language Model Agent for Cyber-Physical Power System Operations author = Qiliang Jiang (zju.edu.cn) repo_url = None primary = cs.AI
+[12/30/2026 03:36:05 INFO] Time = 2026-12-28 title = An Executable Benchmark for Faithful Evidence Revision in LLM-Based Scientific Synthesis author = Siru Tao repo_url = None primary = cs.AI
+[12/30/2026 03:36:05 INFO] [LLM] dedup skip: paper_key = 2612.44011 (already seen, current category = cs.AI)
+[12/30/2026 03:36:05 INFO] Time = 2026-12-27 title = When Agents Marry: Mathematical Modeling of the "Ritual Trap" and Out-of-Band Communication in Autonomous Swarms author = Bilal Ahmad repo_url = None primary = cs.AI
+[12/30/2026 03:36:05 INFO] [LLM] dedup skip: paper_key = 2612.43735 (already seen, current category = cs.AI)
+[12/30/2026 03:36:05 INFO] Time = 2026-12-27 title = RightCall: Routing Agentic Vision by Track Record, Not Tool Descriptions author = Zhipeng Chen (bupt.edu.cn) repo_url = https://github.com/FelixChan9527/RightCall primary = cs.AI
+[12/30/2026 03:36:05 INFO] Time = 2026-12-27 title = FloodGate: Request Reordering and Throttled Admission for Offline LLM Batch Inference author = Huibing Dong (umn.edu) repo_url = None primary = cs.AI
+[12/30/2026 03:36:06 INFO] Time = 2026-12-27 title = Human-Scene Graph: Agentic Body-Aware Spatial Reasoning author = Miroslav Purkrabek repo_url = https://mirapurkrabek.github.io/human-scene-graph/ primary = cs.CV
+[12/30/2026 03:36:06 INFO] [LLM] dedup skip: paper_key = 2612.43296 (already seen, current category = cs.AI)
+[12/30/2026 03:36:06 INFO] [LLM] dedup skip: paper_key = 2612.42882 (already seen, current category = cs.AI)
+[12/30/2026 03:36:06 INFO] Time = 2026-12-26 title = From Solving to Understanding: An Empirical Study of a Solver-Connected Language Model in No-Limit Hold'em author = Alex Lin (gtofisher.com) repo_url = None primary = cs.AI
+[12/30/2026 03:36:06 INFO] [LLM] total unique papers after dedup = 102
+[12/30/2026 03:36:06 INFO] GET daily papers end
+[12/30/2026 03:36:06 INFO] Update Readme finished
+[12/30/2026 03:36:06 INFO] Update GitPage finished
