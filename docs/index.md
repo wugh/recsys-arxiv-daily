@@ -2,13 +2,25 @@
 layout: default
 ---
 
-## Updated on 2027.01.01
+## Updated on 2027.01.02
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Recsys
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments**|Zheng Jiang (mails.tsinghua.edu.cn) et.al.|[2612.51073](http://arxiv.org/abs/2612.51073)|**[link](https://personalosworld.github.io)**|
+|**2026-12-31**|**Performant and transportable risk models for coronary heart disease from EHR data**|Aahlad Puli (nyu.edu) et.al.|[2612.51038](http://arxiv.org/abs/2612.51038)|null|
+|**2026-12-31**|**When Does Prediction Help Planning? A Survey of World Models for Language Agents**|Tusher Bhomik et.al.|[2612.51004](http://arxiv.org/abs/2612.51004)|null|
+|**2026-12-31**|**Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores**|Hongwei Zhang et.al.|[2612.50984](http://arxiv.org/abs/2612.50984)|null|
+|**2026-12-31**|**Whose Line Is It Anyway? LLM-Mediated Interaction Design in Dramamancer**|Shm Garanganao Almeda et.al.|[2612.50896](http://arxiv.org/abs/2612.50896)|null|
+|**2026-12-31**|**What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure**|Hadi Al Khansa (aub.edu.lb) et.al.|[2612.50644](http://arxiv.org/abs/2612.50644)|null|
+|**2026-12-31**|**Shared Coordinates Between Names and Attribute Concepts in Language Models**|Wenxuan Zhang (stu.ecnu.edu.cn) et.al.|[2612.50594](http://arxiv.org/abs/2612.50594)|null|
+|**2026-12-31**|**Where to Focus Matters: Cubic Unfolding Interaction for Efficient Semi-Dense Feature Matching**|Leyang Wang et.al.|[2612.50547](http://arxiv.org/abs/2612.50547)|null|
+|**2026-12-31**|**FlemingBench: How Many Scientific Discoveries Are Our AI Agents Missing?**|Yiru Dong et.al.|[2612.50532](http://arxiv.org/abs/2612.50532)|null|
+|**2026-12-31**|**WSP4Rec: Towards Controllable Weight-Space Programming for Recommender Systems**|Hongxu Ma (m.fudan.edu.cn) et.al.|[2612.50459](http://arxiv.org/abs/2612.50459)|null|
+|**2026-12-31**|**ClawDojo: Safe, Programmable Defense Testing for Personal Agents**|Reshabh K Sharma (cs.washington.edu) et.al.|[2612.50412](http://arxiv.org/abs/2612.50412)|**[link](https://github.com/reSHARMA/ClawDojo)**|
+|**2026-12-31**|**EchoAlign: Learning Personalized Style from Parts to Whole**|Lyucheng Wu et.al.|[2612.50284](http://arxiv.org/abs/2612.50284)|null|
 |**2026-12-31**|**LaMR: Latent Memory for Long-Horizon Recommendation Agents**|Chengliang Liu (foxmail.com) et.al.|[2612.50101](http://arxiv.org/abs/2612.50101)|null|
 |**2026-12-31**|**Auditing Human-AI Agreement in E-Commerce Evaluation**|Chang Xu et.al.|[2612.50085](http://arxiv.org/abs/2612.50085)|null|
 |**2026-12-31**|**Language model personas express traits despite attenuated person-situation dynamics**|Qingyue Cai (gmail.com) et.al.|[2612.50055](http://arxiv.org/abs/2612.50055)|null|
@@ -27,6 +39,7 @@ layout: default
 |**2026-12-30**|**When RLVR Sharpens and SFT Expands: Reliability, Coverage, and Boundaries in Small Math Models**|Tusher Bhomik et.al.|[2612.49359](http://arxiv.org/abs/2612.49359)|null|
 |**2026-12-30**|**Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models**|Tusher Bhomik et.al.|[2612.49352](http://arxiv.org/abs/2612.49352)|null|
 |**2026-12-30**|**An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR**|Mir Arshad Ali Talpur (zizka.ai) et.al.|[2612.49247](http://arxiv.org/abs/2612.49247)|**[link](https://github.com/ZIZKA-AI-SL/zizkadb-research/tree/main/paper2)**|
+|**2026-12-31**|**Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models**|Tongyao Zhu et.al.|[2612.49111](http://arxiv.org/abs/2612.49111)|null|
 |**2026-12-30**|**How Many Answers Should We Retry: The Limits of Re-optimization after Conformal Calibration**|Beining Xu (gmail.com) et.al.|[2612.49050](http://arxiv.org/abs/2612.49050)|null|
 |**2026-12-30**|**Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions**|Zihan Chen (stevens.edu) et.al.|[2612.49042](http://arxiv.org/abs/2612.49042)|**[link](https://github.com/ZihanChen1995/asking-or-confirming)**|
 |**2026-12-30**|**Doubt Where Doubt Is Due: Metacognitive AI and the Use of Peer Information in Collective Decisions**|Xiang Cheng (umd.edu) et.al.|[2612.49032](http://arxiv.org/abs/2612.49032)|null|
@@ -5395,6 +5408,12 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores**|Hongwei Zhang et.al.|[2612.50984](http://arxiv.org/abs/2612.50984)|null|
+|**2026-12-31**|**Whose Line Is It Anyway? LLM-Mediated Interaction Design in Dramamancer**|Shm Garanganao Almeda et.al.|[2612.50896](http://arxiv.org/abs/2612.50896)|null|
+|**2026-12-31**|**What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure**|Hadi Al Khansa (aub.edu.lb) et.al.|[2612.50644](http://arxiv.org/abs/2612.50644)|null|
+|**2026-12-31**|**Shared Coordinates Between Names and Attribute Concepts in Language Models**|Wenxuan Zhang (stu.ecnu.edu.cn) et.al.|[2612.50594](http://arxiv.org/abs/2612.50594)|null|
+|**2026-12-31**|**WSP4Rec: Towards Controllable Weight-Space Programming for Recommender Systems**|Hongxu Ma (m.fudan.edu.cn) et.al.|[2612.50459](http://arxiv.org/abs/2612.50459)|null|
+|**2026-12-31**|**EchoAlign: Learning Personalized Style from Parts to Whole**|Lyucheng Wu et.al.|[2612.50284](http://arxiv.org/abs/2612.50284)|null|
 |**2026-12-31**|**LaMR: Latent Memory for Long-Horizon Recommendation Agents**|Chengliang Liu (foxmail.com) et.al.|[2612.50101](http://arxiv.org/abs/2612.50101)|null|
 |**2026-12-31**|**Auditing Human-AI Agreement in E-Commerce Evaluation**|Chang Xu et.al.|[2612.50085](http://arxiv.org/abs/2612.50085)|null|
 |**2026-12-31**|**Language model personas express traits despite attenuated person-situation dynamics**|Qingyue Cai (gmail.com) et.al.|[2612.50055](http://arxiv.org/abs/2612.50055)|null|
@@ -5403,9 +5422,10 @@ layout: default
 |**2026-12-30**|**From Brand Preference to Position Bias: How Marketing Claims Reshape LLM Product Recommendations**|Xi Chu et.al.|[2612.49494](http://arxiv.org/abs/2612.49494)|**[link](https://github.com/XiChu2333/brand_and_order)**|
 |**2026-12-30**|**When RLVR Sharpens and SFT Expands: Reliability, Coverage, and Boundaries in Small Math Models**|Tusher Bhomik et.al.|[2612.49359](http://arxiv.org/abs/2612.49359)|null|
 |**2026-12-30**|**Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models**|Tusher Bhomik et.al.|[2612.49352](http://arxiv.org/abs/2612.49352)|null|
+|**2026-12-31**|**Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models**|Tongyao Zhu et.al.|[2612.49111](http://arxiv.org/abs/2612.49111)|null|
 |**2026-12-30**|**How Many Answers Should We Retry: The Limits of Re-optimization after Conformal Calibration**|Beining Xu (gmail.com) et.al.|[2612.49050](http://arxiv.org/abs/2612.49050)|null|
 |**2026-12-30**|**Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions**|Zihan Chen (stevens.edu) et.al.|[2612.49042](http://arxiv.org/abs/2612.49042)|**[link](https://github.com/ZihanChen1995/asking-or-confirming)**|
-|**2026-12-30**|**Automated Pre-Inspection of Building Energy Efficiency from Street-View Imagery**|Yuandong Pan et.al.|[2612.48949](http://arxiv.org/abs/2612.48949)|null|
+|**2026-12-31**|**Automated Pre-Inspection of Building Energy Efficiency from Street-View Imagery**|Yuandong Pan et.al.|[2612.48949](http://arxiv.org/abs/2612.48949)|null|
 |**2026-12-30**|**Can the Confidence of a Small Model Be Trusted? Comparing Confidence Estimators for Closed-Book QA**|Robert Williams (utexas.edu) et.al.|[2612.48809](http://arxiv.org/abs/2612.48809)|null|
 |**2026-12-30**|**From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency**|Zida Liang et.al.|[2612.48404](http://arxiv.org/abs/2612.48404)|**[link](https://github.com/Greek-Guardian/KADllm)**|
 |**2026-12-30**|**Can Large Language Models Learn to Infer Changing Latent States?**|Shizhen Li (mail2.sysu.edu.cn) et.al.|[2612.48188](http://arxiv.org/abs/2612.48188)|null|
@@ -8127,6 +8147,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior**|Samarth Raina et.al.|[2612.51184](http://arxiv.org/abs/2612.51184)|null|
+|**2026-12-31**|**Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory**|Oliver Zahn (gmail.com) et.al.|[2612.51103](http://arxiv.org/abs/2612.51103)|null|
+|**2026-12-31**|**Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents**|Qingxiang Zhu (126.com) et.al.|[2612.51095](http://arxiv.org/abs/2612.51095)|null|
+|**2026-12-31**|**Neural Space Programming: Compiling Natural Language into Biological Neural System**|Yuxiang Wei et.al.|[2612.50985](http://arxiv.org/abs/2612.50985)|null|
+|**2026-12-31**|**Cut without warning: long inputs erase safety rules in local language model programs**|Stanley Nwakamma (utexas.edu) et.al.|[2612.50961](http://arxiv.org/abs/2612.50961)|null|
+|**2026-12-31**|**LoFaR: Understanding RoPE and Extending Models Far Beyond Their Training Length Efficiently**|Yintao Tai (inf.ed.ac.uk) et.al.|[2612.50938](http://arxiv.org/abs/2612.50938)|**[link](https://github.com/TYTTYTTYT/LoFaR)**|
+|**2026-12-31**|**The Universal Alphabet: LLMs' Solution to Multilinguality**|Aadi Palnitkar (umd.edu) et.al.|[2612.50743](http://arxiv.org/abs/2612.50743)|null|
+|**2026-12-31**|**Can Semantic Variables Run Without the Original Network? Certificates and Complexity for Executable High-Level Programs**|Xin Zhang (ttu.edu) et.al.|[2612.50710](http://arxiv.org/abs/2612.50710)|null|
+|**2026-12-31**|**The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery**|Alfonso Amayuelas (ucsb.edu) et.al.|[2612.50434](http://arxiv.org/abs/2612.50434)|null|
+|**2026-12-31**|**TARJMAN: An Algerian Dialect to Modern Standard Arabic Translation Corpus and Models**|Soumia Bouyahiaoui (ensia.edu.dz) et.al.|[2612.50431](http://arxiv.org/abs/2612.50431)|null|
 |**2026-12-31**|**When Memory Misleads: Learning Task-Conditioned Applicability for Reliable Conversational Memory**|Beichen Huang et.al.|[2612.50226](http://arxiv.org/abs/2612.50226)|null|
 |**2026-12-31**|**MAGE: Matrix-Weighted Attention Graph Energies for LLM Family Fingerprinting**|Taekyun Lee (gm.gist.ac.kr) et.al.|[2612.50197](http://arxiv.org/abs/2612.50197)|**[link](https://github.com/piberius0421/mage_llm_fingerprint)**|
 |**2026-12-31**|**Localizing Numerical Failure Modes in Large Language Model-Based Fault Diagnosis for Predictive Maintenance: A Step-Level Evaluation Across Models**|A. F. M. Farhad (student.cuet.ac.bd) et.al.|[2612.50131](http://arxiv.org/abs/2612.50131)|null|
@@ -8160,7 +8190,7 @@ layout: default
 |**2026-12-30**|**Beyond Prompt Activations: Steering Language Models with Completion Trajectories**|Zimeng Wang et.al.|[2612.48826](http://arxiv.org/abs/2612.48826)|null|
 |**2026-12-30**|**Two Failure Modes, Two Judges: Breaking the Plausibility Catch-22 in Context-Aware Decoding**|Shengxi Zhang (shanghaitech.edu.cn) et.al.|[2612.48742](http://arxiv.org/abs/2612.48742)|null|
 |**2026-12-30**|**Selective Answer Replacement in Frozen Language Models**|Jubba Smail (ovrlab.io) et.al.|[2612.48651](http://arxiv.org/abs/2612.48651)|null|
-|**2026-12-30**|**Language Models Remember What They Are Trained to Hide**|Konstantin Krestnikov (gmail.com) et.al.|[2612.48449](http://arxiv.org/abs/2612.48449)|null|
+|**2026-12-31**|**What Survives Learned Censorship? Recovering Prior Associations After Refusal and Factual Replacement**|Konstantin Krestnikov (gmail.com) et.al.|[2612.48449](http://arxiv.org/abs/2612.48449)|null|
 |**2026-12-30**|**General-purpose LLMs outperform protein foundation models in designing protein circular permutation**|Yikun Zhang (princeton.edu) et.al.|[2612.48402](http://arxiv.org/abs/2612.48402)|null|
 |**2026-12-30**|**How Many Comparisons Does Self-Play Need? Sparse Tournaments for Preference Optimization**|Matea Lukić et.al.|[2612.48333](http://arxiv.org/abs/2612.48333)|null|
 |**2026-12-30**|**What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET**|Ruiyi Yang (unsw.edu.au) et.al.|[2612.48281](http://arxiv.org/abs/2612.48281)|null|
